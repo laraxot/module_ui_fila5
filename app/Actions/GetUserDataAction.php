@@ -14,7 +14,15 @@ use Spatie\Permission\Contracts\Permission;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
+<<<<<<< HEAD
  * @see docs/contracts/get-user-data-action.md
+=======
+<<<<<<< .merge_file_bq6ZVY
+ * @see docs/contracts/get-user-data-action.md
+=======
+ * Dati dell'utente autenticato (identità, ruolo, permessi, impostazioni del profilo).
+>>>>>>> .merge_file_fxvedX
+>>>>>>> laraxot/dev
  *
  * @contract docs/contracts/get-user-data-action.md
  */

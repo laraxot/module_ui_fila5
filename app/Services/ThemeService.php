@@ -11,4 +11,14 @@ namespace Modules\UI\Services;
  *
  * @deprecated Empty stub; do not use.
  */
+<<<<<<< HEAD
 final class ThemeService {}
+=======
+<<<<<<< .merge_file_YgRYbp
+final class ThemeService {}
+=======
+final class ThemeService
+{
+}
+>>>>>>> .merge_file_GooCHd
+>>>>>>> laraxot/dev

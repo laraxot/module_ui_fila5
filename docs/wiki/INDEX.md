@@ -9,8 +9,24 @@ qmd: "ui module wiki index filament second brain"
 issues:
 discussions:
 related:
+<<<<<<< HEAD
   - "./agents.md"
   - "./AGENTS.md"
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+  - "./AGENTS.md"
+=======
+  - "./agents.md"
+
+- "./AGENTS.md"
+>>>>>>> laraxot/dev
+=======
+  - "./agents.md"
+
+- "./AGENTS.md"
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
   - "./bmad-method.md"
   - "./context-compression.md"
   - "./log.md"

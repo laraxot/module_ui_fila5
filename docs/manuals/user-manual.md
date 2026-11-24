@@ -4,7 +4,14 @@ type: user-manual
 status: active
 module: UI
 updated: 2026-11-23
+<<<<<<< HEAD
 qmd: "user manual manuale utente"
+=======
+<<<<<<< .merge_file_gN18ib
+qmd: "user manual manuale utente"
+=======
+>>>>>>> .merge_file_HHgEuc
+>>>>>>> laraxot/dev
 ---
 
 # Manuale utente UI

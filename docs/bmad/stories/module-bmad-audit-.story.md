@@ -10,7 +10,14 @@ references:
   - ../architecture/module-boundary.md
   - ../brainstorming/module-opportunities.md
   - ../epics/module-roadmap.md
+<<<<<<< HEAD
 qmd: "bmad audit story baseline analisi completa"
+=======
+<<<<<<< .merge_file_3p3Co5
+qmd: "bmad audit story baseline analisi completa"
+=======
+>>>>>>> .merge_file_yREkrm
+>>>>>>> laraxot/dev
 ---
 # Story — UI: baseline BMAD
 

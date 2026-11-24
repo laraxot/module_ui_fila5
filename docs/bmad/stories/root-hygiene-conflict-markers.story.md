@@ -21,9 +21,19 @@ tags: [docs, ui, bmad]
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_ZvERFJ
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
 =======
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_DzXPFh
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 
 **Perché.** `git status` pulito, HEAD con 20 hunk `<<<<<<<` in `README.md` (anche nidificati: theirs iniziava con `<<<<<<< HEAD`) e contributing duplicato. Root teneva `ARCHITECTURE.md`/`TESTING.md`/`PHILOSOPHY.md` (SSoT è `docs/architecture.md`, kebab).
@@ -37,11 +47,27 @@ Innermost-first strip; tenere frontmatter HEAD; footer project-agnostic (niente 
 PHPStan `Modules/UI`: 0. Commit deferred.
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 PHPStan `Modules/UI`: 0. Commit deferred.
 =======
 <<<<<<< HEAD
 =======
+>>>>>>> laraxot/dev
+=======
+<<<<<<< .merge_file_ZvERFJ
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_DzXPFh
+=======
+PHPStan `Modules/UI`: 0. Commit deferred.
+=======
+<<<<<<< HEAD
+<<<<<<< .merge_file_ZvERFJ
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_DzXPFh
 >>>>>>> laraxot/dev
 
 ## Wave docs 2026-11-23
@@ -51,9 +77,25 @@ HEAD preferito, lato non vuoto, unione paragrafi unici). Verifica:
 `/bin/grep -rIln '^<<<<<<< \|^>>>>>>> \|^=\{7\}$' laravel/Modules/UI/docs` → vuoto.
 Status: done (docs).
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 PHPStan `Modules/UI`: 0. Commit deferred.
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 =======
+>>>>>>> laraxot/dev
+=======
+<<<<<<< .merge_file_ZvERFJ
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_DzXPFh
+=======
+PHPStan `Modules/UI`: 0. Commit deferred.
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+<<<<<<< .merge_file_ZvERFJ
+=======
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_DzXPFh
 >>>>>>> laraxot/dev

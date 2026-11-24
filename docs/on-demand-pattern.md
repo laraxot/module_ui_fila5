@@ -59,9 +59,21 @@ qmd search "<topic>"
 └── wiki/                    # Knowledge base locale
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+<<<<<<< .merge_file_tjpXnB
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
     ├── rules/index.md      # Indice rules modulo-specifiche
 =======
 =======
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+    ├── rules/index.md      # Indice rules modulo-specifiche
+=======
+<<<<<<< HEAD
+>>>>>>> .merge_file_lBS2ET
 >>>>>>> laraxot/dev
     ├── rules/INDEX.md      # Indice rules modulo-specifiche
     ├── skills/INDEX.md     # Indice skills modulo-specifiche
@@ -70,8 +82,20 @@ qmd search "<topic>"
 
 ├── rules/index.md      # Indice rules modulo-specifiche
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> laraxot/dev
 =======
+=======
+<<<<<<< .merge_file_tjpXnB
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
+=======
+=======
+    ├── rules/index.md      # Indice rules modulo-specifiche
+>>>>>>> laraxot/dev
+>>>>>>> .merge_file_lBS2ET
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
     ├── skills/index.md     # Indice skills modulo-specifiche
     ├── commands/index.md   # Indici commands

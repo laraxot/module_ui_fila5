@@ -1,8 +1,11 @@
 ---
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev
@@ -61,6 +64,7 @@ PHPStan riportava `varTag.variableNotFound` su `$packsOptions` — ghost / misma
 Strategia: assertion di forma array, non ignore.
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 title: "PHPStan Fixes 2026-05-06"
@@ -97,6 +101,8 @@ PHPStan reported:
 ## Learning
 In level 10, complex array operations like `array_merge` require explicit casting or assertions to maintain specific key/value types in PHPDoc.
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 =======
 >>>>>>> laraxot/dev

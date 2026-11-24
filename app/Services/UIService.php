@@ -14,5 +14,13 @@ use Modules\Xot\Actions\File\AssetAction;
  * `app(\Modules\Xot\Actions\File\AssetAction::class)->execute($path)`.
  *
  * @deprecated Use AssetAction instead.
+<<<<<<< HEAD
  */
 final class UIService {}
+=======
+ * @see Modules/UI/docs/philosophy.md
+ */
+final class UIService
+{
+}
+>>>>>>> laraxot/dev

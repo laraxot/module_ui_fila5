@@ -4,8 +4,18 @@ qmd: "ui bugfix table layout action md"
 type: note
 tags: [documentation]
 <<<<<<< HEAD
+=======
+<<<<<<< .merge_file_AB9WY9
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
 created: 2025-01-27
 =======
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
+=======
+created: 2025-01-27
+>>>>>>> .merge_file_YM4QT1
 >>>>>>> laraxot/dev
 ---
 
@@ -196,6 +206,13 @@ curl -I http://127.0.0.1:8001/<nome progetto>/admin/gaia/survey-pdfs
 **Priorità**: Alta
 **Stato**: ✅ Risolto
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_AB9WY9
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_YM4QT1
+>>>>>>> laraxot/dev
 
 ---
 

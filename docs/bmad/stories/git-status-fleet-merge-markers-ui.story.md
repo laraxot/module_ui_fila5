@@ -5,9 +5,19 @@ title: "Story: bonifica marker merge residui modulo UI"
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_QdhExO
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
 =======
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_jHwCb1
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 type: story
 module: UI
@@ -23,9 +33,19 @@ qmd: "git-status-fleet-merge-markers-ui ui"
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_QdhExO
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
 =======
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_jHwCb1
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 ---
 
@@ -200,9 +220,19 @@ concatenate o interleaved** (2-9 copie dello stesso doc): in quei casi tenuta un
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_QdhExO
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
 =======
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_jHwCb1
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 flip_cards,page_builder,tailwind_themes}.md`, `standards/{form_standards,auth_form_standards}.md`,
 `svg_icons_automatic_registration.md`, `DESIGN_COMUNI_IMPLEMENTATION.md`,
@@ -219,6 +249,13 @@ in `architecture-patterns.md`, `svg-icons-automatic-registration.md`,
 `_archive/svg-icons-automatic-registration.md`, `filament-components-usage.md`,
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_QdhExO
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_jHwCb1
+>>>>>>> laraxot/dev
 `legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
 
 `legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
@@ -230,12 +267,22 @@ in `architecture-patterns.md`, `svg-icons-automatic-registration.md`,
 `legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
 >>>>>>> .merge_file_EIwYCL
 
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_QdhExO
+>>>>>>> laraxot/dev
 `legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
 >>>>>>> laraxot/dev
 =======
 `legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
 
 `legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
+<<<<<<< HEAD
+=======
+=======
+`legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
+>>>>>>> .merge_file_jHwCb1
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 `_archive/conflitti_merge_risolti.md`, `_archive/filament_components_usage.md`.
 
@@ -260,8 +307,18 @@ in `architecture-patterns.md`, `svg-icons-automatic-registration.md`,
 <<<<<<< HEAD
 <<<<<<< HEAD
 =======
+<<<<<<< .merge_file_QdhExO
+>>>>>>> laraxot/dev
+<<<<<<< HEAD
+=======
 =======
 >>>>>>> laraxot/dev
 =======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> .merge_file_jHwCb1
+=======
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
   `overview-extended.md`): non toccati, fuori scope del pack: da instradare a batch dedicato.

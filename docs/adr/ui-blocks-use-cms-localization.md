@@ -6,7 +6,14 @@ created: 2026-11-23
 updated: 2026-11-23
 issues: []
 module: UI
+<<<<<<< HEAD
 qmd: "ui blocks use cms localization blocchi"
+=======
+<<<<<<< .merge_file_tIwMAM
+qmd: "ui blocks use cms localization blocchi"
+=======
+>>>>>>> .merge_file_o0O0NY
+>>>>>>> laraxot/dev
 ---
 
 # ADR — Blocchi UI localizzati dal CMS
