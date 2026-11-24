@@ -4,15 +4,22 @@ type: audit
 status: review
 updated: 2026-11-16
 module: UI
+<<<<<<< HEAD
+qmd: "audit BMAD UI sintesi source-first qualità finding P0 P1 PHPStan Pest"
+=======
 <<<<<<< .merge_file_xDMrhL
 qmd: "audit BMAD UI sintesi finding P0 P1 PHPStan Pest"
 =======
 qmd: "audit BMAD UI sintesi source-first qualità finding P0 P1 PHPStan Pest"
 >>>>>>> .merge_file_4zU0nw
+>>>>>>> laraxot/dev
 ---
 
 # Audit BMAD — UI
 
+<<<<<<< HEAD
+SSoT dettagliata: [audits/ui-audit.md](./audits/ui-audit.md) · scopo: [purpose.md](./purpose.md)
+=======
 <<<<<<< .merge_file_xDMrhL
 SSoT dettagliata: [audits/ui-audit.md](./audits/ui-audit.md)
 
@@ -39,6 +46,7 @@ SSoT dettagliata: [audits/ui-audit.md](./audits/ui-audit.md) · scopo: [purpose.
 =======
 SSoT dettagliata: [audits/ui-audit.md](./audits/ui-audit.md) · scopo: [purpose.md](./purpose.md)
 >>>>>>> .merge_file_4zU0nw
+>>>>>>> laraxot/dev
 
 **In una frase:** UI è il vocabolario visivo condiviso (componenti, widget, colonne, layout tabella): fa sì che la stessa cosa abbia lo stesso aspetto e lo stesso comportamento in tutti i moduli che lo consumano.
 

@@ -17,9 +17,13 @@ tags: [documentation]
 
 ## 🎯 **Lettura Essenziale**
 <<<<<<< HEAD
+1. [README.md](./README.md) - Design System e overview componenti.
+=======
+<<<<<<< HEAD
 1. [README.md](./readme.md) - Design System e overview componenti.
 =======
 1. [README.md](./README.md) - Design System e overview componenti.
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Tailwind v4 e Flux UI integration.
 3. [philosophy.md](./philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
@@ -51,8 +55,11 @@ tags: [documentation]
 - [Master Index Tema](../../Themes/Sixteen/docs/design-comuni/00-index.md) - Index tema Sixteen
 
 ### Link Bidirezionali - Modulo Cms
+<<<<<<< HEAD
+=======
 - [Cms Design Comuni Index](../Cms/docs/DESIGN_COMUNI_INDEX.md) - Index completo modulo Cms
 
+>>>>>>> laraxot/dev
 - [Cms Design Comuni Index](../Cms/docs/design_comuni_index.md) - Index completo modulo Cms
 - [Cms FAQ](../Cms/docs/design-comuni-faq.md) - Architettura pagina FAQ
 - [Cms Homepage](../Cms/docs/design-comuni-homepage.md) - Analisi homepage
@@ -86,6 +93,10 @@ tags: [documentation]
 
 ## 🔗 **Moduli Correlati**
 <<<<<<< HEAD
+- [Xot](../../Xot/docs/README.md) - Base framework per i widget.
+- [Cms](../../Cms/docs/README.md) - Layout dei contenuti e blocchi.
+=======
+<<<<<<< HEAD
 - [Xot](../../xot/docs/readme.md) - Base framework per i widget.
 - [Cms](../../cms/docs/readme.md) - Layout dei contenuti e blocchi.
 
@@ -118,6 +129,7 @@ tags: [documentation]
 =======
 - [Xot](../../Xot/docs/README.md) - Base framework per i widget.
 - [Cms](../../Cms/docs/README.md) - Layout dei contenuti e blocchi.
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 
 ---

@@ -1,4 +1,17 @@
 ---
+<<<<<<< HEAD
+title: "Contratti"
+type: index
+tags: [contracts, actions, interfaces]
+created: 2026-11-18
+updated: 2026-11-18
+---
+
+# Contratti
+
+Cosa promette la superficie pubblica di questo pacchetto: le Action che scrivono dati, chiamano servizi esterni o hanno
+effetti collaterali, e le interfacce (`app/Contracts`). Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
+=======
 title: "Contratti — UI"
 type: index
 tags: [contracts, actions, interfaces, ui]
@@ -26,6 +39,7 @@ interfacce di `app/Contracts` non hanno ancora un documento qui.
 Formato (6 sezioni, tabella invarianti con ID e group Pest, `@contract` nel docblock):
 [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md). Un'invariante con group si
 verifica con `vendor/bin/pest Modules/UI/tests --group=<ID>`; `—` è debito dichiarato.
+>>>>>>> laraxot/dev
 
 ## Contratto di comportamento di un'Action
 
@@ -41,6 +55,13 @@ Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`),
 ## Non fa
 ```
 
+<<<<<<< HEAD
+Il docblock dell'Action rimanda al file con la riga `Contratto di comportamento: docs/contracts/<file>.md`.
+Chi cambia il comportamento aggiorna il contratto nello stesso commit.
+
+## Contratti
+
+=======
 Il docblock dell'Action rimanda al file con il marker `@contract docs/contracts/<file>.md`, quello verificato dai test; la
 riga legacy `Contratto di comportamento: docs/contracts/<file>.md` può restare. Chi cambia il comportamento aggiorna il
 contratto nello stesso commit.
@@ -55,3 +76,4 @@ contratto nello stesso commit.
 
 - [INDEX](INDEX.md) — tabella operativa operazione, contratto, classe, invarianti; è un elenco precedente a questo README e oggi dichiara «nessun contract», mentre i tre sopra esistono.
 - [Template di contratto](_template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
+>>>>>>> laraxot/dev

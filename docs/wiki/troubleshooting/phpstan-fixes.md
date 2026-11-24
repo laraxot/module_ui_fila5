@@ -1,5 +1,8 @@
 ---
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
 title: "PHPStan Fixes UI"
 type: troubleshooting
 sources:
@@ -53,6 +56,8 @@ PHPStan riportava `varTag.variableNotFound` su `$packsOptions` — ghost / misma
 
 `getViewData()` / `generateCalendarData()`: `array` vs `array<string, mixed>` a level max.
 Strategia: assertion di forma array, non ignore.
+<<<<<<< HEAD
+=======
 =======
 title: "PHPStan Fixes 2026-05-06"
 type: troubleshooting
@@ -87,4 +92,5 @@ PHPStan reported:
 
 ## Learning
 In level 10, complex array operations like `array_merge` require explicit casting or assertions to maintain specific key/value types in PHPDoc.
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

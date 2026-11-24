@@ -10,11 +10,15 @@ issues:
 discussions:
 related:
 <<<<<<< HEAD
+  - "./AGENTS.md"
+=======
+<<<<<<< HEAD
   - "./agents.md"
 
 - "./AGENTS.md"
 =======
   - "./AGENTS.md"
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
   - "./bmad-method.md"
   - "./context-compression.md"

@@ -17,7 +17,11 @@ ha Resource proprie: è una libreria consumata da Xot, User, Incentivi, Indennit
 <<<<<<< HEAD
 ([purpose.md](../purpose.md)). Il rischio qui è la **deriva**: componenti demo, dati finti e
 =======
+<<<<<<< HEAD
+([purpose.md](../purpose.md)). Il rischio qui è la **deriva**: componenti demo, dati finti e
+=======
 ([purpose.md](../../wiki/purpose.md)). Il rischio qui è la **deriva**: componenti demo, dati finti e
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 stringhe letterali che si propagano a tutti i consumatori.
 

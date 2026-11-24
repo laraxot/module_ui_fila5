@@ -12,7 +12,11 @@ qmd: "indice BMAD UI audit purpose piano stories"
 <<<<<<< HEAD
 - [Purpose](./purpose.md)
 =======
+<<<<<<< HEAD
+- [Purpose](./purpose.md)
+=======
 - [Purpose](../wiki/purpose.md)
+>>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 - [Audit](./audit.md)
 - [Audit dettagliato](./audits/ui-audit.md)
