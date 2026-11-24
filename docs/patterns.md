@@ -8,19 +8,8 @@ tags: [architecture, patterns, decisions, anti-patterns, blade, filament, compon
 updated: "2026-07-28"
 related:
   - ./README.md
-<<<<<<< HEAD
-<<<<<<< HEAD
+  - ./INDEX.md
   - ./index.md
-=======
-  - ./INDEX.md
-
-- ./index.md
->>>>>>> laraxot/dev
-=======
-  - ./INDEX.md
-
-- ./index.md
->>>>>>> laraxot/dev
   - ./TROUBLESHOOTING.md
 ---
 
