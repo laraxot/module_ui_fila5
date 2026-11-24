@@ -247,11 +247,11 @@ class AdvancedForm extends Component
 ### Versione HEAD
 
 - Breaking changes
-## Collegamenti tra versioni di best-practices.md
-* [best-practices.md](docs/tecnico/filament/best-practices.md)
-* [best-practices.md](../../../Xot/docs/laraxot/best-practices.md)
-* [best-practices.md](../../../UI/docs/best-practices.md)
-* [best-practices.md](../../../../Themes/One/docs/best-practices.md)
+## Collegamenti tra versioni di best-practices-3.md
+* [best-practices-3.md](../../Activity/docs/best-practices-3.md)
+* [best-practices-3.md](../../Activity/docs/best-practices-3.md)
+* [best-practices-3.md](../../Activity/docs/best-practices-3.md)
+* [best-practices-3.md](../../Activity/docs/best-practices-3.md)
 
 ### Versione Incoming
 

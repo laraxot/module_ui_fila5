@@ -73,7 +73,7 @@ To maintain PHPStan compliance:
 4. Test state transitions thoroughly
 
 ## Related Documentation
-- [Filament Components](filament-components.md)
+- [Filament Components](filament-components-2.md)
 - [State Management](state-management.md)
 - [Custom Table Columns](custom-table-columns.md)
 - [Form Components](form-components.md)

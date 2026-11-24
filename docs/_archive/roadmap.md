@@ -303,7 +303,7 @@ Completare il modulo UI con tutte le funzionalità mancanti, migliorare qualità
 
 ## 🔗 Collegamenti
 
-- [Filosofia UI](./philosophy.md)
+- [Filosofia UI](../philosophy-2.md)
 - [Components Guide](./components.md)
 - [Architecture Guide](./architecture.md)
 

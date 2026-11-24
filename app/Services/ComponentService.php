@@ -9,11 +9,6 @@ namespace Modules\UI\Services;
  * Residuo on-disk (no-delete senza autorizzazione). Vedi debt.php #247.
  *
  * @deprecated Empty stub; do not use.
+ * @see Modules/UI/docs/wiki/concepts/ui-services-support-to-actions.md
  */
-<<<<<<< .merge_file_FkNuPM
 final class ComponentService {}
-=======
-final class ComponentService
-{
-}
->>>>>>> .merge_file_B7ui5t

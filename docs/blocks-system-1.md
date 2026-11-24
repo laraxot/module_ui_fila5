@@ -104,7 +104,7 @@ public function render()
 
 ## Links
 - [Documentazione Blocchi](../laravel/Modules/Cms/docs/blocks/)
-- [Gestione Contenuti](content-management.md)
+- [Gestione Contenuti](content-management-2.md)
 - [Best Practices UI](ui-best-practices.md)
 
 ## Note

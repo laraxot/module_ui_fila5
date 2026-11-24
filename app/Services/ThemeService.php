@@ -10,11 +10,6 @@ namespace Modules\UI\Services;
  * Residuo on-disk (no-delete senza autorizzazione). Vedi debt.php #247.
  *
  * @deprecated Empty stub; do not use.
+ * @see Modules/UI/docs/wiki/concepts/ui-services-support-to-actions.md
  */
-<<<<<<< .merge_file_YgRYbp
 final class ThemeService {}
-=======
-final class ThemeService
-{
-}
->>>>>>> .merge_file_GooCHd
