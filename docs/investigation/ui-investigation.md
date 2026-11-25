@@ -2,21 +2,7 @@
 qmd: "ui investigation ui investigation md"
 type: investigation
 title: "Investigation UI Component System"
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_h2F3e5
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-links: {github_issue: #XXX}
-=======
-links: {github_issue: "#XXX"}
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
-=======
-links: {github_issue: #XXX}
->>>>>>> .merge_file_CEg8dh
->>>>>>> laraxot/dev
+links: {github_issue: "XXX"}
 ---
 # Investigation: UI Component System
 

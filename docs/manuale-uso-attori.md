@@ -1,17 +1,8 @@
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_g2nXvs
->>>>>>> laraxot/dev
 ---
 title: "Manuale d'uso per attori — UI"
 type: note
 qmd: "manuale uso attori duso"
 ---
-<<<<<<< HEAD
-=======
-=======
->>>>>>> .merge_file_4B4JFi
->>>>>>> laraxot/dev
 # Manuale d'uso per attori — UI
 
 ## Scopo e perimetro

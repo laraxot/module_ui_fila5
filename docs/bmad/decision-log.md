@@ -1,31 +1,9 @@
 ---
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_iBnYyA
->>>>>>> laraxot/dev
 title: "Decision log — UI"
 type: decision-log
 status: review
 bmad_status: active
 scope: ui-docs
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_G0RLBy
-bmad_status: active
-scope: ui-docs
-=======
->>>>>>> .merge_file_yhNFVS
->>>>>>> laraxot/dev
-title: "Decision log — UI"
-type: decision-log
-status: review
-bmad_status: active
-scope: ui-docs
->>>>>>> .merge_file_wbf0dR
->>>>>>> laraxot/dev
 updated: 2026-11-16
 module: UI
 qmd: "decision log ADR UI audit policy confini"

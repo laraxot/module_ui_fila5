@@ -1,36 +1,4 @@
 ---
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_OiQuGO
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_Kwovhu
->>>>>>> laraxot/dev
-title: "INDEX — UI"
-type: index
-status: active
-created: 2026-11-23
-updated: 2026-11-23
-decision-makers: []
----
-
-<!-- File: docs/contracts/INDEX.md · formato MADR breve. -->
-
-# <!-- Titolo: indice operativo UI -->
-
-Elenco operativo dei contract comportamentali del modulo UI.
-
-| Operazione | Contract | Classe | Invarianti |
-|---|---|---|---|
-| — | Nessun contract comportamentale audit-ato nel modulo UI. | — | — |
-
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_OiQuGO
->>>>>>> laraxot/dev
-(End of file - total 16 lines)
-=======
 title: "INDEX contratti — UI"
 type: index
 owner: UI
@@ -55,10 +23,3 @@ Action da rivalutare per prime se cambiano comportamento (nessuna oggi è ad alt
 - `Panel/ApplyCalendarToPanelAction.php`: docblock "temporaneamente disabilitato" per la migrazione Filament; da non documentare finché il comportamento non è stabile.
 
 Totale Action in `app/Actions`: 6 file `.php` (`Block/GetAllBlocksAction`, `Block/ResolveLocalizedBlockDataAction`, `Datetime/GetDaysMappingAction`, `GetUserDataAction`, `Icon/GetAllIconsAction`, `Panel/ApplyCalendarToPanelAction`). Contract formali: 0.
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
-=======
-(End of file - total 16 lines)
->>>>>>> .merge_file_Kwovhu
->>>>>>> laraxot/dev

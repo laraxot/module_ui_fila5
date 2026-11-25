@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use function Safe\file_get_contents;
 use function Safe\glob;
+use function Safe\preg_replace;
 
 /**
  * Behaviour: layout owner is UI (not Cms). Filament Styles/Scripts + bare notifications.
@@ -39,8 +40,13 @@ test('ui layouts do not depend on the cms module', function (): void {
     expect($layouts)->not->toBeEmpty();
 
     foreach ($layouts as $layout) {
+        expect($layout)->toBeString();
+        if (! is_string($layout)) {
+            continue;
+        }
+
         // I commenti Blade possono nominare cms::* per spiegare perche' non lo usano: contano solo i riferimenti reali.
-        $code = (string) preg_replace('/\{\{--.*?--\}\}/s', '', (string) file_get_contents($layout));
+        $code = preg_replace('/\{\{--.*?--\}\}/s', '', file_get_contents($layout));
 
         expect($code)->not->toContain('cms::', 'Modules\Cms');
     }

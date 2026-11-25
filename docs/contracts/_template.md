@@ -2,14 +2,7 @@
 type: contract
 status: proposed
 action: <FQCN>
-<<<<<<< HEAD
 qmd: "template operazione contratto comportamentale"
-=======
-<<<<<<< .merge_file_uDfem3
-qmd: "template operazione contratto comportamentale"
-=======
->>>>>>> .merge_file_ifmXUY
->>>>>>> laraxot/dev
 ---
 
 # <operazione> — contratto comportamentale

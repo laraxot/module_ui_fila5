@@ -11,35 +11,7 @@ qmd: "ui documentazione indice naming debt kebab-case wiki bmad"
 
 Ingresso del modulo UI. Nomi: kebab-case, **senza date** nel filename
 ([55-md-conventions](../../../../bashscripts/docs/prompts/55-md-conventions.md)).
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_ZDFpgQ
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_XjHNCU
->>>>>>> laraxot/dev
-`index.md` (maiuscolo) e' stub superseded → questo file.
-=======
-<<<<<<< HEAD
 `INDEX.md` (maiuscolo) e' stub superseded → questo file.
-=======
-`index.md` (maiuscolo) e' stub superseded → questo file.
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
-`INDEX.md` (maiuscolo) e' stub superseded → questo file.
->>>>>>> laraxot/dev
-=======
-<<<<<<< .merge_file_ZDFpgQ
-=======
-`INDEX.md` (maiuscolo) e' stub superseded → questo file.
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_XjHNCU
->>>>>>> laraxot/dev
 
 ## Orientamento
 
@@ -56,76 +28,14 @@ canonico senza data via [docs-clean.md](../../../../bashscripts/docs/prompts/doc
 
 - `audits/quality-gates.md`
 - `bugfix-*-2025-01-27.md` (+ copie in `archive/`)
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_ZDFpgQ
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
-=======
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
->>>>>>> .merge_file_XjHNCU
->>>>>>> laraxot/dev
-- `phpstan-fixes-january.md` / `phpstan-fixes-correzioni-gennaio.md` / `phpstan-fixes-november.md` (+ varianti)
+- `phpstan-fixes.md` (canon; snapshot month → `*-historical.md` + stub)
 - `translations-update.md`
 - `wiki/troubleshooting/*-2026-*.md`
 - collisione case: `ARCHITECTURE_2025.md` / `architecture-2025.md` / `architecture_2025.md`
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< .merge_file_ZDFpgQ
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_XjHNCU
-=======
->>>>>>> laraxot/dev
-=======
-<<<<<<< .merge_file_Zt0T0k
-- `phpstan-fixes.md` / `phpstan-fixes.md` / `phpstan-fixes.md` (+ varianti)
-=======
-- `phpstan-fixes-january.md` / `phpstan-fixes-correzioni-gennaio.md` / `phpstan-fixes-november.md` (+ varianti)
->>>>>>> .merge_file_5sUf68
-- `translations-update.md`
-- `wiki/troubleshooting/*-2026-*.md`
-- collisione case: `ARCHITECTURE_2025.md` / `architecture.md` / `architecture_2025.md`
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-=======
-<<<<<<< .merge_file_ZDFpgQ
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_XjHNCU
->>>>>>> laraxot/dev
 
 ```bash
 python3 -I bashscripts/tools/docs/md-filenames.py check --paths laravel/Modules/UI/docs
 ```
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< .merge_file_ZDFpgQ
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_XjHNCU
-=======
->>>>>>> laraxot/dev
 
 ## Mappa delle cartelle
 
@@ -158,14 +68,3 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 | [`tasks/`](tasks/) | 9 |
 | [`themes/`](themes/) | 2 |
 | [`wiki/`](wiki/index.md) | 119 |
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-=======
-<<<<<<< .merge_file_ZDFpgQ
-=======
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_XjHNCU
->>>>>>> laraxot/dev
