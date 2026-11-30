@@ -126,8 +126,11 @@ class XotBaseStatsOverview extends Widget
 - Errori JavaScript
 - Tempi di caricamento
 ## Collegamenti tra versioni di README.md
+<<<<<<< .merge_file_sc03s2
 <<<<<<< HEAD
 =======
+=======
+>>>>>>> .merge_file_TF0f31
 * [README.md](bashscripts/docs/readme.md)
 * [README.md](bashscripts/docs/it/readme.md)
 * [README.md](docs/laravel-app/phpstan/readme.md)
@@ -205,7 +208,10 @@ class XotBaseStatsOverview extends Widget
 * [README.md](../../../../themes/two/docs/readme.md)
 * [README.md](../../../../themes/one/docs/readme.md)
 
+<<<<<<< .merge_file_sc03s2
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_TF0f31
 * [README.md](bashscripts/docs/README.md)
 * [README.md](bashscripts/docs/it/README.md)
 * [README.md](docs/laravel-app/phpstan/README.md)

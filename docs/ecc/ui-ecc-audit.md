@@ -19,9 +19,12 @@ qmd: "ECC audit UI verification security testing laravel security-review clean-c
 
 ## Contratto PTVX
 
+<<<<<<< .merge_file_smC6YX
 <<<<<<< HEAD
 =======
 <<<<<<< .merge_file_y0J7no
+=======
+>>>>>>> .merge_file_cN3P2W
 ECC non sostituisce AGENTS.md/BMAD. Ogni finding: story BMAD, lock, fix causa,
 PHPStan + Pest, aggiornamento docs/QMD.
 
@@ -34,9 +37,12 @@ PHPStan + Pest, aggiornamento docs/QMD.
 - [ ] `tdd-workflow`: regressione sui finding P0
 - [ ] `documentation-sync`: story + indici + qmd
 - [ ] `context-engineering`: QMD/graphify prima; registrare il perché dopo
+<<<<<<< .merge_file_smC6YX
 =======
 >>>>>>> .merge_file_pkov2C
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_cN3P2W
 ECC non sostituisce `AGENTS.md`/BMAD: ogni finding diventa story in [epics.md](../bmad/epics.md), con lock,
 fix alla causa, PHPStan + Pest, aggiornamento docs/QMD. Le abilità ECC sono scelte on-demand
 (`ecc-ptvx-workflow`); qui è registrato **l'esito**, non la checklist vuota.
@@ -51,6 +57,7 @@ fix alla causa, PHPStan + Pest, aggiornamento docs/QMD. Le abilità ECC sono sce
 | `verification-loop` (PHPStan max + Pest) | PHPStan ok, Pest skip | PHPStan 0 errori; Pest: skip documentato: DB di test `10.100.200.53:3306` irraggiungibile (TCP chiuso) e `Xot/tests/Support/TestDatabaseGuard.php:63` rifiuta DB non `*_test`; i test con DB restano appesi al connect MySQL (timeout 150 s osservato). Nessun test contro il MySQL locale (dati sacri). |
 | `tdd-workflow` (regressione sui P0) | aperto | regressione da scrivere su `UiBasePolicy::before` (utente estraneo → null) |
 | `documentation-sync` | fatto | pack aggiornato: [audit](../bmad/audits/ui-audit.md), [epics](../bmad/epics.md), [decision-log](../bmad/decision-log.md) |
+<<<<<<< .merge_file_smC6YX
 <<<<<<< HEAD
 | `context-engineering` | fatto | source-first; il perché in [purpose](../bmad/purpose.md) |
 =======
@@ -60,6 +67,9 @@ fix alla causa, PHPStan + Pest, aggiornamento docs/QMD. Le abilità ECC sono sce
 | `context-engineering` | fatto | source-first; il perché in [purpose](../bmad/purpose.md) |
 >>>>>>> .merge_file_pkov2C
 >>>>>>> laraxot/dev
+=======
+| `context-engineering` | fatto | source-first; il perché in [purpose](../wiki/topics/purpose.md) |
+>>>>>>> .merge_file_cN3P2W
 
 ## Input misurato (2026-11-16)
 

@@ -18,10 +18,13 @@ type: story
 tags: [docs, ui, bmad]
 
 # UI: marker nidificati in README + igiene root
+<<<<<<< .merge_file_dkVlar
 <<<<<<< HEAD
 =======
 =======
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_wasFs2
 
 **Perché.** `git status` pulito, HEAD con 20 hunk `<<<<<<<` in `README.md` (anche nidificati: theirs iniziava con `<<<<<<< HEAD`) e contributing duplicato. Root teneva `ARCHITECTURE.md`/`TESTING.md`/`PHILOSOPHY.md` (SSoT è `docs/architecture.md`, kebab).
 
@@ -32,6 +35,7 @@ Innermost-first strip; tenere frontmatter HEAD; footer project-agnostic (niente 
 ## Gate
 
 PHPStan `Modules/UI`: 0. Commit deferred.
+<<<<<<< .merge_file_dkVlar
 <<<<<<< HEAD
 =======
 PHPStan `Modules/UI`: 0. Commit deferred.
@@ -45,6 +49,8 @@ HEAD preferito, lato non vuoto, unione paragrafi unici). Verifica:
 `/bin/grep -rIln '^<<<<<<< \|^>>>>>>> \|^=\{7\}$' laravel/Modules/UI/docs` → vuoto.
 Status: done (docs).
 =======
+=======
+>>>>>>> .merge_file_wasFs2
 PHPStan `Modules/UI`: 0. Commit deferred.
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev

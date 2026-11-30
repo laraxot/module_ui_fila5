@@ -4,22 +4,31 @@ type: concept
 module: UI
 tags: [ui, actions, adapters, queueable-action, migration]
 created: 2026-07-13
+<<<<<<< .merge_file_TVkVgC
 <<<<<<< HEAD
 updated: 2026-07-13
 =======
 updated: 2026-11-23
 >>>>>>> laraxot/dev
+=======
+updated: 2026-11-23
+>>>>>>> .merge_file_x5jvfQ
 qmd: "UI module services support converted to actions adapters queueable action"
 issues: []
 discussions: []
 related:
   - ../../Xot/docs/wiki/concepts/queueable-action-trait-mandatory.md
   - ../../Xot/docs/wiki/concepts/no-app-support-queueable-actions.md
+<<<<<<< .merge_file_TVkVgC
 <<<<<<< HEAD
 =======
   - ../../stories/ui-services-to-actions.story.md
   - ../../stories/services-to-actions-ui.story.md
 >>>>>>> laraxot/dev
+=======
+  - ../../stories/ui-services-to-actions.story.md
+  - ../../stories/services-to-actions-ui.story.md
+>>>>>>> .merge_file_x5jvfQ
 ---
 
 # UI Services/Support → Actions/Adapters mapping
@@ -28,8 +37,11 @@ related:
 ## Riepilogo conversione
 
 Tutti i file in `app/Services/` e `app/Support/` del modulo UI sono stati convertiti o rimossi.
+<<<<<<< .merge_file_TVkVgC
 =======
 <<<<<<< HEAD
+=======
+>>>>>>> .merge_file_x5jvfQ
 ## Boy scout 2026-11-23
 
 I cinque `app/Services/*.php` sono riapparsi da merge: ridotti a stub `@deprecated`
@@ -39,12 +51,15 @@ SUPERSEDED (no-delete senza auth). Zero caller, zero binding. Canonici invariati
 ## Riepilogo conversione
 
 Logica migrata ad Actions/Adapters; i file `app/Services/` possono restare stub SUPERSEDED.
+<<<<<<< .merge_file_TVkVgC
 =======
 ## Riepilogo conversione
 
 Tutti i file in `app/Services/` e `app/Support/` del modulo UI sono stati convertiti o rimossi.
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_x5jvfQ
 
 Revisione 2026-07-13 (reconciliation pass): gli stub `ComponentAction`, `ThemeAction` e
 `UIAction` creati dalla prima migrazione sono stati **eliminati**, non mantenuti. Motivo:
