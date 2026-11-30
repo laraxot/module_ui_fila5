@@ -1,13 +1,21 @@
-# UI behavioral contract index
+---
+title: "INDEX file dei contratti — UI"
+type: index
+module: UI
+owner: UI
+updated: 2026-11-26
+qmd: "UI contract INDEX elenco file contratti Action"
+---
 
-This is the machine-readable inventory of behavioral contracts owned by the **UI** module.
+# INDEX file dei contratti — UI
 
-A contract describes an existing public operation or boundary. It names the owner, input, output, stable invariants, side effects and their order, errors, and non-goals. Every invariant gets a stable ID and a Pest group when a test exists; missing coverage is recorded as debt instead of being implied away.
+Elenco alfabetico dei file di contratto del modulo UI. Scopo, copertura e backlog: [README](README.md); invarianti con group: [index](index.md).
 
-## Contracts
+- [apply-calendar-to-panel-action](apply-calendar-to-panel-action.md)
+- [get-all-blocks-action](get-all-blocks-action.md)
+- [get-all-icons-action](get-all-icons-action.md)
+- [get-days-mapping-action](get-days-mapping-action.md)
+- [get-user-data-action](get-user-data-action.md)
+- [resolve-localized-block-data-action](resolve-localized-block-data-action.md): contratto di `GetLocalizedBlockDataAction` (nome file storico)
 
-- No behavioral contracts have been audited yet; do not infer that the module has no contracts.
-
-## Authoring
-
-Use [Xot contract authoring standard](../../Xot/docs/contracts/contract-authoring-standard.md) and the shared template. Legacy behavior is documented as-is and is not a model for new code.
+Standard: [contract-authoring-standard](../../../Xot/docs/contracts/contract-authoring-standard.md) e [_template](_template.md).

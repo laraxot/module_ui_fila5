@@ -1,5 +1,6 @@
 ---
 title: "Direttive Filament nel layout UI (progetti senza Cms)"
+
 type: story
 status: done
 module: UI
@@ -53,5 +54,6 @@ Nei layout Blade che ospitano componenti Filament/Livewire (stessi obblighi di
 
 - [x] Nei progetti senza `Cms` non viene introdotto `Modules/Cms` né file Cms inesistenti.
 - [x] Layout UI/User: `@filamentStyles` nel `head`, `@filamentScripts` e notifications nudo nel `body`.
+
 - [x] Pest `FilamentLayoutDirectivesTest` verde (file-read, no DB).
 - [x] Memoria portfolio aggiornata col mapping Cms→UI.

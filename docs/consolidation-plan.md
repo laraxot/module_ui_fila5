@@ -73,16 +73,12 @@ Consolidare la documentazione rimuovendo duplicati e file obsoleti, mantenendo u
 - ✅ `file-naming-rules.md` → Mantenere
 
 ### 6. PHPStan Documentation
-- ❌ `phpstan_fixes_2025.md` → Eliminare (duplicato)
+- ❌ `phpstan_fixes.md` → Eliminare (duplicato)
 - ❌ `phpstan_fixes_gennaio_2025.md` → Eliminare (duplicato)
 - ❌ `phpstan_corrections_summary.md` → Eliminare (duplicato)
 - ❌ `phpstan_radio_badge_fix.md` → Eliminare (duplicato)
 - ✅ `phpstan-compliance.md` → Mantenere (documento principale)
-<<<<<<< .merge_file_vD0DA1
-- ✅ `phpstan-fixes-2025.md` → Mantenere (se contiene info aggiuntive)
-=======
-- ✅ `phpstan-fixes-.md` → Mantenere (se contiene info aggiuntive)
->>>>>>> .merge_file_4YKMjt
+- ✅ `phpstan-fixes.md` → Mantenere (se contiene info aggiuntive)
 - ✅ `phpstan-corrections-summary.md` → Mantenere
 - ✅ `phpstan-corrections.md` → Mantenere
 - ✅ `phpstan-fixes.md` → Mantenere
@@ -133,23 +129,11 @@ Consolidare la documentazione rimuovendo duplicati e file obsoleti, mantenendo u
 
 1. `dry-kiss-analysis-[DATE].md` → `archive/dry-kiss-analysis.md`
 2. `phpstan-level-10-cleanup-[DATE].md` → `archive/phpstan-level-10-cleanup.md`
-3. `phpstan-fixes-correzioni-gennaio.md` → Consolidare in `phpstan-compliance.md`
+3. `phpstan-fixes.md` → Consolidare in `phpstan-compliance.md`
 
 ## File con Maiuscole (da Rinominare)
 
-<<<<<<< .merge_file_rseASw
-<<<<<<< .merge_file_mq2DjM
-1. `METODI_DUPLICATI_ANALISI.md` → `metodi-duplicati-analisi.md` (già esiste `metodi-duplicati-analisi.md`)
-=======
 1. `metodi_duplicati_analisi.md` → `metodi-duplicati-analisi.md` (già esiste `metodi-duplicati-analisi.md`)
->>>>>>> .merge_file_fOvGQw
-=======
-<<<<<<< .merge_file_vD0DA1
-1. `METODI_DUPLICATI_ANALISI.md` → `metodi-duplicati-analisi.md` (già esiste `metodi-duplicati-analisi.md`)
-=======
-1. `metodi_duplicati_analisi.md` → `metodi-duplicati-analisi.md` (già esiste `metodi-duplicati-analisi.md`)
->>>>>>> .merge_file_4YKMjt
->>>>>>> .merge_file_y8eQ9T
 
 ## Processo di Consolidamento
 
