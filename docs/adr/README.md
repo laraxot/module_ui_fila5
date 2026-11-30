@@ -1,129 +1,43 @@
 ---
-<<<<<<< .merge_file_wO47Wl
-<<<<<<< HEAD
-title: "Architecture Decision Records"
-=======
 title: "ADR — UI"
->>>>>>> .merge_file_b0gqLx
 type: index
 module: UI
 tags: [adr, decisioni, ui, blocchi, filament]
-created: 2026-11-23
-updated: 2026-11-26
+created: 2026-11-18
+updated: 2026-11-27
 owner: UI
 qmd: "UI ADR architecture decision record MADR NNNN-slug IDColumn blocchi CMS conferma copertura"
 ---
 
 # ADR del modulo UI
 
-<<<<<<< .merge_file_wO47Wl
-Il **perche'** delle scelte di questo pacchetto: una decisione per file, con le alternative scartate.
-Il nome del file e' l'argomento, senza date ne' numeri (la data sta nella frontmatter).
-=======
-title: "ADR — UI"
-type: index
-tags: [adr, decisioni, ui]
-created: 2026-11-18
-updated: 2026-11-24
----
-
-# ADR — UI
-
 UI è un modulo di base usato da Cms, dai temi e dai pannelli: le sue decisioni riguardano soprattutto **i confini** (cosa UI può sapere degli altri moduli, cosa non autorizza) e **i blocchi di contenuto** (come si trovano, come si localizzano, come si disegnano quando sono rotti).
 
 **Quando leggerli**: prima di importare una classe di un altro modulo in UI, di aggiungere o rinominare un blocco del page builder, di cambiare cosa mostra `x-ui::render.block`, o di far decidere a un componente UI chi può vedere un dato di dominio.
 
-## Metodo Harness
-
-Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale. Un ADR deve rendere leggibili contesto, driver, alternative, decisione, conseguenze e una conferma ripetibile; non e' un diario ne' una spiegazione retroattiva inventata.
-
-Le decisioni vanno verificate contro codice e test correnti. Una modifica sostanziale crea un nuovo ADR e collega il precedente come `superseded` o `deprecated`.
-
-Il nome del file e' l'argomento in kebab-case, senza date ne' numeri (la data sta nella frontmatter). Questo README e' l'unico indice della cartella: ogni ADR compare qui come `[titolo](file.md)`.
-
-Regola canonica del formato: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md); standard condivisi: [Xot ADR](../../../Xot/docs/adr/README.md).
->>>>>>> laraxot/dev
-=======
-Il **perché** delle scelte sul layer di presentazione condiviso: come si scoprono i blocchi del page builder, cosa mostra un blocco rotto, come UI localizza i blocchi senza dipendere da Cms,
-perché ogni tabella Filament ha una colonna `id` con ancora, e fin dove arriva la responsabilità di UI sui dati di dominio.
->>>>>>> .merge_file_b0gqLx
-
 Leggili prima di cambiare `GetAllBlocksAction`, `Render/Block.php`, `IDColumn` o i contratti Map/Geocoding. Cosa promettono le singole Action: [contratti](../contracts/README.md).
 
-<<<<<<< .merge_file_wO47Wl
-```markdown
----
-title: "ADR — <decisione in una riga>"
-type: decision
-<<<<<<< HEAD
-status: accepted | superseded | deprecated
-=======
-status: proposed | accepted | superseded | deprecated
->>>>>>> laraxot/dev
-created: AAAA-MM-GG
-updated: AAAA-MM-GG
-issues: []
----
-=======
 ## Metodo
->>>>>>> .merge_file_b0gqLx
 
-Un ADR solo per una scelta difficile da invertire, sorprendente o frutto di un trade-off reale. Non è un diario. Una modifica sostanziale crea un nuovo ADR e segna il vecchio `superseded` (con `superseded_by`).
+Un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale. Non è un diario ne' una spiegazione retroattiva inventata. Una modifica sostanziale crea un nuovo ADR e segna il vecchio `superseded` (con `superseded_by`); le decisioni vanno verificate contro codice e test correnti.
 Il nome del file è `NNNN-argomento-in-kebab-case.md`, senza date (la data sta nella frontmatter): lo impone `Modules/Xot/tests/Unit/Docs/AdrFilenamesAreNumberedTest.php`.
 Eccezioni: `README.md`, `INDEX.md`/`index.md`, `0000-template.md` e i puntatori `status: superseded`.
 Regola canonica: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md); standard condivisi: [Xot ADR](../../../Xot/docs/adr/README.md); template: [0000-template](0000-template.md).
 
 ## Formato
 
-<<<<<<< .merge_file_wO47Wl
-<<<<<<< HEAD
-=======
-## Driver
-Facoltativa: vincoli, rischi e obiettivi che pesano sulla scelta.
-
->>>>>>> laraxot/dev
-## Decisione
-Cosa si fa, in concreto, e dove sta nel codice.
-=======
 Frontmatter: `title`, `type: decision`, `status` (`proposed`, `accepted`, `deprecated`, `superseded`), `superseded_by` se superato, `created`, `updated`, `module`, `decision-makers`. Sezioni `##` in italiano, in quest'ordine:
->>>>>>> .merge_file_b0gqLx
 
 1. `Contesto`: fatti, vincoli e la domanda.
-2. `Driver della decisione`.
+2. `Driver della decisione`: facoltativa, vincoli, rischi e obiettivi che pesano sulla scelta.
 3. `Alternative scartate`: ogni alternativa seria con il motivo.
-4. `Decisione`: cosa si fa e dove sta nel codice.
-5. `Conseguenze`: buone e cattive.
-6. `Conferma`: come si controlla che il codice rispetti la decisione (test con percorso che esiste, comando eseguibile da `laravel/`, o regola di revisione). Se non c'è un controllo automatico lo dice: «Nessuna conferma automatica oggi; proposta: …».
+4. `Decisione`: cosa si fa, in concreto, e dove sta nel codice.
+5. `Conseguenze`: pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
+6. `Conferma`: facoltativa, controllo ripetibile (test con percorso che esiste, comando eseguibile da `laravel/`, o regola di revisione). Se non c'è un controllo automatico lo dice: «Nessuna conferma automatica oggi; proposta: …». La presenza dell'ADR non prova l'implementazione.
 
-<<<<<<< .merge_file_wO47Wl
-## Conseguenze
-Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
-<<<<<<< HEAD
-```
-
-## Decisioni
-
-=======
-
-## Conferma
-Facoltativa: controllo ripetibile (test, guard source-level, review). La presenza dell'ADR non prova l'implementazione.
-
-## Verifica
-Comandi e test che esistono davvero; i path `Modules/...php` citati devono esistere.
-```
+Se il codice di oggi contraddice l'ADR si aggiunge `## Stato attuale` con ciò che il codice fa davvero (file e riga); la storia non si riscrive. `## Verifica` elenca comandi e test che esistono davvero; i path `Modules/...php` citati devono esistere.
 
 Almeno un ADR per pacchetto e' "sostanziale": ha anche `## Driver` e `## Conferma`.
-
-## Decisioni
-
-- [Delega opzionale a Cms per i dati dei blocchi](optional-cms-delegation-for-block-data.md) — UI chiama il resolver di Cms per nome stringa, mai con `use`, e funziona senza Cms.
-- [Scoperta dei blocchi per cartella](block-discovery-by-filament-blocks-folder.md) — i blocchi sono le classi in `app/Filament/Blocks` di ogni modulo; il nome deriva dalla classe.
-- [Vista mancante: tipo sì, contenuto no](missing-block-view-shows-type-not-content.md) — un blocco rotto mostra un avviso con vista e tipo, mai i suoi dati.
-- [Blocchi UI localizzati dal CMS](ui-blocks-use-cms-localization.md) — la localizzazione passa dal CMS quando c'è, con fallback autonomo; il meccanismo è nell'ADR sulla delega opzionale.
-- [UI è il layer condiviso e non possiede né autorizza il dominio](ui-does-not-authorize-domain-data.md) — contratti mappa/geocoding con fallback Null; query e policy restano al modulo owner (status `proposed`).
->>>>>>> laraxot/dev
-=======
-Se il codice di oggi contraddice l'ADR si aggiunge `## Stato attuale` con ciò che il codice fa davvero (file e riga); la storia non si riscrive.
 
 ## Decisioni
 
@@ -137,6 +51,8 @@ Se il codice di oggi contraddice l'ADR si aggiunge `## Stato attuale` con ciò c
 | [0006](0006-ui-does-not-authorize-domain-data.md) | proposed | UI è il layer di presentazione e contratti; non possiede né autorizza i dati di dominio (Geo). | nessun test; i contratti e i Null esistono ma nessuno li usa |
 
 Puntatori (`superseded`, senza numero): [id-column-mandatory-on-tables](0002-idcolumn-mandatory-on-tables.md) → 0002; [optional-cms-delegation-for-block-data](0004-optional-cms-delegation-for-block-data.md) → 0004.
+
+Anche le varianti non numerate restano indicizzate qui: [Delega opzionale a Cms per i dati dei blocchi](optional-cms-delegation-for-block-data.md), [Scoperta dei blocchi per cartella](block-discovery-by-filament-blocks-folder.md), [Vista mancante: tipo sì, contenuto no](missing-block-view-shows-type-not-content.md), [Blocchi UI localizzati dal CMS](ui-blocks-use-cms-localization.md), [UI è il layer condiviso e non possiede né autorizza il dominio](ui-does-not-authorize-domain-data.md).
 
 ## Stato di copertura (misurato il 2026-11-26)
 
@@ -165,4 +81,3 @@ Questo indice appartiene a **module_ui_fila5**: ogni decisione su codice, domini
 - **BMAD**: la story owner-local conserva `scope`, `must_not_change`, `evidence`, `approval_required` nei cambi rischiosi.
 - **ECC**: nessun marker di merge; distinguere la prova eseguita dal semplice riferimento a un test; se la conferma non è disponibile segnare `non eseguita`.
 - **Second Brain**: QMD/Graphify e `.harness/memory/{facts,lessons}.md` sono puntatori a evidenza datata, non copie degli ADR. [Runbook](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md) · [Rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
->>>>>>> .merge_file_b0gqLx

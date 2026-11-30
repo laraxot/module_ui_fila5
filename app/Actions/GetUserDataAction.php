@@ -16,11 +16,8 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Dati dell'utente autenticato (identità, ruolo, permessi, impostazioni del profilo).
  *
-<<<<<<< .merge_file_Vfr9OW
-=======
  * @see docs/contracts/get-user-data-action.md
  *
->>>>>>> .merge_file_achFCc
  * @contract docs/contracts/get-user-data-action.md
  */
 class GetUserDataAction

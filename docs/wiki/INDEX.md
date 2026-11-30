@@ -9,17 +9,7 @@ qmd: "ui module wiki index filament second brain"
 issues:
 discussions:
 related:
-<<<<<<< HEAD
   - "./AGENTS.md"
-=======
-<<<<<<< HEAD
-  - "./agents.md"
-
-- "./AGENTS.md"
-=======
-  - "./AGENTS.md"
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - "./bmad-method.md"
   - "./context-compression.md"
   - "./log.md"
@@ -30,11 +20,8 @@ related:
 
 ## AI / second brain
 
-- [hackernoon-ai-coding-tips-progetto corrente-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-progetto corrente-map.md)
-- [hackernoon-ai-coding-tips-progetto corrente-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-progetto corrente-map.md)
 - [hackernoon-ai-coding-tips-fixcity-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md)
-- [hackernoon-ai-coding-tips-progetto corrente-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-progetto corrente-map.md)
-- [hackernoon-ai-coding-tips-<nome progetto>-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-<nome progetto>-map.md)
+- [hackernoon-ai-coding-tips-laraxot-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-laraxot-map.md)
 - [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
 - [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
 - [ai-harness-module-discipline](../../docs/wiki/concepts/ai-harness-module-discipline.md)

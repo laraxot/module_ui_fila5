@@ -8,17 +8,7 @@ tags: [architecture, patterns, decisions, anti-patterns, blade, filament, compon
 updated: "2026-07-28"
 related:
   - ./README.md
-<<<<<<< HEAD
   - ./index.md
-=======
-<<<<<<< HEAD
-  - ./INDEX.md
-
-- ./index.md
-=======
-  - ./index.md
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
   - ./TROUBLESHOOTING.md
 ---
 
@@ -367,11 +357,8 @@ Quando aggiungi feature nuova a UI:
 ## 📖 Riferimenti Correlati
 
 - [README](./README.md) — Overview modulo
-<<<<<<< HEAD
-=======
 - [INDEX](./INDEX.md) — Documentazione index completo
 
->>>>>>> laraxot/dev
 - [INDEX](./index.md) — Documentazione index completo
 
 - [INDEX](./index.md) — Documentazione index completo

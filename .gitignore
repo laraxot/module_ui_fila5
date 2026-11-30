@@ -203,24 +203,9 @@ audit-coverage/
 .qwen/
 .php-cs-fixer.php
 .php-cs-fixer.dist.php
-<<<<<<< .merge_file_Fbl0Ot
-<<<<<<< HEAD
-=======
 tests/coverage-*.*
 docs/screenshots/
->>>>>>> laraxot/dev
 
-# screenshot di comparazione visiva (artefatti locali)
-docs/project/visual-comparison/
-docs/visual-comparison/
-=======
-
-# screenshot di comparazione visiva (artefatti locali)
-docs/project/visual-comparison/
-docs/visual-comparison/
-tests/coverage-*.*
-docs/screenshots/
-tests/coverage-*.*
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
@@ -248,4 +233,3 @@ ruvector.db
 # Dipendenze: mai nel repo di un modulo/tema, a qualsiasi profondita' (ADR Xot 0044)
 node_modules/
 vendor/
->>>>>>> .merge_file_X7oSRt

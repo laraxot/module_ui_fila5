@@ -28,11 +28,7 @@ uses(TestCase::class);
  */
 $themeModel = /** @return class-string<BaseModel> */ static function (string $class = 'Modules\UI\Models\Theme'): string {
     if (! is_a($class, BaseModel::class, true)) {
-<<<<<<< .merge_file_9bo4Zi
-        Assert::fail('Theme model must extend ' . BaseModel::class . '.');
-=======
         Assert::fail('Theme model must extend '.BaseModel::class.'.');
->>>>>>> .merge_file_2LUyio
     }
 
     return $class;

@@ -1,13 +1,5 @@
 ---
-<<<<<<< HEAD
 title: "Direttive Filament nel layout UI (progetti senza Cms)"
-=======
-<<<<<<< .merge_file_qpHdt8
-title: "Direttive Filament nel layout UI (PTVX senza Cms)"
-=======
-title: "Direttive Filament nel layout UI (progetti senza Cms)"
->>>>>>> .merge_file_ClD86L
->>>>>>> laraxot/dev
 type: story
 status: done
 module: UI
@@ -57,16 +49,6 @@ Nei layout Blade che ospitano componenti Filament/Livewire (stessi obblighi di
 - PHPStan e rendering del layout in ambiente non produttivo;
 - il gate Pest completo resta dipendente dalla disponibilità del database di test.
 
-## Acceptance criteria
-
-<<<<<<< HEAD
-- [x] Nei progetti senza `Cms` non viene introdotto `Modules/Cms` né file Cms inesistenti.
-- [x] Layout UI/User: `@filamentStyles` nel `head`, `@filamentScripts` e notifications nudo nel `body`.
-=======
-<<<<<<< .merge_file_qpHdt8
-- [x] Il layout reale contiene `@filamentStyles` nel `head`.
-- [x] Il layout reale contiene `@filamentScripts` nel `body`.
-- [x] Nessun file Cms inesistente viene introdotto.
 ## Religione portfolio
 
 `Cms` **non** sta in `base_ptvx_fila5` e non va introdotto. Il contratto
@@ -90,10 +72,5 @@ Obblighi (stessi di `cms::head` / `cms::foot` altrove):
 
 - [x] Nessun `Modules/Cms` nel checkout PTVX.
 - [x] Layout UI/User: Styles + Scripts + notifications nudo.
-=======
-- [x] Nei progetti senza `Cms` non viene introdotto `Modules/Cms` né file Cms inesistenti.
-- [x] Layout UI/User: `@filamentStyles` nel `head`, `@filamentScripts` e notifications nudo nel `body`.
->>>>>>> .merge_file_ClD86L
->>>>>>> laraxot/dev
 - [x] Pest `FilamentLayoutDirectivesTest` verde (file-read, no DB).
 - [x] Memoria portfolio aggiornata col mapping Cms→UI.

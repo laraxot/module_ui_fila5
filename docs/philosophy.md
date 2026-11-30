@@ -248,18 +248,7 @@ Modules/UI/
 └── CHANGELOG.md
 ```
 
-<<<<<<< .merge_file_4RTo7G
-<<<<<<< HEAD
-=======
-(`ARCHITECTURE.md`, `TESTING.md`, `GETTING_STARTED.md` and `PHILOSOPHY.md` were moved from the module root into `docs/root-md-files/` and `docs/` proper; they are inside the collapsed `docs/` entry above.)
-
-├── ARCHITECTURE.md
-
->>>>>>> laraxot/dev
 (`architecture.md`, `testing.md`, `GETTING_STARTED.md` and `PHILOSOPHY.md` were moved from the module root into `docs/root-md-files/` and `docs/` proper; they are inside the collapsed `docs/` entry above.)
-=======
-(`ARCHITECTURE.md`, `TESTING.md`, `GETTING_STARTED.md` and `PHILOSOPHY.md` were moved from the module root into `docs/root-md-files/` and `docs/` proper; they are inside the collapsed `docs/` entry above.)
->>>>>>> .merge_file_xlQn2s
 
 ├── architecture.md
 └── CHANGELOG.md
@@ -1288,29 +1277,7 @@ Core functionality tests pass:
 ### Core Documentation
 
 - [README.md](./README.md) — Module overview
-<<<<<<< .merge_file_4RTo7G
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — System architecture
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — System architecture
 - [architecture.md](./architecture.md) — System architecture
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — System architecture
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — System architecture
-=======
->>>>>>> laraxot/dev
-- [architecture.md](./architecture.md) — System architecture
-- [architecture.md](./architecture.md) — System architecture
-- [architecture.md](./architecture.md) — System architecture
-- [architecture.md](./architecture.md) — System architecture
-- [architecture.md](./architecture.md) — System architecture
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-=======
-- [ARCHITECTURE.md](../ARCHITECTURE.md) — System architecture
->>>>>>> .merge_file_xlQn2s
 - [patterns.md](./patterns.md) — Design patterns and workflows
 - [icon-system.md](icons/icon-system.md) — Icon system details
 

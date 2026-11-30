@@ -3,10 +3,7 @@ title: "Correzioni e Audit Qualità - Modulo UI (PHPStan Level 10)"
 qmd: "ui phpstan fixes md"
 type: note
 tags: [documentation]
-<<<<<<< HEAD
-=======
 created: 2025
->>>>>>> laraxot/dev
 ---
 
 # Correzioni e Audit Qualità - Modulo UI (PHPStan Level 10)
@@ -96,8 +93,6 @@ if (isset($record->attribute)) {
 ## Verification
 - UI module is compliant with current PHPStan configuration.
 - PHPInsights quality >94% across all metrics.
-<<<<<<< HEAD
-=======
 
 ---
 
@@ -1071,4 +1066,3 @@ Quando serve fare type narrowing di una variabile usata più volte, estrarre il 
 ---
 
 *Ultimo aggiornamento: 11 Novembre 2025*
->>>>>>> laraxot/dev
