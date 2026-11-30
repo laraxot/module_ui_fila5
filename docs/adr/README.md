@@ -47,7 +47,7 @@ Se il codice di oggi contraddice l'ADR si aggiunge `## Stato attuale` con ciò c
 | [0005](0005-ui-blocks-use-cms-localization.md) | accepted | Testi e URL dei blocchi arrivano dai dati del CMS, con ripiego autonomo. | stessi test di 0004; il divieto di testi nel codice è solo revisione |
 | [0006](0006-ui-does-not-authorize-domain-data.md) | proposed | UI è il layer di presentazione e contratti; non possiede né autorizza i dati di dominio (Geo). | nessun test; i contratti e i Null esistono ma nessuno li usa |
 
-Puntatori (`superseded`, senza numero): [id-column-mandatory-on-tables](id-column-mandatory-on-tables.md) → 0002; [optional-cms-delegation-for-block-data](optional-cms-delegation-for-block-data.md) → 0004.
+Puntatori (`superseded`, senza numero): [id-column-mandatory-on-tables](0002-idcolumn-mandatory-on-tables.md) → 0002; [optional-cms-delegation-for-block-data](0004-optional-cms-delegation-for-block-data.md) → 0004.
 
 ## Stato di copertura (misurato il 2026-11-26)
 
