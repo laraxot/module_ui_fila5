@@ -32,7 +32,7 @@ canonico senza data via [docs-clean.md](../../../../bashscripts/docs/prompts/doc
 - `phpstan-fixes.md` (canon; snapshot month → `*-historical.md` + stub)
 - `translations-update.md`
 - `wiki/troubleshooting/*-2026-*.md`
-- collisione case: `ARCHITECTURE_2025.md` / `architecture-2025.md` / `architecture_2025.md`
+- collisione case: `ARCHITECTURE_2025.md` / `architecture.md` / `architecture_2025.md`
 
 ```bash
 python3 -I bashscripts/tools/docs/md-filenames.py check --paths laravel/Modules/UI/docs
