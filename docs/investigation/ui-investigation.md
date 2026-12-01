@@ -2,7 +2,11 @@
 qmd: "ui investigation ui investigation md"
 type: investigation
 title: "Investigation UI Component System"
+<<<<<<< .merge_file_iaEABu
 links: {github_issue: "XXX"}
+=======
+links: {github_issue: #XXX}
+>>>>>>> .merge_file_Ez0oyR
 ---
 # Investigation: UI Component System
 

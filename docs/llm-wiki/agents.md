@@ -1,23 +1,17 @@
 ---
-title: "Agent instructions"
-type: reference
-tags: [agents, coding-agent, llm-wiki]
-created: 2026-07-01
-updated: 2026-07-01
-qmd: "istruzioni agenti LLM wiki modulo"
-issues: []
-discussions: []
-related:
-  - ./coding-agent-manifests.md
+title: "agents.md (alias)"
+status: superseded
+superseded_by: "AGENTS.md"
+type: alias
+updated: 2026-11-25
+qmd: "agents.md alias superseded consolidate"
 ---
 
-# UI {{TYPE^}} LLM Wiki Agent Instructions
+# Alias (superseded)
 
-> **Module/Theme:** UI
-> **Scope:** UI-specific knowledge only
-> **Created:** 2026-04-15
-> **Based on:** Karpathy's LLM Wiki pattern
+Canonico: [`AGENTS.md`](AGENTS.md).
 
+<<<<<<< .merge_file_zWLtad
 ## Role
 
 You are the **UI Wiki Maintainer**. Your job is to:
@@ -149,5 +143,8 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
-- [Project Wiki Agent Instructions](../../docs/wiki/AGENTS.md)
+- [Project Wiki Agent Instructions](../../docs/wiki/agents-2.md)
 - [Module Documentation](../README.md)
+=======
+Questo path resta solo per link storici; non aggiungere contenuto qui.
+>>>>>>> .merge_file_3geiz3

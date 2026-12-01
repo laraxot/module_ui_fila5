@@ -52,14 +52,22 @@ phpstan-fixes-november-2025.md
 bugfix-icons-missing-2025-01-27.md
 notify-quality-gate-resolution-2026-07-28.md
 copilot-redundancy-audit-2026-05-25.md
+<<<<<<< .merge_file_ouqPnN
+=======
 phpstan-fixes-2025.md
+>>>>>>> .merge_file_OsQgui
+phpstan-fixes-4.md
 dry-kiss-analysis-2025-10-15.md
 architecture-2025.md
 roadmap-2025.md
 phpstan-fixes-january-2025.md
 notify-user-git-push-resolution-2026-07-28.md
 phpstan-fixes-gennaio-2025.md
+<<<<<<< .merge_file_ouqPnN
+=======
 redundancy-audit-2026-05-21.md
+>>>>>>> .merge_file_OsQgui
+redundancy-audit-2.md
 
 # No numbered Markdown duplicates
 *-[0-9].md

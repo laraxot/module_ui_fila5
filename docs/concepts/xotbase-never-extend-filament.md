@@ -1,5 +1,9 @@
 ---
+<<<<<<< .merge_file_WDyX0o
 title: "UI — mai Filament\\*, sempre XotBase*"
+=======
+title: "UI — mai Filament\*, sempre XotBase*"
+>>>>>>> .merge_file_q76LLK
 type: concept
 module: UI
 tags: [ui, filament, xotbase, architecture]

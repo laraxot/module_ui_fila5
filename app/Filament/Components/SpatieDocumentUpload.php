@@ -18,8 +18,13 @@ final class SpatieDocumentUpload
     /**
      * Configurazione base per upload documenti con collection specifica.
      *
+<<<<<<< .merge_file_TbWwKO
      * @param  string  $name  Nome del campo
      * @param  string  $collection  Nome della media collection
+=======
+     * @param string $name       Nome del campo
+     * @param string $collection Nome della media collection
+>>>>>>> .merge_file_L7W4nC
      */
     public static function make(string $name, string $collection): SpatieMediaLibraryFileUpload
     {
@@ -96,10 +101,17 @@ final class SpatieDocumentUpload
     /**
      * Upload documento generico con collection personalizzata.
      *
+<<<<<<< .merge_file_TbWwKO
      * @param  string  $name  Nome del campo
      * @param  string  $collection  Nome della collection
      * @param  array<string>  $mimeTypes  Tipi MIME accettati
      * @param  int  $maxSize  Dimensione massima in KB
+=======
+     * @param string        $name       Nome del campo
+     * @param string        $collection Nome della collection
+     * @param array<string> $mimeTypes  Tipi MIME accettati
+     * @param int           $maxSize    Dimensione massima in KB
+>>>>>>> .merge_file_L7W4nC
      */
     public static function custom(
         string $name,

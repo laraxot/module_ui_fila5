@@ -90,8 +90,13 @@ class UserCalendarWidget extends XotBaseSchemaWidget
      * @SuppressWarnings("PHPMD.UnusedFormalParameter")
      */
     /**
+<<<<<<< .merge_file_3t1eD4
      * @param  array<string, mixed>|null  $view
      * @param  array<string, mixed>|null  $resource
+=======
+     * @param array<string, mixed>|null $view
+     * @param array<string, mixed>|null $resource
+>>>>>>> .merge_file_vUvmau
      */
     public function onDateSelect(string $start, ?string $end, bool $allDay, ?array $view, ?array $resource): void
     {

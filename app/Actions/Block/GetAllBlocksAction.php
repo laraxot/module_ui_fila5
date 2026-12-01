@@ -16,7 +16,18 @@ use Webmozart\Assert\Assert;
 use function Safe\realpath;
 
 /**
+<<<<<<< .merge_file_O3r9KP
+<<<<<<< .merge_file_76ndDr
+=======
+ * Blocchi del page builder trovati in app/Filament/Blocks di ogni modulo.
+ *
+>>>>>>> .merge_file_SNlU9r
  * @see docs/contracts/get-all-blocks-action.md
+=======
+ * Blocchi del page builder trovati in app/Filament/Blocks di ogni modulo.
+ *
+ * @see Modules/UI/docs/contracts/get-all-blocks-action.md
+>>>>>>> .merge_file_fwKi9X
  *
  * @contract docs/contracts/get-all-blocks-action.md
  */
