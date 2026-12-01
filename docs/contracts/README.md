@@ -31,6 +31,10 @@ Il rischio che i contratti descrivono è un altro: dati personali esposti all'in
 | Invarianti non dimostrate | 8 |
 | Contratti riletti contro il sorgente e i test il 2026-11-26 | 6 su 6 |
 
+Il docblock dell'Action rimanda al file con il marker `@contract docs/contracts/<file>.md`, quello verificato dai test; la
+riga legacy `Contratto di comportamento: docs/contracts/<file>.md` può restare. Chi cambia il comportamento aggiorna il
+contratto nello stesso commit.
+
 I group sono stati aggiunti il 2026-11-26 a `tests/Unit/GetAllIconsActionTest.php` (solo annotazione, nessun test nuovo). Un group non garantisce che il test sia verde: i test non sono stati rieseguiti in questo passaggio (Pest scrive sul database di sviluppo).
 
 ## Contratti

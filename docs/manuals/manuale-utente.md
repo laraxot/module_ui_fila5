@@ -5,7 +5,7 @@ status: active
 module: UI
 screenshot: assets/login.webp
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-01
 qmd: "manuale utente ui pannello admin dashboard impostazioni selettore tema screenshot reali"
 ---
 
@@ -133,3 +133,21 @@ nessuna pagina del modulo è assegnata al cluster `Test` (`app/Filament/Clusters
 - Configurazione: [UIConfigData](../../app/Datas/UIConfigData.php), [DarkModeSwitcherWidget](../../app/Filament/Widgets/DarkModeSwitcherWidget.php)
 - Widget della dashboard: [StatWithIconWidget](../../app/Filament/Widgets/StatWithIconWidget.php), [TestWidget](../../app/Filament/Widgets/TestWidget.php), [vista stat-with-icon](../../resources/views/filament/widgets/stat-with-icon.blade.php)
 - Altri documenti del modulo: [filosofia](../philosophy.md), [componenti form](../form-components.md), [colonne tabella](../table-columns.md), [widget](../widgets.md), [blocchi e CMS](../blocks-and-cms.md)
+
+## Riferimenti semantici per gli agenti AI (@see)
+
+Percorsi verificati che il manuale descrive; usarli per aprire il codice
+esatto invece di ricercarlo.
+
+@see laravel/Modules/UI/app/Providers/Filament/AdminPanelProvider.php
+@see laravel/Modules/UI/app/Filament/Pages/Dashboard.php
+@see laravel/Modules/UI/app/Filament/Pages/SettingPage.php
+@see laravel/Modules/UI/app/Filament/Clusters/Test.php
+@see laravel/Modules/UI/app/Filament/Widgets/DarkModeSwitcherWidget.php
+@see laravel/Modules/UI/app/Filament/Widgets/StatWithIconWidget.php
+@see laravel/Modules/UI/app/Filament/Widgets/TestWidget.php
+@see laravel/Modules/UI/app/Datas/UIConfigData.php
+@see laravel/Modules/UI/resources/views/filament/widgets/stat-with-icon.blade.php
+@see laravel/Modules/UI/docs/manuals/screenshots.json
+@see laravel/Modules/Xot/app/Filament/Widgets/XotBaseWidget.php
+@see laravel/Modules/Xot/app/Providers/Filament/XotBasePanelProvider.php

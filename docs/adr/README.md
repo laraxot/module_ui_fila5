@@ -3,22 +3,23 @@ title: "ADR — UI"
 type: index
 module: UI
 tags: [adr, decisioni, ui, blocchi, filament]
-created: 2026-11-23
-updated: 2026-11-26
+created: 2026-11-18
+updated: 2026-11-27
 owner: UI
 qmd: "UI ADR architecture decision record MADR NNNN-slug IDColumn blocchi CMS conferma copertura"
 ---
 
 # ADR del modulo UI
 
-Il **perché** delle scelte sul layer di presentazione condiviso: come si scoprono i blocchi del page builder, cosa mostra un blocco rotto, come UI localizza i blocchi senza dipendere da Cms,
-perché ogni tabella Filament ha una colonna `id` con ancora, e fin dove arriva la responsabilità di UI sui dati di dominio.
+UI è un modulo di base usato da Cms, dai temi e dai pannelli: le sue decisioni riguardano soprattutto **i confini** (cosa UI può sapere degli altri moduli, cosa non autorizza) e **i blocchi di contenuto** (come si trovano, come si localizzano, come si disegnano quando sono rotti).
+
+**Quando leggerli**: prima di importare una classe di un altro modulo in UI, di aggiungere o rinominare un blocco del page builder, di cambiare cosa mostra `x-ui::render.block`, o di far decidere a un componente UI chi può vedere un dato di dominio.
 
 Leggili prima di cambiare `GetAllBlocksAction`, `Render/Block.php`, `IDColumn` o i contratti Map/Geocoding. Cosa promettono le singole Action: [contratti](../contracts/README.md).
 
 ## Metodo
 
-Un ADR solo per una scelta difficile da invertire, sorprendente o frutto di un trade-off reale. Non è un diario. Una modifica sostanziale crea un nuovo ADR e segna il vecchio `superseded` (con `superseded_by`).
+Un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale. Non è un diario ne' una spiegazione retroattiva inventata. Una modifica sostanziale crea un nuovo ADR e segna il vecchio `superseded` (con `superseded_by`); le decisioni vanno verificate contro codice e test correnti.
 Il nome del file è `NNNN-argomento-in-kebab-case.md`, senza date (la data sta nella frontmatter): lo impone `Modules/Xot/tests/Unit/Docs/AdrFilenamesAreNumberedTest.php`.
 Eccezioni: `README.md`, `INDEX.md`/`index.md`, `0000-template.md` e i puntatori `status: superseded`.
 Regola canonica: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md); standard condivisi: [Xot ADR](../../../Xot/docs/adr/README.md); template: [0000-template](0000-template.md).
@@ -28,13 +29,15 @@ Regola canonica: [action-behavioral-contract](../../../Xot/docs/rules/action-beh
 Frontmatter: `title`, `type: decision`, `status` (`proposed`, `accepted`, `deprecated`, `superseded`), `superseded_by` se superato, `created`, `updated`, `module`, `decision-makers`. Sezioni `##` in italiano, in quest'ordine:
 
 1. `Contesto`: fatti, vincoli e la domanda.
-2. `Driver della decisione`.
+2. `Driver della decisione`: facoltativa, vincoli, rischi e obiettivi che pesano sulla scelta.
 3. `Alternative scartate`: ogni alternativa seria con il motivo.
-4. `Decisione`: cosa si fa e dove sta nel codice.
-5. `Conseguenze`: buone e cattive.
-6. `Conferma`: come si controlla che il codice rispetti la decisione (test con percorso che esiste, comando eseguibile da `laravel/`, o regola di revisione). Se non c'è un controllo automatico lo dice: «Nessuna conferma automatica oggi; proposta: …».
+4. `Decisione`: cosa si fa, in concreto, e dove sta nel codice.
+5. `Conseguenze`: pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
+6. `Conferma`: facoltativa, controllo ripetibile (test con percorso che esiste, comando eseguibile da `laravel/`, o regola di revisione). Se non c'è un controllo automatico lo dice: «Nessuna conferma automatica oggi; proposta: …». La presenza dell'ADR non prova l'implementazione.
 
-Se il codice di oggi contraddice l'ADR si aggiunge `## Stato attuale` con ciò che il codice fa davvero (file e riga); la storia non si riscrive.
+Se il codice di oggi contraddice l'ADR si aggiunge `## Stato attuale` con ciò che il codice fa davvero (file e riga); la storia non si riscrive. `## Verifica` elenca comandi e test che esistono davvero; i path `Modules/...php` citati devono esistere.
+
+Almeno un ADR per pacchetto e' "sostanziale": ha anche `## Driver` e `## Conferma`.
 
 ## Decisioni
 
@@ -48,6 +51,8 @@ Se il codice di oggi contraddice l'ADR si aggiunge `## Stato attuale` con ciò c
 | [0006](0006-ui-does-not-authorize-domain-data.md) | proposed | UI è il layer di presentazione e contratti; non possiede né autorizza i dati di dominio (Geo). | nessun test; i contratti e i Null esistono ma nessuno li usa |
 
 Puntatori (`superseded`, senza numero): [id-column-mandatory-on-tables](0002-idcolumn-mandatory-on-tables.md) → 0002; [optional-cms-delegation-for-block-data](0004-optional-cms-delegation-for-block-data.md) → 0004.
+
+Anche le varianti non numerate restano indicizzate qui: [Delega opzionale a Cms per i dati dei blocchi](optional-cms-delegation-for-block-data.md), [Scoperta dei blocchi per cartella](block-discovery-by-filament-blocks-folder.md), [Vista mancante: tipo sì, contenuto no](missing-block-view-shows-type-not-content.md), [Blocchi UI localizzati dal CMS](ui-blocks-use-cms-localization.md), [UI è il layer condiviso e non possiede né autorizza il dominio](ui-does-not-authorize-domain-data.md).
 
 ## Stato di copertura (misurato il 2026-11-26)
 
