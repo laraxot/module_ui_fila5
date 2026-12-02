@@ -855,7 +855,11 @@ Quando serve fare type narrowing di una variabile usata più volte, estrarre il 
 - [PHPStan Compliance Report](phpstan-compliance.md)
 - [UI Module README](README.md)
 - [UI Module README](readme.md)
+<<<<<<< .merge_file_9UBIPD
 - [Architecture Rules](archive/architecture-rules.md)
+=======
+- [Architecture Rules](archive/architecture_rules.md)
+>>>>>>> .merge_file_imq8yF
 
 ---
 
@@ -1057,7 +1061,11 @@ Quando serve fare type narrowing di una variabile usata più volte, estrarre il 
 - [PHPStan Level 10 Documentation](https://phpstan.org/user-guide/rule-levels)
 - [PHPStan Compliance Report](phpstan-compliance.md)
 - [UI Module README](README.md)
+<<<<<<< .merge_file_9UBIPD
 - [Architecture Rules](archive/architecture-rules.md)
+=======
+- [Architecture Rules](archive/architecture_rules.md)
+>>>>>>> .merge_file_imq8yF
 
 ---
 
