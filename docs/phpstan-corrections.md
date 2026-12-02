@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< .merge_file_AmOwcm
->>>>>>> laraxot/dev
 ---
 title: "PHPStan Corrections - Modulo UI"
 qmd: "ui phpstan corrections md"
@@ -8,9 +5,6 @@ type: note
 tags: [documentation]
 ---
 
-<<<<<<< HEAD
->>>>>>> .merge_file_aMlxyA
->>>>>>> laraxot/dev
 # PHPStan Corrections - Modulo UI
 
 **Data:** 17 Agosto 2025  
@@ -135,11 +129,5 @@ La maggior parte degli errori rimanenti sono dovuti alla **incompatibilità Lara
 
 Il **80% degli errori PHPStan nel modulo UI** è stato risolto con successo. I rimanenti errori sono principalmente dovuti alla **incompatibilità temporanea Larastan + Laravel 12**.
 
-<<<<<<< HEAD
-<<<<<<< .merge_file_AmOwcm
-Il **codice è funzionalmente corretto** e ora rispetta gli standard di tipizzazione PHP per tutti i componenti personalizzati.
-Il **codice è funzionalmente corretto** e ora rispetta gli standard di tipizzazione PHP per tutti i componenti personalizzati.
->>>>>>> .merge_file_aMlxyA
 
 Il **codice è funzionalmente corretto** e ora rispetta gli standard di tipizzazione PHP per tutti i componenti personalizzati.
->>>>>>> laraxot/dev

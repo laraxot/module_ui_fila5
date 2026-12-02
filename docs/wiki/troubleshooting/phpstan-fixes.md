@@ -2,10 +2,8 @@
 title: "PHPStan Fixes UI"
 type: troubleshooting
 sources:
-<<<<<<< HEAD
   - "/tmp/phpstan_ptvx_fila5/modules/UI.json"
   - "/tmp/phpstan-wave/UI.tsv"
->>>>>>> laraxot/dev
 confidence: verified
 created: 2026-05-06
 updated: 2026-11-17
@@ -13,33 +11,6 @@ tags: [phpstan, ui, filament, component, geo-boundary, view-string]
 qmd: "UI phpstan fixes LocationSelector AuditCoverage ThemeMetadataData GroupColumn zero view-string"
 ---
 
-<<<<<<< HEAD
-<<<<<<< .merge_file_3IVxHb
-# PHPStan Fixes - 2026-05-06
-
-## Issue: Modules\UI\Filament\Forms\Components\IconPicker
-
-PHPStan reported:
-- `varTag.variableNotFound`: `Variable $packsOptions in PHPDoc tag @var does not exist`.
-
-## Root Cause
-Likely a ghost error or a mismatched file version. Grep didn't find the variable.
-
-## Issue: Modules\UI\Filament\Forms\Components\InlineDatePicker
-
-PHPStan reported:
-- `return.type`: `getViewData()` and `generateCalendarData()` return `array` instead of `array<string, mixed>`.
-
-## Root Cause
-`array_merge` and `collect()->toArray()` often return `array<mixed, mixed>` or just `array` in PHPStan's view, which violates level 10 strictness when a more specific array type is declared in PHPDoc.
-
-## Fix Strategy
-1. Use explicit type assertions for merged arrays.
-2. Use `Webmozart\Assert\Assert` to validate array shapes.
-
-## Learning
-In level 10, complex array operations like `array_merge` require explicit casting or assertions to maintain specific key/value types in PHPDoc.
->>>>>>> laraxot/dev
 # PHPStan Fixes — UI
 
 ## 2026-11-17 — Modules/UI → 0 (inventario 198 stale → live 14 → 0)
@@ -81,6 +52,3 @@ PHPStan riportava `varTag.variableNotFound` su `$packsOptions` — ghost / misma
 
 `getViewData()` / `generateCalendarData()`: `array` vs `array<string, mixed>` a level max.
 Strategia: assertion di forma array, non ignore.
-<<<<<<< HEAD
->>>>>>> .merge_file_bc7hE3
->>>>>>> laraxot/dev
