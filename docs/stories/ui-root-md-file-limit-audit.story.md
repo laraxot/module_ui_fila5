@@ -92,19 +92,11 @@ find laravel/Modules/UI -maxdepth 1 -iname '*.md' | wc -l
 # 6
 ```
 
-<<<<<<< .merge_file_ATdzML
 Root risultante: `architecture.md`, `CHANGELOG.md`, `GETTING_STARTED.md`, `PHILOSOPHY.md`, `README.md`, `testing.md`.
 
 ## Nota fuori scope
 
 Root risultante: `ARCHITECTURE.md`, `CHANGELOG.md`, `GETTING_STARTED.md`, `PHILOSOPHY.md`, `README.md`, `TESTING.md`.
-=======
-Root risultante: `architecture.md`, `CHANGELOG.md`, `GETTING_STARTED.md`, `philosophy-3.md`, `README.md`, `testing.md`.
-
-## Nota fuori scope
-
-Root risultante: `ARCHITECTURE.md`, `CHANGELOG.md`, `GETTING_STARTED.md`, `philosophy-3.md`, `README.md`, `TESTING.md`.
->>>>>>> .merge_file_j1gmW6
 
 ## Nota fuori scope
 

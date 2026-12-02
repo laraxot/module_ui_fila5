@@ -11,15 +11,7 @@ qmd: "ui documentazione indice naming debt kebab-case wiki bmad"
 
 Ingresso del modulo UI. Nomi: kebab-case, **senza date** nel filename
 ([55-md-conventions](../../../../bashscripts/docs/prompts/55-md-conventions.md)).
-<<<<<<< .merge_file_OUxbrg
-<<<<<<< .merge_file_6SOY2c
-`INDEX.md` (maiuscolo) e' stub superseded → questo file.
-=======
 `index.md` (maiuscolo) e' stub superseded → questo file.
->>>>>>> .merge_file_A8LsBb
-=======
-`index.md` (maiuscolo) e' stub superseded → questo file.
->>>>>>> .merge_file_xEDgYo
 
 ## Orientamento
 
@@ -36,11 +28,7 @@ canonico senza data via [docs-clean.md](../../../../bashscripts/docs/prompts/doc
 
 - `audits/quality-gates.md`
 - `bugfix-*-2025-01-27.md` (+ copie in `archive/`)
-<<<<<<< .merge_file_6SOY2c
 - `phpstan-fixes.md` (canon; snapshot month → `*-historical.md` + stub)
-=======
-- `phpstan-fixes-january.md` / `phpstan-fixes-correzioni-gennaio.md` / `phpstan-fixes-november.md` (+ varianti)
->>>>>>> .merge_file_A8LsBb
 - `translations-update.md`
 - `wiki/troubleshooting/*-2026-*.md`
 - collisione case: `ARCHITECTURE_2025.md` / `architecture-2025.md` / `architecture_2025.md`
@@ -48,7 +36,6 @@ canonico senza data via [docs-clean.md](../../../../bashscripts/docs/prompts/doc
 ```bash
 python3 -I bashscripts/tools/docs/md-filenames.py check --paths laravel/Modules/UI/docs
 ```
-<<<<<<< .merge_file_6SOY2c
 
 ## Mappa delle cartelle
 
@@ -81,10 +68,6 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 | [`tasks/`](tasks/) | 9 |
 | [`themes/`](themes/) | 2 |
 | [`wiki/`](wiki/index.md) | 119 |
-<<<<<<< .merge_file_OUxbrg
-=======
->>>>>>> .merge_file_A8LsBb
-=======
 
 ## Contenuto fuso (origine: INDEX)
 
@@ -93,4 +76,3 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 - [ECC](./ecc/00-index.md)
 - [Audit](./bmad/audit.md)
 - [Piano di miglioramento](./bmad/piano-miglioramento.md)
->>>>>>> .merge_file_xEDgYo

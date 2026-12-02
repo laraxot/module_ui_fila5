@@ -1,11 +1,8 @@
-<<<<<<< .merge_file_Awx0RY
 ---
 title: "Manuale d'uso per attori — UI"
 type: note
 qmd: "manuale uso attori duso"
 ---
-=======
->>>>>>> .merge_file_EEsUPd
 # Manuale d'uso per attori — UI
 
 ## Scopo e perimetro

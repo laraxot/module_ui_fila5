@@ -11,7 +11,6 @@ qmd: "agents.md alias superseded consolidate"
 
 Canonico: [`AGENTS.md`](AGENTS.md).
 
-<<<<<<< .merge_file_zWLtad
 ## Role
 
 You are the **UI Wiki Maintainer**. Your job is to:
@@ -145,6 +144,3 @@ Related:
 - [Project Wiki Integration](../../docs/wiki/README.md)
 - [Project Wiki Agent Instructions](../../docs/wiki/agents-2.md)
 - [Module Documentation](../README.md)
-=======
-Questo path resta solo per link storici; non aggiungere contenuto qui.
->>>>>>> .merge_file_3geiz3

@@ -305,13 +305,8 @@ php artisan ui:test-components
 ### 🏗️ **Architettura**
 - [Components Guide](components.md) - Guida completa componenti
 - [Design System](design-system.md) - Sistema design modulare
-<<<<<<< .merge_file_Qp9HCw
 - [Architecture Rules](../archive/architecture-rules-2.md) - Regole architetturali
 - [Best Practices](best-practices-3.md) - Linee guida sviluppo
-=======
-- [Architecture Rules](../archive/architecture-rules.md) - Regole architetturali
-- [Best Practices](best-practices.md) - Linee guida sviluppo
->>>>>>> .merge_file_EOlchn
 
 ### 🔗 **Collegamenti Moduli**
 - **[Xot Module](../../../Xot/docs/README.md)** - Framework core e convenzioni

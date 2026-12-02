@@ -191,11 +191,8 @@ righe stale `saluteora`/`fixcity`/`project_docs`). Refs rotte verso i file elimi
 in `architecture-patterns.md`, `svg-icons-automatic-registration.md`,
 `_archive/svg-icons-automatic-registration.md`, `filament-components-usage.md`,
 `legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
-<<<<<<< .merge_file_sLRGfF
 
 `legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
-=======
->>>>>>> .merge_file_0rWuJV
 `_archive/conflitti_merge_risolti.md`, `_archive/filament_components_usage.md`.
 
 ### Esito verifica
@@ -206,12 +203,9 @@ in `architecture-patterns.md`, `svg-icons-automatic-registration.md`,
   contenuto distinto, non un duplicato: solo naming non conforme (segnalato).
 - Debris `ours+theirs` residui (righe duplicate consecutive) restano in ~35 file NON nel pack
   (es. `readme.md`, `frontend.md`, `studio-card-selector-implementation.md`,
-<<<<<<< .merge_file_sLRGfF
   `overview-extended.md`): non toccati, fuori scope del pack — da instradare a batch dedicato.
 - `docs/raw/root-import/` contiene varianti `-1` dei doc importati (es. `changelog-1.md`):
   non toccate, area `raw/` dichiarata immutable dal wiki schema.
-=======
->>>>>>> .merge_file_0rWuJV
   `overview-extended.md`): non toccati, fuori scope del pack: da instradare a batch dedicato.
 - `docs/raw/root-import/` contiene varianti `-1` dei doc importati (es. `changelog-1.md`):
   non toccate, area `raw/` dichiarata immutable dal wiki schema.

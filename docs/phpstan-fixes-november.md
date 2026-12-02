@@ -9,7 +9,6 @@ qmd: "ui phpstan-fixes-november alias"
 
 <<<<<<< .merge_file_Phhov2
 # Alias
-=======
 # PHPStan Fixes - November 2025
 
 **Data:** 11 Novembre 2025

@@ -28,7 +28,6 @@ Innermost-first strip; tenere frontmatter HEAD; footer project-agnostic (niente 
 ## Gate
 
 PHPStan `Modules/UI`: 0. Commit deferred.
-<<<<<<< .merge_file_m6b95Y
 
 ## Wave docs 2026-11-23
 
@@ -36,6 +35,3 @@ Risolti marker annidati in `Modules/UI/docs` (47 file, strategia innermost-first
 HEAD preferito, lato non vuoto, unione paragrafi unici). Verifica:
 `/bin/grep -rIln '^<<<<<<< \|^>>>>>>> \|^=\{7\}$' laravel/Modules/UI/docs` → vuoto.
 Status: done (docs).
-=======
-PHPStan `Modules/UI`: 0. Commit deferred.
->>>>>>> .merge_file_L8xMSu

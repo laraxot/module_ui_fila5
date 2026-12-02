@@ -16,11 +16,7 @@ tags: [documentation]
 - [wiki/concepts/ponytail-audit.md](./wiki/concepts/ponytail-audit.md)
 
 ## 🎯 **Lettura Essenziale**
-<<<<<<< .merge_file_hXyJbU
 1. [README.md](./readme.md) - Design System e overview componenti.
-=======
-1. [README.md](./README.md) - Design System e overview componenti.
->>>>>>> .merge_file_zBLUiU
 2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Tailwind v4 e Flux UI integration.
 3. [philosophy.md](./philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
 
@@ -51,11 +47,8 @@ tags: [documentation]
 - [Master Index Tema](../../Themes/Sixteen/docs/design-comuni/00-index.md) - Index tema Sixteen
 
 ### Link Bidirezionali - Modulo Cms
-<<<<<<< .merge_file_hXyJbU
 - [Cms Design Comuni Index](../Cms/docs/DESIGN_COMUNI_INDEX.md) - Index completo modulo Cms
 
-=======
->>>>>>> .merge_file_zBLUiU
 - [Cms Design Comuni Index](../Cms/docs/design_comuni_index.md) - Index completo modulo Cms
 - [Cms FAQ](../Cms/docs/design-comuni-faq.md) - Architettura pagina FAQ
 - [Cms Homepage](../Cms/docs/design-comuni-homepage.md) - Analisi homepage
@@ -88,7 +81,6 @@ tags: [documentation]
 - `owenvoke/blade-fontawesome` - Icone FontAwesome
 
 ## 🔗 **Moduli Correlati**
-<<<<<<< .merge_file_hXyJbU
 - [Xot](../../xot/docs/readme.md) - Base framework per i widget.
 - [Cms](../../cms/docs/readme.md) - Layout dei contenuti e blocchi.
 
@@ -118,10 +110,6 @@ tags: [documentation]
 | Hero | ✅ 100% | ✅ 95% | N/A | ✅ 98% |
 | Breadcrumb | ✅ 100% | ✅ 100% | N/A | ✅ 100% |
 | Search | ✅ 100% | ✅ 90% | ⏳ 0% | ⏳ 65% |
-=======
-- [Xot](../../Xot/docs/README.md) - Base framework per i widget.
-- [Cms](../../Cms/docs/README.md) - Layout dei contenuti e blocchi.
->>>>>>> .merge_file_zBLUiU
 
 ---
 

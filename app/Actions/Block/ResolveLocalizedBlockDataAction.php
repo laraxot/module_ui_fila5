@@ -10,11 +10,7 @@ use UnexpectedValueException;
 /**
  * Risolve dati block localizzati; delega al modulo Cms se presente.
  *
-<<<<<<< .merge_file_tHxlw1
  * @see docs/contracts/resolve-localized-block-data-action.md
-=======
- * @see Modules/UI/docs/contracts/resolve-localized-block-data-action.md
->>>>>>> .merge_file_D1pjRo
  *
  * @contract docs/contracts/resolve-localized-block-data-action.md
  */

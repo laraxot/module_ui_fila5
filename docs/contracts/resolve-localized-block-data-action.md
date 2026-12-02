@@ -1,9 +1,5 @@
 ---
-<<<<<<< .merge_file_OMOvoz
 title: "ResolveLocalizedBlockDataAction — contratto"
-=======
-title: "Contratto — ResolveLocalizedBlockDataAction (UI)"
->>>>>>> .merge_file_o9MXmZ
 type: contract
 owner: UI
 status: accepted

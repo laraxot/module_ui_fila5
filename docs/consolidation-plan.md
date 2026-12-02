@@ -78,11 +78,8 @@ Consolidare la documentazione rimuovendo duplicati e file obsoleti, mantenendo u
 - ❌ `phpstan_corrections_summary.md` → Eliminare (duplicato)
 - ❌ `phpstan_radio_badge_fix.md` → Eliminare (duplicato)
 - ✅ `phpstan-compliance.md` → Mantenere (documento principale)
-<<<<<<< .merge_file_umjRLM
 - ✅ `phpstan-fixes-2025.md` → Mantenere (se contiene info aggiuntive)
 
-=======
->>>>>>> .merge_file_H1N54e
 - ✅ `phpstan-fixes-.md` → Mantenere (se contiene info aggiuntive)
 - ✅ `phpstan-corrections-summary.md` → Mantenere
 - ✅ `phpstan-corrections.md` → Mantenere
@@ -138,11 +135,8 @@ Consolidare la documentazione rimuovendo duplicati e file obsoleti, mantenendo u
 
 ## File con Maiuscole (da Rinominare)
 
-<<<<<<< .merge_file_umjRLM
 1. `METODI_DUPLICATI_ANALISI.md` → `metodi-duplicati-analisi.md` (già esiste `metodi-duplicati-analisi.md`)
 
-=======
->>>>>>> .merge_file_H1N54e
 1. `metodi_duplicati_analisi.md` → `metodi-duplicati-analisi.md` (già esiste `metodi-duplicati-analisi.md`)
 
 ## Processo di Consolidamento

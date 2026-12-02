@@ -16,10 +16,4 @@ use Modules\Xot\Actions\File\AssetAction;
  * @deprecated Use AssetAction instead.
  * @see Modules/UI/docs/philosophy.md
  */
-<<<<<<< .merge_file_R4Cizs
 final class UIService {}
-=======
-final class UIService
-{
-}
->>>>>>> .merge_file_v7s2iR
