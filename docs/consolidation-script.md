@@ -19,6 +19,7 @@ rm -f advanced_form_components.md
 rm -f blade_data_handling.md
 rm -f naming_conventions.md
 rm -f phpstan_fixes_2025.md
+rm -f phpstan_fixes.md
 ```
 
 ## File Duplicati da Eliminare
@@ -64,6 +65,7 @@ rm -f naming_rules.md
 
 # PHPStan
 rm -f phpstan_fixes_2025.md
+rm -f phpstan_fixes.md
 rm -f phpstan_corrections_summary.md
 rm -f phpstan_radio_badge_fix.md
 
@@ -76,7 +78,7 @@ rm -f algolia_docsearch.md
 rm -f architecture_rules.md
 rm -f auth_pages.md
 rm -f base_components.md
-rm -f best-practices-3.md
+rm -f best_practices.md
 rm -f blocks_system.md
 rm -f chart_components.md
 rm -f components_guide.md
@@ -95,6 +97,7 @@ mv phpstan-level-10-cleanup-[DATE].md archive/phpstan-level-10-cleanup.md 2>/dev
 
 # Consolidare file PHPStan con date
 # phpstan-fixes-correzioni-gennaio.md → consolidare in phpstan-compliance.md
+# phpstan-fixes.md → consolidare in phpstan-compliance.md
 ```
 
 ## File con Maiuscole da Rinominare

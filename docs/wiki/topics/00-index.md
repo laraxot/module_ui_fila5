@@ -21,10 +21,10 @@ _Fonte: `00-index.md`_
 ## 🪮 Ponytail audit
 
 - [ponytail-audit-over-engineering.md](./ponytail-audit-over-engineering.md)
-- [wiki/concepts/quality-testing-verification.md#ponytail-audit](./wiki/concepts/ponytail-audit.md)
+- [wiki/concepts/ponytail-audit.md](./wiki/concepts/ponytail-audit.md)
 
 ## 🎯 **Lettura Essenziale**
-1. [README.md](./readme.md) - Design System e overview componenti.
+1. [README.md](./README.md) - Design System e overview componenti.
 2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Tailwind v4 e Flux UI integration.
 3. [philosophy.md](./philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
 
@@ -49,7 +49,7 @@ _Fonte: `bmad/00-index.md`_
 
 # Indice BMAD — UI
 
-- [Purpose](../wiki/purpose.md)
+- [Purpose](./purpose.md)
 - [Audit](./audit.md)
 - [Audit dettagliato](./audits/ui-audit.md)
 - [Piano di miglioramento](./piano-miglioramento.md)
@@ -116,5 +116,3 @@ _Fonte: `wiki/00-index.md`_
 - 🏗️ **[Tailwind v4 Upgrade](./filament-v4-theme-upgrade.md)** - Guida alla migrazione verso l'ultima versione di Tailwind.
 - 🛣️ **[Folio & Volt Themes](../archive/struttura-themes-folio.md)** - Gestione dei temi nelle pagine Folio.
 - 🧪 **[Table Layout Enum](./table-layout-enum-complete-guide.md)** - Standardizzazione dei layout tabelle.
-
-## 🧪 *
