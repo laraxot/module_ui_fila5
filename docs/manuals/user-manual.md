@@ -3,25 +3,28 @@ title: "Manuale utente UI"
 type: user-manual
 status: active
 module: UI
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # Manuale utente UI
 
-Integra il [manuale actor-oriented](../manuale-uso-attori.md). UI fornisce componenti riusabili, non autorizzazioni.
+Sintesi rapida. Il dettaglio con le fonti verificabili è nel
+[manuale utente](manuale-utente.md) e nel [manuale actor-oriented](../manuale-uso-attori.md).
+UI fornisce componenti riusabili, non autorizzazioni.
 
 ## Attori e uso
 
 | Attore | Uso verificato |
 |---|---|
-| Utente normale/gruppo | Usa componenti esposti dal modulo funzionale. |
-| Admin/super-admin | Usa widget, form e tabelle secondo policy owner. |
-| Sviluppatore/integratore | Riusa componenti senza duplicare markup o sicurezza. |
+| Ospite | Riceve la resa pubblica; nessun dato utente. |
+| Utente autenticato/gruppo | Vede i propri dati (nome, email, avatar, ruolo) e le preferenze esposte, come il tema scuro. |
+| `ui::admin` | Supera la policy UI. |
+| Super-admin | Supera la policy e modifica le impostazioni UI del tenant. |
 
 La UI non sostituisce policy, query o ownership.
 
-## Evidenza visuale reale
+## Evidenza visuale
 
-![Schermata reale documentata dei componenti UI](../../screenshots/event-detail-page.png)
+![Front office condiviso reso con i componenti UI](assets/front-office-home.png)
 
-Screenshot reale presente nella documentazione del modulo.
+Front office condiviso reso con i componenti UI.
