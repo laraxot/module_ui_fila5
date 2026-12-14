@@ -9,8 +9,8 @@ status: in-progress
 tags: [docs, ui, bmad]
 qmd: "ui continuazione domani ui"
 related:
-  - ./root-hygiene-conflict-markers.story.md
-  - ../../stories/ui-readme-architecture-conflict-cleanup.story.md
+  - ./0021-root-hygiene-conflict-markers.story.md
+  - ../../stories/0025-ui-readme-architecture-conflict-cleanup.story.md
   - ../../stories/18-1-drift-sync-tier1.story.md
   - ../../stories/7.15-interactivemap-geo-boundary-violation.story.md
   - ../../stories/7.1.phpstan-filament-state-components.story.md
@@ -23,12 +23,12 @@ related:
 ## Stato verificato ora (sessione 2026-09-22, post cleanup marker root)
 
 - Commit recenti reali: `fdda5618` (rimossi `ARCHITECTURE.md`/`PHILOSOPHY.md`/`TESTING.md` root con marker irrisolti) e `e6bb00a1` (risolti marker in `.github/contributing.md` e `README.md` root, corretto `.gitignore` graphify-out) — verificato: `README.md` root ora **0 marker**.
-- Story `docs/bmad/stories/root-hygiene-conflict-markers.story.md` (status `review`) copre esattamente questi due commit — lavoro fatto, manca solo il flip a `done`.
+- Story `docs/bmad/stories/0021-root-hygiene-conflict-markers.story.md` (status `review`) copre esattamente questi due commit — lavoro fatto, manca solo il flip a `done`.
 - **Il modulo e' scritto in questo momento da un daemon auto-commit concorrente** (commit `.`, autore `marco76tv`/`Marco Xot`): durante *questa stessa sessione* e' arrivato un nuovo commit `c6a14359` (`.`) che ha committato i due file BMAD boilerplate (`docs/bmad/architecture.md` e questo file, prima untracked) — stessa firma nota nel second brain per il "daemon auto-commit locale sui moduli". `dev` risulta comunque allineato a `laraxot/dev` (0 ahead/behind) al momento della verifica.
 
 ## Priorita' #1 domani — `docs/architecture.md` ha marker di conflitto REGREDITI, non risolti
 
-`git show 5b5b8576:docs/architecture.md` = 707 righe, **0 marker** (quel commit, descritto in `ui-readme-architecture-conflict-cleanup.story.md` status `done-partial`, aveva davvero pulito il file). Il commit daemon `8f946a06` (autore `marco76tv`, messaggio `.`), immediatamente successivo, ha **reintrodotto** il blocco marcato: il file torna a 1367 righe con 6 marker (`<<<<<<< HEAD` a riga 655 e 657, `=======` a 656 e 658, `>>>>>>> laraxot/dev` a 1313 e 1314, verificato con grep). Stato **ancora presente ora** su HEAD `c6a14359` — ne' `fdda5618` ne' `e6bb00a1` hanno toccato `docs/architecture.md`. Fix: strip innermost-first come gia' fatto in `5b5b8576` (contenuto identico, e' un puro regress del daemon, non un nuovo conflitto reale — comunque diff riga per riga prima di tagliare).
+`git show 5b5b8576:docs/architecture.md` = 707 righe, **0 marker** (quel commit, descritto in `0025-ui-readme-architecture-conflict-cleanup.story.md` status `done-partial`, aveva davvero pulito il file). Il commit daemon `8f946a06` (autore `marco76tv`, messaggio `.`), immediatamente successivo, ha **reintrodotto** il blocco marcato: il file torna a 1367 righe con 6 marker (`<<<<<<< HEAD` a riga 655 e 657, `=======` a 656 e 658, `>>>>>>> laraxot/dev` a 1313 e 1314, verificato con grep). Stato **ancora presente ora** su HEAD `c6a14359` — ne' `fdda5618` ne' `e6bb00a1` hanno toccato `docs/architecture.md`. Fix: strip innermost-first come gia' fatto in `5b5b8576` (contenuto identico, e' un puro regress del daemon, non un nuovo conflitto reale — comunque diff riga per riga prima di tagliare).
 
 ## Altri task aperti, in ordine di priorita'
 

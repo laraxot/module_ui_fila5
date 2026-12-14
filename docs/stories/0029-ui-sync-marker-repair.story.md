@@ -14,9 +14,9 @@ module: UI
 status: done
 scope: module:UI
 related:
-  - ./19.ui-merge-conflict-resolution.story.md
-  - ./5.12.merge-markers-regressione-c89696dc.story.md
-  - ./audit-qualita.story.md
+  - ./0026-ui-merge-conflict-resolution.story.md
+  - ./0020-merge-markers-regressione-c89696dc.story.md
+  - ./0028-audit-qualita.story.md
   - ../merge-conflict-markers-committed.md
 ---
 
@@ -24,7 +24,7 @@ related:
 
 **Fase BMAD:** Dev/Review (risoluzione e verifica; nessun codice nuovo)
 **Stato:** done per i file PHP; restano aperti i punti sotto "Fuori scope"
-**Precedenti:** [19](./19.ui-merge-conflict-resolution.story.md), [5.12](./5.12.merge-markers-regressione-c89696dc.story.md)
+**Precedenti:** [19](./0026-ui-merge-conflict-resolution.story.md), [5.12](./0020-merge-markers-regressione-c89696dc.story.md)
 
 ## Obiettivo
 
@@ -64,7 +64,7 @@ Solo `laravel/Modules/UI/app/**/*.php` elencati sopra. I `.md` con marker (`docs
 ## Fuori scope, da decidere (non marker)
 
 - `Data/UserData.php` fa fallire `Xot/tests/Unit/Architecture/DatasFolderConventionTest` (qualunque `*.php`
-  sotto `app/Data`). La story [audit-qualita](./audit-qualita.story.md) lo aveva rimosso; e' rientrato dal merge.
+  sotto `app/Data`). La story [audit-qualita](./0028-audit-qualita.story.md) lo aveva rimosso; e' rientrato dal merge.
   Cancellarlo richiede autorizzazione (no-delete).
 - `Forms/Components/RadioCardSelector.php` e' lo stesso caso: `scopo.md` chiede di tenere solo la versione in
   `Filament/Forms/Components/`.

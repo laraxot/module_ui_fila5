@@ -14,12 +14,12 @@ module: UI
 status: done
 scope: module:UI
 related:
-  - ./5.8.merge-conflict-markers-cleanup.story.md
-  - ./5.12.merge-markers-regressione-c89696dc.story.md
-  - ./01.ui-phpstan-fix.story.md
+  - ./0021-merge-conflict-markers-cleanup.story.md
+  - ./0020-merge-markers-regressione-c89696dc.story.md
+  - ./0022-ui-phpstan-fix.story.md
   - ./12.1.retire-ui-http-livewire.story.md
   - ../bmad/stories/ensures-ui-database-schema-trait-unused.story.md
-  - ../bmad/stories/git-status-fleet-merge-markers-ui.story.md
+  - ../bmad/stories/0023-git-status-fleet-merge-markers-ui.story.md
 ---
 
 # 19.UI: risoluzione dei marker del merge HEAD vs laraxot/dev
@@ -27,7 +27,7 @@ related:
 **Fase BMAD:** Docs/Review (chiusura del merge, verifica, tracciamento followups)
 **Story ID:** 19.UI-merge-conflict-resolution
 **Stato:** done (risoluzione); followups aperti elencati sotto
-**Precedenti dello stesso problema:** [5.8](./5.8.merge-conflict-markers-cleanup.story.md), [5.12](./5.12.merge-markers-regressione-c89696dc.story.md)
+**Precedenti dello stesso problema:** [5.8](./0021-merge-conflict-markers-cleanup.story.md), [5.12](./0020-merge-markers-regressione-c89696dc.story.md)
 
 ## Problema
 
