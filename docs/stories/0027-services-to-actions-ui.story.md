@@ -9,7 +9,7 @@ module: UI
 tags: [bmad, services, queueable-actions, no-services-rule, null-object, cleanup]
 qmd: "ui services residui riapparsi ComponentService ThemeService UIService NullMapService NullGeocodingService Adapters Map"
 related:
-  - ./ui-services-to-actions.story.md
+  - ./0023-ui-services-to-actions.story.md
   - ../../../../bmad-output/epic-code-standards-services-mixed-const.md
   - ../../../../bashscripts/ai/wiki/rules/no-services-rule.md
 ---
@@ -24,7 +24,7 @@ cluster "Moduli piccoli").
 
 ## Analisi (lo scopo, non il messaggio)
 
-La story di settembre [`ui-services-to-actions`](./ui-services-to-actions.story.md) aveva gia' chiuso la questione:
+La story di settembre [`ui-services-to-actions`](./0023-ui-services-to-actions.story.md) aveva gia' chiuso la questione:
 i cinque file erano gia' stati archiviati e `UIService` era stato cancellato. Nel commit `3bae460` (2026-10-07) sono
 ricomparsi tutti e cinque. Verificato prima di toccare qualunque cosa:
 

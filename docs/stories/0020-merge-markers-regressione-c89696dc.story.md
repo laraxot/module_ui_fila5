@@ -16,7 +16,7 @@ epic_title: 5 — Code Quality & Infrastructure
 **Epic:** 5 — Code Quality & Infrastructure
 **Status:** done
 **Created:** 2026-08-27
-**Precedente:** [5.8 merge-conflict-markers-cleanup](5.8.merge-conflict-markers-cleanup.story.md) — stessa causa, chiusa il 18 agosto 2026 e **rientrata**
+**Precedente:** [5.8 merge-conflict-markers-cleanup](0021-merge-conflict-markers-cleanup.story.md) — stessa causa, chiusa il 18 agosto 2026 e **rientrata**
 
 ## Story
 
