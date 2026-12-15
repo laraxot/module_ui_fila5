@@ -25,11 +25,6 @@ use Modules\Xot\Filament\Tables\Columns\XotBaseColumn;
  */
 final class IconStateSplitColumn extends XotBaseColumn
 {
-<<<<<<< HEAD
-=======
-    protected string $view = 'ui::filament.tables.columns.icon-state-split';
-
->>>>>>> laraxot/dev
     protected string $stateClass = '';
 
     protected string $modelClass = '';

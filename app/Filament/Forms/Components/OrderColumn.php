@@ -13,11 +13,6 @@ use Modules\Xot\Filament\Forms\Components\XotBaseViewField;
  */
 class OrderColumn extends XotBaseViewField
 {
-<<<<<<< HEAD
-=======
-    protected string $view = 'ui::filament.forms.components.order-column';
-
->>>>>>> laraxot/dev
     #[\Override]
     public static function make(?string $name = null): static
     {

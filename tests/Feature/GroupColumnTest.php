@@ -51,7 +51,6 @@ describe('GroupColumn class', function (): void {
     });
 
     it('uses correct view path', function (): void {
-<<<<<<< HEAD
         // Nessuna `$view` dichiarata: la vista si ricava dalla classe (ADR Xot 0050), quindi il blade sta nel percorso
         // convenzionale `filament/tables/columns/group` e la base applica la convenzione.
         Assert::assertFileExists(dirname(__DIR__, 2).'/resources/views/filament/tables/columns/group.blade.php');
@@ -59,13 +58,6 @@ describe('GroupColumn class', function (): void {
             \Modules\Xot\Filament\Traits\GetViewByClass::class,
             class_uses_recursive(GroupColumn::class),
         );
-=======
-        $column = GroupColumn::make('test');
-        $reflection = new \ReflectionClass($column);
-        $property = $reflection->getProperty('view');
-
-        Assert::assertSame('ui::filament.tables.columns.group', $property->getValue($column));
->>>>>>> laraxot/dev
     });
 });
 

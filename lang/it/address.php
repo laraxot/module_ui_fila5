@@ -40,7 +40,6 @@ return [
             ],
             'label' => 'billing_address',
         ],
-<<<<<<< HEAD
         'x' => [
             'label' => 'x',
             'country' => [
@@ -59,7 +58,5 @@ return [
                 'label' => 'x.zip',
             ],
         ],
-=======
->>>>>>> laraxot/dev
     ],
 ];

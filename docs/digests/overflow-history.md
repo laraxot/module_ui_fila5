@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 overflow-history"
 
 # Overflow history (ceiling 100)
 
-<<<<<<< HEAD
 Overflow force-cap: 189 file oltre target 100.
 
 ### `_integration/archive/flip_cards.md` — flip_cards
@@ -104,9 +103,6 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 
 See canonical documentation: ../../../Themes/docs/shared-components/architecture-rules-Modules.md
-=======
-Overflow force-cap: 53 file oltre target 100.
->>>>>>> laraxot/dev
 
 ### `architecture.md` — UI Module - Architecture Guide (2025)
 
@@ -131,7 +127,6 @@ Overflow force-cap: 53 file oltre target 100.
 
 ### Primary Purpose
 
-<<<<<<< HEAD
 ### `audits/quality-gates.md` — UI quality gate audit
 
 
@@ -208,24 +203,6 @@ laravel/Modules/Cms/
 │           └── blocks/       # Componenti Blade per il rendering
 └── docs/
     └── blocks/              # Documentazione dei blocchi
-=======
-### `blocks-and-cms.md` — Blocchi e integrazione con Cms
-
-
-# Blocchi e integrazione con Cms
-
-UI definisce *come si compone* una pagina da blocchi; il contenuto e la localizzazione vivono in Cms (dipendenza
-**opzionale**, vedi [ADR 0004](adr/0004-optional-cms-delegation-for-block-data.md) e
-[ADR 0005](adr/0005-ui-blocks-use-cms-localization.md)).
-
-## Definizione dei blocchi
-
-`app/Filament/Blocks/` contiene 14 blocchi per il Builder di Filament: `Category`, `Contact`, `Heading`, `Hero`, `Image`,
-`ImageSpatie`, `ImagesGallery`, `Navigation`, `Page`, `Paragraph`, `Post`, `Slider`, `Title`, `VideoSpatie`.
-Due stili coesistono: classi che estendono `XotBaseBlock` (`Category`, `Contact`, `Navigation`, `Page`, `Post`) e
-fabbriche statiche `Nome::make(string $name = '...', string $context = 'form'): Block`. Gli upload dei blocchi:
-[media-upload.md](media-
->>>>>>> laraxot/dev
 
 ### `bmad/audit.md` — Audit BMAD — UI
 
@@ -260,11 +237,7 @@ SSoT dettagliata: [audits/ui-audit.md](./audits/ui-audit.md) · scopo: [purpose.
 UI è il **vocabolario visivo condiviso**: la stessa cosa ha lo stesso aspetto e comportamento
 in tutti i moduli (colonne, widget, layout tabella, blocchi, icone). Non ha dominio HR e non
 ha Resource proprie: è una libreria consumata da Xot, User, Incentivi, Indennita*
-<<<<<<< HEAD
 ([purpose.md](../../wiki/topics/purpose.md)). Il rischio qui è la **deriva**: componenti demo, dati finti e
-=======
-([purpose.md](../../wiki/purpose.md)). Il rischio qui è la **deriva**: componenti demo, dati finti e
->>>>>>> laraxot/dev
 stringhe letterali che si propagano a tutti i consumatori.
 
 ## Metodo
@@ -273,11 +246,7 @@ Source-first, 2026-11-16: `find`/`grep` su `app/`, `tests/`, `database/`; lettur
 `Filament/Pages/Dashboard.php`, `Models/Policies/UiBasePolicy.php`, `Filament/Components/Schema/PersonForm.php`,
 `Services/*`, 3 test di modello; PHPStan sul solo modulo. Nessuna UI inventata, nessun DB toccato.
 
-<<<<<<< HEAD
 ## I
-=======
-## Inventar
->>>>>>> laraxot/dev
 
 ### `bmad/brainstorming.md` — UI — Brainstorming
 
@@ -330,11 +299,7 @@ Decisioni proposte dall'audit. Formato: ADR breve (stato, impatto, decisione, pe
 
 # Epic e story — UI
 
-<<<<<<< HEAD
 Scopo del modulo: vocabolario visivo condiviso (componenti, widget, colonne, layout tabella) consumato da tutti i moduli ([purpose.md](../wiki/topics/purpose.md)).
-=======
-Scopo del modulo: vocabolario visivo condiviso (componenti, widget, colonne, layout tabella) consumato da tutti i moduli ([purpose.md](../wiki/purpose.md)).
->>>>>>> laraxot/dev
 
 ## Epic da audit 2026-11-16
 
@@ -346,7 +311,6 @@ lock (`bashscripts/lock/lock.sh`), Pest rosso, PHPStan max, poi `unlock.sh`. Nes
 | Story (da creare) | Cosa | Criterio di accettazione |
 |---|---|---|
 | `ui-dashboard-real-widgets` | Dashboard con soli widget reali o vuota | nessun valore letterale in `Dashboard.php`; `TestWidget` solo in tests |
-<<<<<<< HEAD
 | `ui-remove-phantom-model-tests` | Eliminare Asset/Component/ThemeModelTest | 0 `@phpstan-ignore` 
 
 ### `bmad/livewire-inventory.md` — Inventario UI: Livewire HTTP → Filament widget
@@ -370,9 +334,6 @@ Questo file è la SSoT per il modulo UI sul tema "conversione Livewire → widge
 The `UI` module is the dedicated component responsible for managing and standardizing the application's User Interface (UI) elements, components, and overall presentation logic. Its core purpose is to provide a consistent, reusable, and efficient foundation for frontend development across all other modules. Given the minimalist nature of its `ServiceProvider`, the module is designed to:
 
 1.  **Modular UI Component Discovery:** Serve as the central mechanism for discovering and registering modular Blade components, Livewire components, and other UI-related assets that can be reused throughout the application. The `getComponentViewPath()` method, leveraging `GetModul
-=======
-| `ui-remove-phantom-model-tests` | Eliminare Asset/Component/ThemeModelTest | 0 `@phpstan-ignore` in `tes
->>>>>>> laraxot/dev
 
 ### `bmad/stories/0020-schema-org-reusable-components.story.md` — Story: componenti riutilizzabili schema.org
 
@@ -397,7 +358,6 @@ Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica 
 Scelta: **implementare**, perché i driver sopra.
 
 
-<<<<<<< HEAD
 ### `bmad/stories/0025-phpstan-ui-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in UI Module
 
 
@@ -422,9 +382,6 @@ UI module has test file errors referencing non-existent Ptv module.
 
 
 ### `bmad/stories/0026-cluster3-phpstan-swarm-2.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
-=======
-### `bmad/stories/cluster3-phpstan-swarm.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
->>>>>>> laraxot/dev
 
 
 # UI — swarm cluster3 PHPStan 2026-10-06
@@ -447,7 +404,6 @@ condivisi dei pannelli Filament. Nessuna logica di dominio: solo presentazione.
   fixture locale `tests/Fixtures/UiGroupColumnTypeEnum.php`.
 - `UiPhpstanTraitProbes.php` cancellato da peer (cleanup probe, unstaged):
 
-<<<<<<< HEAD
 ### `bmad/stories/0042-cluster3-phpstan-swarm.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
 
 
@@ -472,9 +428,6 @@ condivisi dei pannelli Filament. Nessuna logica di dominio: solo presentazione.
 - `UiPhpstanTraitProbes.php` cancellato da peer (cleanup probe, unstaged):
 
 ### `bmad/stories/0020-continuazione-domani.md` — UI — Continuazione Domani
-=======
-### `bmad/stories/continuazione-domani.md` — UI — Continuazione Domani
->>>>>>> laraxot/dev
 
 
 # UI — Continuazione Domani
@@ -482,17 +435,10 @@ condivisi dei pannelli Filament. Nessuna logica di dominio: solo presentazione.
 ## Stato verificato ora (sessione 2026-09-22, post cleanup marker root)
 
 - Commit recenti reali: `fdda5618` (rimossi `ARCHITECTURE.md`/`PHILOSOPHY.md`/`TESTING.md` root con marker irrisolti) e `e6bb00a1` (risolti marker in `.github/contributing.md` e `README.md` root, corretto `.gitignore` graphify-out) — verificato: `README.md` root ora **0 marker**.
-<<<<<<< HEAD
 - Story `docs/bmad/stories/0021-root-hygiene-conflict-markers.story.md` (status `review`) copre esattamente questi due commit — lavoro fatto, manca solo il flip a `done`.
 - **Il modulo e' scritto in questo momento da un daemon auto-commit concorrente** (commit `.`, autore `marco76tv`/`Marco Xot`): durante *questa stessa sessione* e' arrivato un nuovo commit `c6a14359` (`.`) che ha committato i due file BMAD boilerplat
 
 ### `bmad/stories/0031-filament-layout-directives.story.md` — Direttive Filament nel layout UI
-=======
-- Story `docs/bmad/stories/root-hygiene-conflict-markers.story.md` (status `review`) copre esattamente questi due commit — lavoro fatto, manca solo il flip a `done`.
-- **Il modulo e' scritto in questo momento da un daemon auto-commit concorrente** (commit `.`, autore `marco76tv`/`Marco Xot`): durante *questa stessa sessione* e' arrivato un nuovo commit `c6a14359` (`.`) che ha committato i due file BMAD boilerplat
-
-### `bmad/stories/filament-layout-directives.story.md` — Direttive Filament nel layout UI
->>>>>>> laraxot/dev
 
 
 # Direttive Filament nel layout UI
@@ -514,17 +460,12 @@ Nei layout Blade che ospitano componenti Filament/Livewire (stessi obblighi di
 1. `@filamentStyles` in `<head>` (prima del CSS Vite del tema/app).
 2. `@livewire('notifications')` a fine body **senza*
 
-<<<<<<< HEAD
 ### `bmad/stories/0023-git-status-fleet-merge-markers-ui.story.md` — git-status-fleet-merge-markers-ui
-=======
-### `bmad/stories/git-status-fleet-merge-markers-ui.story.md` — git-status-fleet-merge-markers-ui
->>>>>>> laraxot/dev
 
 
 # git-status-fleet-merge-markers-ui
 
 Bonifica dei marker di merge conflict committati da "laraxot" nel modulo `laravel/Modules/UI`
-<<<<<<< HEAD
 (`<<<<<<<`, `=======`, `>>>>>>>`, varianti diff3 `||||||||`), secondo la strategia canonica
 della story Xot/merge-marker-fleet-residue:
 
@@ -565,23 +506,6 @@ Come manutentore del modulo UI, voglio una baseline BMAD verificabile, così da 
 
 
 ### `bmad/stories/0028-ui-guest-header-ux.story.md` — Obiettivo funzionale
-=======
-(``legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
-
-
-`legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
-`_archive/conflitti_merge_risolti.md`, `_archive/filament_components_usage.md`.
-
-### Esito verifica
-
-- `grep -rn '^<<<<<<<\|^=======$\|^>>>>>>>\|^|||||||'` su `laravel/Modules/UI` → **0 hit**.
-- File con menzioni `<<<<<<<` in prosa/backtick (story/doc sui marker): lasciati intatti.
-- `PHILOSOPHY.md` (1311 righe, doc diverso e più ricco di `philosophy.md`) **mantenuto**:
-  contenuto distinto, non un duplicato — solo naming non conforme (segnalato).
-- Debris `ours+theirs` residui
-
-### `bmad/stories/ui-guest-header-ux.story.md` — Obiettivo funzionale
->>>>>>> laraxot/dev
 
 
 ## Obiettivo funzionale
@@ -604,7 +528,6 @@ offrire CTA chiare per Login e Register.
 - Regola second brain applicata: layout guest per pagine pubbliche, app per
   pagine autenticate.
 
-<<<<<<< HEAD
 ### `bugfix/groupcolumn-architectural-violations.md` — Bugfix: GroupColumn Architectural Violations
 
 
@@ -651,8 +574,6 @@ protected string $view = 'ui::filament.tables.columns.icon-column';
 **Impatto**: Errore 404 quando la colonna veniva renderizzata.
 
 
-=======
->>>>>>> laraxot/dev
 ### `bugfix-icons-missing.md` — bugfix-icons-missing
 
 
@@ -681,7 +602,6 @@ La classe `TableLayoutToggleTableAction` aveva due problemi principali:
 
 **Prim
 
-<<<<<<< HEAD
 ### `case-conflicts.md` — Case-Insensitive File Conflicts
 
 
@@ -922,8 +842,6 @@ Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo ric
 
 ### 2
 
-=======
->>>>>>> laraxot/dev
 ### `consolidation-plan.md` — Piano Consolidamento Documentazione - Modulo UI
 
 
@@ -963,16 +881,12 @@ cd laravel/Modules/UI/docs
 rm -f advanced_form_components.md
 rm -f blade_data_handling.md
 rm -f naming_conventions.md
-<<<<<<< HEAD
 rm -f phpstan_fixes_2025.md
-=======
->>>>>>> laraxot/dev
 rm -f phpstan_fixes.md
 ```
 
 ## File Duplicati da Eliminare
 
-<<<<<<< HEAD
 
 ### `convenzioni-naming-campi-1.md` — Convenzioni di Naming dei Campi
 
@@ -996,9 +910,6 @@ TextInput::make('surname')
 ```php
 TextInput::make('first_name')  // ✅ Chiaro: solo nome
 TextInput::make('last_name')   // ✅ Chiaro: solo cognome
-=======
-Questi file hanno versioni con trattini che devono essere mantenute:
->>>>>>> laraxot/dev
 
 ### `copilot-redundancy-audit.md` — copilot-redundancy-audit
 
@@ -1014,7 +925,6 @@ Raccomandazioni
 
 Autore: Copilot CLI
 
-<<<<<<< HEAD
 ### `custom-404-page-1.md` — Custom 404 Page {#custom-404-page}
 
 
@@ -1130,8 +1040,6 @@ These are documented here for reference and future restoration if those modules 
 
 #### Dependencies
 
-=======
->>>>>>> laraxot/dev
 ### `dry-kiss-analysis.md` — DRY & KISS Analysis - Modulo UI
 
 
@@ -1155,7 +1063,6 @@ abstract class BaseModel extends XotBaseModel
 **Righe:** 4 (solo dichiarazione classe)  
 **DRY Level:** 🥇 **99% - IL MIGLIORE!**  
 
-<<<<<<< HEAD
 ### `duplicate-methods-report.md` — Report: Metodi con nome duplicato nei moduli e nei temi
 
 
@@ -1732,65 +1639,6 @@ preferenze UI, ma non è il modulo che decide identità, ruoli o autorizzazioni.
 | Ospite | Può ricevere la resa UI pubblica. `GetUserDataAction` restituisce `null` in assenza di autenticazione; non viene quindi attribuito un profilo UI autenticato. |
 | Utente autenticato | La UI può mostrare nome, email, avatar, primo ruolo e permessi restituiti dall'azione dati utente. Può usare le preferenze esposte dal tema, come il cambio modalità scura quando abilitato. |
 | Utente in gruppo/ruolo | N/A come capacità di d
-=======
-### `form-components.md` — Componenti form
-
-
-# Componenti form
-
-Codice: `app/Filament/Forms/Components/` (21 classi + `Field/QrReader`), view in
-`resources/views/filament/forms/components/`. Stessa regola delle colonne: si estende lo specchio `XotBase*`, mai
-`Filament\*` ([conventions.md](conventions.md)). Gemelli lista: [table-columns.md](table-columns.md) e
-[form-column-parity.md](form-column-parity.md).
-
-## Catalogo
-
-| Classe | Base | Note |
-|---|---|---|
-| `EnumSelect` | `XotBaseSelect` | select di enum PHP backed: `->enum(Class::class)`, `icons()`, `htmlLabels()`, `placeholderWhenNoSelection()`; `native(false)` (Tom Select) |
-| `SelectState` | `XotBaseSelect` | opzioni dagli stati del modello (`getStatesFor()`, `getDefaultStateFor()`), per `spatie/laravel-model-states` |
-| `YearSelect` | `XotBaseSelect` | anni da `past()`/`futu
-
-### `icons-and-svg.md` — Icone e SVG
-
-
-# Icone e SVG
-
-## Regola: mai SVG inline nelle Blade
-
-Un SVG ripetuto in una view e' manutenzione moltiplicata e nessun tema. Si crea il file `.svg` e si richiama con il
-componente icone:
-
-```blade
-<x-filament::icon icon="ui-google" class="w-5 h-5" />
-@svg('ui-brands.github', 'w-5 h-5')
-```
-
-- sorgenti: `resources/svg/` del modulo che possiede l'icona (UI: **83 SVG** alla radice piu' `brands/` (31),
-  `avatars/` (4 SVG), `flags/` (258 bandiere, nome = codice ISO) e `files/`);
-- prefisso del set = alias minuscolo del modulo (`ui`); la registrazione e' automatica
-  (`XotBaseServiceProvider::registerBladeIcons()` aggiunge `resources/svg` a Blade Icons): niente provider
-  personalizzati, niente `FilamentAsset`, niente `Blade::anonymousComponentPath()`;
-- sottocartelle: il separatore e' il pun
-
-### `media-upload.md` — Upload file
-
-
-# Upload file
-
-## Scelta: Spatie Media Library per i file di dominio
-
-Il modulo preferisce `SpatieMediaLibraryFileUpload` (conversioni, collection, dischi, ownership via `HasMedia`) al
-`FileUpload` di Filament che salva un path in una colonna. Stato osservato nel codice (2026-11-25):
-
-| Blocco / componente | Upload usato |
-|---|---|
-| `Blocks\ImageSpatie`, `Blocks\VideoSpatie`, `Blocks\ImagesGallery` | `SpatieMediaLibraryFileUpload` |
-| `Blocks\Image`, `Blocks\Hero` (`background`), `Blocks\Post` | `FileUpload` standard (non ancora migrati) |
-| `Filament\Components\SpatieDocumentUpload` | helper statico sopra Spatie, vedi sotto |
-
-I modelli base di User (`BaseUser`, `BaseProfile`, `BaseTenant`) usano gia' `InteractsWithMedia`: migrare un campo non richiede di toccare il modello, solo di di
->>>>>>> laraxot/dev
 
 ### `merge-conflict-markers-committed.md` — Marker di merge committati nel modulo UI
 
@@ -1812,7 +1660,6 @@ cd laravel && git grep -ln '^<<<<<<< ' -- 'Modules/**/*.php'
 |---|---|---|
 | `Blocks/Navigation.php`, `Blocks/Page.php`, `Blocks/Slider.php` | `getFormSchema` vs `getFormSchemaOld` | **`getForm
 
-<<<<<<< HEAD
 ### `module-ui.md` — Modulo UI
 
 
@@ -2500,53 +2347,6 @@ High-risk findings:
 Risk:
 - UI should be the shared owner. Duplicating primitives in User makes fixes diverge.
 - `Config/` vs 
-=======
-### `phpstan-corrections.md` — PHPStan Corrections - Gennaio 2025
-
-
-# PHPStan Corrections - Gennaio 2025
-
-## Riepilogo
-
-Correzioni sistematiche degli errori PHPStan livello 10 per migliorare la qualità del codice e la conformità architetturale.
-
-## Correzioni Implementate
-
-### 1. Componenti View - Proprietà Mancanti
-
-#### Problema
-I componenti View accedevano a proprietà non dichiarate nel costruttore, causando errori PHPStan `property.notFound`.
-
-#### Soluzione
-Aggiunte proprietà pubbliche nel costruttore per tutti i componenti View:
-
-- **`Render/Blocks`**: Già corretto con proprietà `$view`, `$blocks`, `$model`
-- **`Render/Block`**: Aggiunta proprietà `$block` nel costruttore
-- **`Std`**: Aggiunta proprietà `$tpl` nel costruttore
-
-### `phpstan-fixes.md` — Correzioni e Audit Qualità - Modulo UI (PHPStan Level 10)
-
-
-# Correzioni e Audit Qualità - Modulo UI (PHPStan Level 10)
-
-Questo documento traccia l'audit di qualità e le correzioni basate sulla "PHPStan Code Quality Guide - Laraxot".
-
-## Obiettivi Gennaio 2026
-- **PHPStan Level 10**: Compliance totale (0 errori).
-- **Architectural Rules**: Rimozione metodi UI proibiti (`label`, `placeholder`, `tooltip`, `helperText`).
-- **Complexity**: Riduzione complessità ciclomica (< 10).
-- **Naming & Styles**: Lowercase filenames e Pint formatting.
-
----
-
-## 🏗️ Regole Architetturali Applicate
-
-### 1. Rimozione Metodi UI Proibiti
-**Regola**: NON usare `->label()`, `->placeholder()`, `->tooltip()`, `->helperText()` direttamente nei componenti.
-**Soluzione**: Fare affidamento su `LangServiceProvider` e file di traduzione in `Modules/UI/lang/`.
-
-#### File Identific
->>>>>>> laraxot/dev
 
 ### `roadmap/2025-q4-roadmap.md` — UI Module Roadmap (2025 Q4)
 
@@ -2571,7 +2371,6 @@ Questo documento traccia l'audit di qualità e le correzioni basate sulla "PHPSt
 - No direct Filament base class extensions
 - `getFormSchema()` used consistently
 
-<<<<<<< HEAD
 ### `roadmap/archive/component-system.md` — Sistema Componenti UI
 
 # Sistema Componenti UI
@@ -2641,8 +2440,6 @@ Completamento: 40%
 ### 2. Runtime Theming
 - Switch tema dinamico
 
-=======
->>>>>>> laraxot/dev
 ### `roadmap/q4-roadmap.md` — UI Module Roadmap (2025 Q4)
 
 
@@ -2659,18 +2456,13 @@ Completamento: 40%
 ## Milestones
 - [ ] Audit Filament v4 changes in components/pages
 - [ ] Replace labels with translations (expanded structure)
-<<<<<<< HEAD
 - [ ] Optimize icons/assets; document in `docs/paths-and-assets-2.md`
-=======
-- [ ] Optimize icons/assets; document in `docs/paths_and_assets.md`
->>>>>>> laraxot/dev
 - [ ] Strengthen tests for critical widgets
 
 ## Acceptance Criteria
 - No direct Filament base class extensions
 - `getFormSchema()` used consistently
 
-<<<<<<< HEAD
 ### `roadmap/roadmap.md` — UI Module Roadmap (2025 Q4)
 
 
@@ -2735,8 +2527,6 @@ UI serve solo un dominio specifico, non appartiene qui). Eppure ha 8
 `dd()`/`dddx()` e 4 `@phpstan-ignore` per 107 file: una densità di debito
 per-file più alta di
 
-=======
->>>>>>> laraxot/dev
 ### `roadmap.md` — UI Module - Complete Roadmap 2026
 
 
@@ -2760,7 +2550,6 @@ per-file più alta di
 ---
 
 
-<<<<<<< HEAD
 ### `selectstatecolumn-confirmation-modal_1.md` — selectstatecolumn-confirmation-modal_1
 
 
@@ -2810,31 +2599,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/selectstatec
       <!-- Form -->
 
 ### `stories/0022-ui-phpstan-fix.story.md` — Story: UI PHPStan fix
-=======
-### `scope-and-boundaries.md` — Scopo e confini del modulo UI
-
-
-# Scopo e confini del modulo UI
-
-## Cosa e' UI
-
-Libreria condivisa di componenti di interfaccia: campi form, colonne tabella, widget, blocchi del page builder,
-componenti Blade/Livewire, icone SVG, layout. Non conosce il dominio applicativo di nessun altro modulo. Alias `ui`,
-namespace `Modules\UI\` -> `app/`, provider `UIServiceProvider` (minimo, solo `getComponentViewPath()`) e
-`Filament\AdminPanelProvider`. `module.json` richiede `Xot` e `User`.
-
-Filosofia e regole di sviluppo: [philosophy.md](philosophy.md). Architettura e convenzioni: le decisioni sono in [docs/adr/](adr/) e le regole di sviluppo in [philosophy.md](philosophy.md).
-
-## Direzione delle dipendenze
-
-```
-Xot  <-  UI  <-  (Geo, User, Tenant, Activity, Cms, Notify, ... e i temi)
-```
-
-`X <- Y` significa "Y dipende da X". Sta
-
-### `stories/01.UI-phpstan-fix.story.md` — Story: UI PHPStan fix
->>>>>>> laraxot/dev
 
 
 # Story: UI PHPStan fix
@@ -2852,7 +2616,6 @@ in `app/Filament/Blocks/` (`Category.php`, `Contact.php`, `Image.php`, `Navigati
 `Page.php`, `Post.php`, `Slider.php`) con `getFormSchema()` convertito da
 `public static function` a `public function`, allineandosi alla convenzione repo-wide
 (`$this->getFormSchema()`, usata in `XotBaseResource`, `XotBasePage`, `XotBaseWidget`,
-<<<<<<< HEAD
 `XotBaseRelationManager`). Nessun claim attivo trovato in `docs/chat/INDEX.md`
 
 ### `stories/0026-ui-merge-conflict-resolution.story.md` — 19.UI: risoluzione dei marker del merge HEAD vs laraxot/dev
@@ -2937,11 +2700,6 @@ parallelo è azzerato.
 
 
 ### `stories/0011-audit-qualita.story.md` — Audit qualita' — modulo UI
-=======
-`XotBaseRelationManager`). Nessun claim attivo trovato in `docs/chat/index.md`
-
-### `stories/audit-qualita.story.md` — Audit qualita' — modulo UI
->>>>>>> laraxot/dev
 
 
 # Audit qualita' — modulo UI
@@ -2964,11 +2722,7 @@ Ambito: solo `Modules/UI` (documentazione e `app/`).
   omonimo (contenuto unico conservato sotto "Contenuto unito da ..."), 14 rimossi perche' vuoti
   o gia' contenuti nel canonico. La data originale e' ora nel frontmatter `created:`.
 
-<<<<<<< HEAD
 ### `stories/0014-continuation.story.md` — UI Module — Continuation Task
-=======
-### `stories/continuation.story.md` — UI Module — Continuation Task
->>>>>>> laraxot/dev
 
 # UI Module — Continuation Task
 
@@ -2986,7 +2740,6 @@ Modulo con modifiche non ancora sincronizzate nel proprio .git.
 - Tabella: `Modules\$m\Filament\Resources\*`
 - Modello: `Modules\$m\Models\*`
 
-<<<<<<< HEAD
 ### `stories/phpstan-zero-errors-ui.dev.md` — [DEV] PHPStan zero errori — modulo UI
 
 
@@ -3032,21 +2785,6 @@ ricomparsi tutti e cinque. Verificato prima di toccare qualunque cosa:
 | `Services/Compon
 
 ### `stories/0025-ui-readme-architecture-conflict-cleanup.story.md` — Risolve conflitti README + consolida docs/architecture case-dupes
-=======
-### `stories/phpstan-modules-zero-remediation.story.md` — Scopo
-
-
-## Scopo
-
-Portare a zero gli errori `phpstan analyse Modules` nella fetta UI (con Lang, Media e Notify, stessa lane dello swarm di remediation), correggendo la sorgente e non il messaggio.
-
-## Causa alla sorgente
-
-1. `pest.expectation.redundant` in `tests/Unit/Views/FilamentLayoutDirectivesTest.php`: `Safe\glob()` restituisce `list<string>`, quindi dentro il `foreach` `$layout` e' sempre `string`. L'asserzione `expect($layout)->toBeString()` e la guardia `if (! is_string($layout)) { continue; }` erano codice morto: non potevano mai fallire.
-2. `phpstan.path` ("File ... does not exist") su `ResolveLocalizedBlockDataAction.php`: non e' un difetto di tipo. Il file e' stato rinominato da un altro processo in `GetLocalizedBlockDataAction.php` (nel working tree: ` D` per il vecchio nome, `??` p
-
-### `stories/ui-readme-architecture-conflict-cleanup.story.md` — Risolve conflitti README + consolida docs/architecture case-dupes
->>>>>>> laraxot/dev
 
 
 # Risolve conflitti README + consolida docs/architecture case-dupes
@@ -3054,11 +2792,8 @@ Portare a zero gli errori `phpstan analyse Modules` nella fetta UI (con Lang, Me
 ## Contesto
 
 Continuazione di un cleanup igiene-root del modulo (max 1 `.code-workspace`, max 5 `.md`
-<<<<<<< HEAD
 in root) che aveva spostato `ARCHITECTURE.md`/`TESTING.md`/`GETTING_STARTED.md`/`PHILOSOPHY.md`
 
-=======
->>>>>>> laraxot/dev
 in root) che aveva spostato `architecture.md`/`testing.md`/`GETTING_STARTED.md`/`PHILOSOPHY.md`
 dalla root a `docs/root-md-files/`, segnalando ma non risolvendo due problemi fuori scope
 in quel momento: marker di conflitto non risolti in `README.md` di root e una famiglia di
@@ -3066,7 +2801,6 @@ file case/name-duplicati sotto `docs/architecture*`.
 
 Root cause nota (non ri-derivata, gia' documentata): `docs/sprint-status.yaml` story
 `5.122-gitmodules-sync-2026-09-15-safe-subset` (done-partial) — un daemon locale di
-<<<<<<< HEAD
 auto-commit ("Marco Xot", msg ".
 
 ### `stories/0024-ui-root-md-file-limit-audit.story.md` — Audit igiene root — limite 6 file .md in Modules/UI
@@ -3190,44 +2924,6 @@ Ripulire il modulo UI da file di backup, duplicati e file temporanei che creano 
 - [ ] Verificare 
 
 ### `tasks/design-system-components.md` — Task 001: Implement Design System and Reusable Components
-=======
-auto-commit ("Marco Xot", msg ".") a volte fa merge col remote divergente e COMMITTA
-marker di conflitto non risolti; UI era stat
-
-### `table-columns.md` — Colonne tabella
-
-
-# Colonne tabella
-
-Codice: `app/Filament/Tables/Columns/` (17 classi), view in `resources/views/filament/tables/columns/`
-(`group`, `icon`, `icon-state-split`, `tree`, `dummy-actions`). Ogni colonna estende la base speculare
-`Modules\Xot\Filament\Tables\Columns\XotBase*` (vedi [conventions.md](conventions.md)). La regola di parita'
-con i componenti form e' in [form-column-parity.md](form-column-parity.md).
-
-## Catalogo
-
-| Classe | Base | A cosa serve |
-|---|---|---|
-| `IDColumn` | `XotBaseTextColumn` | PK obbligatoria in ogni tabella ([ADR 0002](adr/0002-idcolumn-mandatory-on-tables.md)): ordinabile, copiabile, la cella emette l'ancora `#record-{id}` |
-| `SortableIdColumn` | `XotBaseTextColumn` | `id` "di convenzione": `sortable()->copyable()->toggleable(isToggledHiddenByDefault: true)`; 
-
-### `table-layout.md` — Layout tabella: lista / griglia
-
-
-# Layout tabella: lista / griglia
-
-Il bottone **Cambia layout** e' un controllo solo UX: alterna due presentazioni degli stessi record (lista = confronto
-denso di molti campi, griglia = card responsive) senza toccare query o filtri.
-
-## Pezzi (codice)
-
-| File | Ruolo |
-|---|---|
-| `app/Enums/TableLayoutEnum.php` | `LIST` / `GRID` (`HasColor`, `HasIcon`, `HasLabel`); `init()` = `LIST`; `toggle()`, `isGridLayout()`, `getTableContentGrid()` (griglia `sm=1 md=2 lg=3 xl=4 2xl=5`, `null` per la lista), `getTableColumns($list, $grid)`, `getContainerClasses()`; tooltip e helper tradotti via `transClass` |
-| `app/Filament/Actions/Table/TableLayoutToggleTableAction.php` | azione (`XotBaseAction`, nome `table_layout_toggle`): bottone grigio senza etichetta, icona e tooltip dinamici sul layout *di de
-
-### `tasks/001-design-system-components.md` — Task 001: Implement Design System and Reusable Components
->>>>>>> laraxot/dev
 
 
 # Task 001: Implement Design System and Reusable Components
@@ -3250,30 +2946,6 @@ The UI module needs a robust design system with consistent components, theming c
 - Animation utilities
 - Form validation components
 
-<<<<<<< HEAD
-=======
-### `tasks/cleanup-redundant-files.md` — Task: Cleanup Redundant Files (UI Module)
-
-
-# Task: Cleanup Redundant Files (UI Module)
-
-## 📋 Obiettivo
-Ripulire il modulo UI da file di backup, duplicati e file temporanei che creano rumore e potenziali conflitti.
-
-## 🚨 Problemi Identificati
-- File con estensione `.bak`, `.old`, `.disabled`, `.to_geo`.
-- File che differiscono solo per il case (es. `TimeclockWidget.php` vs `TimeClockWidget.php`).
-- Documentazione duplicata o obsoleta in `docs/archived/`.
-
-## ✅ Checklist
-- [ ] Identificare tutti i file `.bak`, `.old`, `.disabled`, `.to_geo` nel modulo UI.
-- [ ] Verificare se il contenuto di questi file è già presente nelle versioni attive.
-- [ ] Rimuovere i file ridondanti.
-- [ ] Identificare conflitti di naming case-sensitive tramite script.
-- [ ] Risolvere i conflitti mantenendo le versioni conformi a PascalCase.
-- [ ] Verificare 
-
->>>>>>> laraxot/dev
 ### `tasks/filament-v5-alignment.md` — Task: Filament v5 Alignment (UI Module)
 
 
@@ -3405,7 +3077,6 @@ Aggiornare il pacchetto UI per sfruttare appieno le potenzialità di Filament v5
 ## 🔗 Riferimenti
 - [Roadmap UI](../roadmap.md)
 
-<<<<<<< HEAD
 ### `test-conflicts-resolution.md` — Test di Risoluzione Conflitti nel Modulo UI
 
 
@@ -3475,8 +3146,6 @@ npm run build
 - ✅ Francese (fr) - già presente
 - ✅ Tedesco (de) - già presente
 
-=======
->>>>>>> laraxot/dev
 ### `translations-update.md` — Aggiornamento Traduzioni Modulo UI - Gennaio 2026
 
 
@@ -3500,7 +3169,6 @@ npm run build
 - ✅ Francese (fr) - già presente
 - ✅ Tedesco (de) - già presente
 
-<<<<<<< HEAD
 ### `troubleshooting.md` — UI — Troubleshooting Guide
 
 
@@ -3569,23 +3237,6 @@ flowchart LR
   E --> F[Render\Block]
   F --> G[ResolveLocalizedBlockDataAction]
   G --> H{Modulo Cms presente?}
-=======
-### `widgets.md` — Widget, Livewire e grafici
-
-
-# Widget, Livewire e grafici
-
-## Widget Filament (`app/Filament/Widgets/`, 12 file)
-
-Tutti estendono basi `XotBase*` (`XotBaseSchemaWidget`, `XotBaseStatsOverviewWidget`, `XotBaseChartWidget`); gli audit
-che segnalavano `StatsOverviewWidget`/`TestWidget` come estensioni dirette di Filament sono stati chiusi.
-
-| Widget | Scopo |
-|---|---|
-| `DarkModeSwitcherWidget` | toggle chiaro/scuro: legge il cookie `dark_mode`, `toggleDarkMode()` lo riscrive (30 giorni) ed emette l'evento `darkModeUpdated`; `canView()` segue `UIConfigData::dark_mode_switcher_enabled` |
-| `RedirectWidget` | bottone/link verso `$to` (con `$label`, `$icon`); pensato per i blocchi JSON dei contenuti (`"widget": "Modules\\UI\\Filament\\Widgets\\RedirectWidget"`, `"to": "/admin"`) |
-| `UserCalendarWidget` | calendario utent
->>>>>>> laraxot/dev
 
 ### `wiki/concepts/code-redundancy-ui.md` — Ridondanza — UI
 
@@ -3610,7 +3261,6 @@ Componenti Filament estesi (`XotBaseField`, layout tabella, icone), enum layout,
 
 - `stat-with-icon.blade.php` vs `statwithicon.blade.php`
 
-<<<<<<< HEAD
 ### `wiki/concepts/filament-first-blade-canonical.md` — UI — Filament Blade canonical
 
 
@@ -4035,8 +3685,6 @@ _Fonte: `quality-analysis/ui-module-quality-report.md`_
 - **Errori**: **0** ✅
 - **Status**: Perfetto
 
-=======
->>>>>>> laraxot/dev
 ### `wiki/troubleshooting/git-merge-conflict-inventory.md` — Git Conflict Inventory
 
 
@@ -4056,7 +3704,6 @@ _Fonte: `quality-analysis/ui-module-quality-report.md`_
 - Inventory generated from `rg -l "^(<<<<<<<|=======|>>>>>>>)"`.
 - Use this list as a volatile coordination map; re-open each file before editing because other agents may resolve items in parallel.
 
-<<<<<<< HEAD
 ### `wiki/troubleshooting/module-theme-root-hygiene.md` — Root modulo/tema — igiene
 
 
@@ -4079,30 +3726,6 @@ La root è la **superficie tecnica** del package (manifest nwidart, autoload, RE
 ```bash
 # da root monorepo
 bash bashscripts/tools/audit-module-root-hygiene.sh
-=======
-### `wiki/troubleshooting/phpstan-fixes.md` — PHPStan Fixes - 2026-05-06
-
-
-# PHPStan Fixes - 2026-05-06
-
-## Issue: Modules\UI\Filament\Forms\Components\IconPicker
-
-PHPStan reported:
-- `varTag.variableNotFound`: `Variable $packsOptions in PHPDoc tag @var does not exist`.
-
-## Root Cause
-Likely a ghost error or a mismatched file version. Grep didn't find the variable.
-
-## Issue: Modules\UI\Filament\Forms\Components\InlineDatePicker
-
-PHPStan reported:
-- `return.type`: `getViewData()` and `generateCalendarData()` return `array` instead of `array<string, mixed>`.
-
-## Root Cause
-`array_merge` and `collect()->toArray()` often return `array<mixed, mixed>` or just `array` in PHPStan's view, which violates level 10 strictness when a more specific array type is declared in PHPDoc.
-
-## Fix Strategy
->>>>>>> laraxot/dev
 
 ### `wiki/ui/UI-carousel-slider.md` — UI-carousel-slider
 
@@ -4131,7 +3754,6 @@ https://github.com/saade/filament-extra
 https://laracasts.com/discuss/channels/livewire/laravel-filament-custom-field-call-function
 
 
-<<<<<<< HEAD
 ### `wiki/ui/UI-custom-theme.md` — UI-custom-theme
 
 
@@ -4165,22 +3787,17 @@ https://www.smashingmagazine.com/2020/02/magic-flip-cards-common-sizing-problem/
 
 https://helpcenter.flourish.studio/hc/en-us/articles/8761537838095-How-to-create-flip-cards-with-custom-HTML
 
-=======
->>>>>>> laraxot/dev
 ### `wiki/ui/UI-global-search.md` — UI-global-search
 
 
 https://github.com/spatie/laravel-searchable
 
 
-<<<<<<< HEAD
 ### `wiki/ui/UI-page-builder.md` — UI-page-builder
 
 
 https://medium.com/landing-page-tips/5-best-drag-drop-tailwind-css-page-builders-9c251758d891
 
-=======
->>>>>>> laraxot/dev
 ### `wiki/ui/UI-tailwind-themes.md` — UI-tailwind-themes
 
 

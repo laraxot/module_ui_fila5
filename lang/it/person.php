@@ -22,11 +22,8 @@ return [
         'language' => [
             'label' => 'language',
         ],
-<<<<<<< HEAD
         'x' => [
             'label' => 'x',
         ],
-=======
->>>>>>> laraxot/dev
     ],
 ];

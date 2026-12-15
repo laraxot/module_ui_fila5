@@ -7,11 +7,8 @@ return [
         'order_column' => [
             'label' => 'order_column',
         ],
-<<<<<<< HEAD
         'x' => [
             'label' => 'x',
         ],
-=======
->>>>>>> laraxot/dev
     ],
 ];

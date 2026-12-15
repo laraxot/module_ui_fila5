@@ -16,11 +16,6 @@ final class DarkModeSwitcherWidget extends XotBaseSchemaWidget
 
     public bool $darkMode = false;
 
-<<<<<<< HEAD
-=======
-    /** @var view-string */
-    protected string $view;
->>>>>>> laraxot/dev
 
     public function __construct()
     {

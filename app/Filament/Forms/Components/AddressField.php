@@ -21,11 +21,6 @@ class AddressField extends XotBaseField
     /** @var string|callable|null */
     public $relationship;
 
-<<<<<<< HEAD
-=======
-    protected string $view = 'filament-schemas::components.grid';
-
->>>>>>> laraxot/dev
     protected function setUp(): void
     {
         parent::setUp();

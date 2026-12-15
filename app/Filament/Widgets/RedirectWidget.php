@@ -22,15 +22,12 @@ use Modules\Xot\Filament\Widgets\XotBaseSchemaWidget;
  *         "widget": "Modules\\UI\\Filament\\Widgets\\RedirectWidget"
  *     }
  * }
-<<<<<<< HEAD
  *
  * La vista non si imposta nel costruttore: la ricava la convenzione di XotBaseWidget (ADR Xot 0050), che dopo il
  * nome senza suffisso prova anche `redirect-widget` e arriva a `ui::filament.widgets.redirect-widget`.
  *
  * @see Modules/UI/resources/views/filament/widgets/redirect-widget.blade.php la vista che la convenzione risolve
  * @see Modules/Xot/docs/adr/0050-view-per-convenzione-mai-dichiarata.md perche' la vista non si dichiara
-=======
->>>>>>> laraxot/dev
  */
 final class RedirectWidget extends XotBaseSchemaWidget
 {
@@ -64,26 +61,6 @@ final class RedirectWidget extends XotBaseSchemaWidget
     public bool $external = false;
 
     /**
-<<<<<<< HEAD
-=======
-     * Vista di default per il widget.
-     * Può essere sovrascritta dalla configurazione con la chiave 'view'.
-     *
-     * @var view-string
-     */
-    protected string $view;
-
-    public function __construct()
-    {
-        /** @var view-string $view */
-        $view = 'ui::filament.widgets.redirect-widget';
-        $this->view = $view;
-
-        parent::__construct();
-    }
-
-    /**
->>>>>>> laraxot/dev
      * Implementazione richiesta da XotBaseWidget.
      * Per questo widget non abbiamo form, quindi restituiamo array vuoto.
      *

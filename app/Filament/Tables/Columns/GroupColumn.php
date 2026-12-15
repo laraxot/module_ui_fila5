@@ -25,10 +25,6 @@ class GroupColumn extends XotBaseColumn
      */
     protected array $schema = [];
 
-<<<<<<< HEAD
-=======
-    protected string $view = 'ui::filament.tables.columns.group';
->>>>>>> laraxot/dev
 
     /**
      * @return array<Column>

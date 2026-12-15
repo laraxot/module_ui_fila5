@@ -16,11 +16,8 @@ return [
             'helper_text' => 'Seleziona un valore dall\'enumerazione',
             'description' => 'Valore enumerato selezionato',
         ],
-<<<<<<< HEAD
         'x' => [
             'label' => 'x',
         ],
-=======
->>>>>>> laraxot/dev
     ],
 ];

@@ -335,10 +335,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <style>
 .interactive-map-container {
     position: relative;
-<<<<<<< HEAD
     isolation: isolate;
-=======
->>>>>>> laraxot/dev
     height: 600px;
     border-radius: 12px;
     overflow: hidden;

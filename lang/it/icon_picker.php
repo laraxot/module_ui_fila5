@@ -8,17 +8,11 @@ return [
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
-<<<<<<< HEAD
             'label' => 'newstate',
         ],
         'pack' => [
             'tooltip' => '',
             'label' => 'pack',
-=======
-        ],
-        'pack' => [
-            'tooltip' => '',
->>>>>>> laraxot/dev
         ],
         'icon' => [
             'tooltip' => '',
@@ -51,10 +45,7 @@ return [
         ],
         'icon' => [
             'icon' => 'icon',
-<<<<<<< HEAD
             'label' => 'icon',
-=======
->>>>>>> laraxot/dev
         ],
     ],
 ];

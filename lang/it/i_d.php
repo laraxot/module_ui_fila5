@@ -7,11 +7,8 @@ return [
         'id' => [
             'label' => 'id',
         ],
-<<<<<<< HEAD
         'x' => [
             'label' => 'x',
         ],
-=======
->>>>>>> laraxot/dev
     ],
 ];

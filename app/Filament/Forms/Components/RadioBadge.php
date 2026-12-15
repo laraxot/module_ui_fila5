@@ -10,11 +10,6 @@ use Modules\Xot\Filament\Forms\Components\XotBaseRadio;
 
 class RadioBadge extends XotBaseRadio
 {
-<<<<<<< HEAD
-=======
-    protected string $view = 'ui::filament.forms.components.radio-badge';
-
->>>>>>> laraxot/dev
     protected string $defaultColor = 'gray-200'; // gray-200
 
     protected string $selectedColor = 'blue-500'; // '#3b82f6'; // blue-500

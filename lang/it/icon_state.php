@@ -48,10 +48,7 @@ return [
     'actions' => [
         'change-state' => [
             'icon' => 'change-state',
-<<<<<<< HEAD
             'label' => 'change-state',
-=======
->>>>>>> laraxot/dev
         ],
     ],
     'messages' => [
