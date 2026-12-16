@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 qmd: "ui bmad stories ui guest header ux story md"
 title: "UI guest header e layout pubblico"
 type: story

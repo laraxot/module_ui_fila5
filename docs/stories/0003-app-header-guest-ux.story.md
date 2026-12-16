@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "App header: crash per ospiti e UX di accesso"
 type: story
 module: UI

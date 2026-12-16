@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 qmd: "ui stories 5 12 merge markers regressione c89696dc story md"
 id: '5.12'
 epic: 5

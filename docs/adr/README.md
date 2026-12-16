@@ -1,4 +1,5 @@
 ---
+status: active
 title: "ADR — UI"
 type: index
 module: UI

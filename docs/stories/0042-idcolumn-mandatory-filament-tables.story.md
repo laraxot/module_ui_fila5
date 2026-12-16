@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "STUB → 0012-idcolumn-mandatory-filament-tables"
 status: superseded
 module: UI

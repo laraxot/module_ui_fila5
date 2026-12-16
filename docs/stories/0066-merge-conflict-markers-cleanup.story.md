@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 qmd: "ui stories 5 8 merge conflict markers cleanup story md"
 id: '5.8'
 epic: 5

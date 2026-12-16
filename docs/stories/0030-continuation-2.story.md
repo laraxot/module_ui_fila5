@@ -1,4 +1,6 @@
 ---
+status: active
+updated: 2026-12-16
 qmd: "ui stories continuation story md"
 id: story-continuation-ui-module
 title: "UI Module — Table Audit and $model Property"

@@ -1,4 +1,7 @@
 ---
+title: "Documentation"
+document_type: story
+status: active
 qmd: "ui bmad readme md"
 bmad_status: active
 scope: ui-docs

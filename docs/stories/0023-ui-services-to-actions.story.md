@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 qmd: "ui stories ui services to actions story md"
 title: Convert app/Services to QueueableAction (no-services-rule)
 slug: ui-services-to-actions

@@ -1,4 +1,5 @@
 ---
+document_type: story
 id: UI/module-bmad-audit-20260928
 title: "UI — baseline BMAD e analisi completa"
 status: ready-for-dev
@@ -6,6 +7,7 @@ module: UI
 epic: module-governance
 priority: P1
 created: 2026-09-28
+updated: 2026-12-16
 references:
   - ../architecture/module-boundary.md
   - ../brainstorming/module-opportunities.md

@@ -1,4 +1,5 @@
 ---
+document_type: story
 title: "IDColumn obbligatoria su ogni tabella Filament (+ anchor self-link)"
 status: in-progress
 module: UI

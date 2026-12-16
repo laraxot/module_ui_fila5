@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "Digest archive"
 type: digest
 status: active

@@ -1,4 +1,5 @@
 ---
+document_type: story
 title: "Module BMAD audit — UI"
 status: review
 updated: 2026-11-16
