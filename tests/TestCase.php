@@ -96,6 +96,7 @@ abstract class TestCase extends XotBaseTestCase
         return true;
     }
 
+<<<<<<< HEAD
     private function resolvePestTestFile(): ?string
     {
         $class = static::class;
@@ -112,6 +113,8 @@ abstract class TestCase extends XotBaseTestCase
         return $file !== false ? $file : null;
     }
 
+=======
+>>>>>>> laraxot/dev
     /**
      * Lo sqlite condiviso non contiene sempre le tabelle themes/categories.
      * fixcity_data.sqlite = offline anche se somehow le tabelle UI ci sono.

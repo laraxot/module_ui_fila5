@@ -102,4 +102,8 @@ php -d memory_limit=-1 ./vendor/bin/phpstan analyse Modules/UI --no-progress
 
 Scope docs-only: **47 file** in `Modules/UI/docs` con marker annidati
 risolti (components/themes boundary intatto). Verifica `/bin/grep` → 0.
+<<<<<<< HEAD
 Vedi anche [root-hygiene-conflict-markers](../bmad/stories/0021-root-hygiene-conflict-markers.story.md).
+=======
+Vedi anche [root-hygiene-conflict-markers](../stories/0034-root-hygiene-conflict-markers.story.md).
+>>>>>>> laraxot/dev

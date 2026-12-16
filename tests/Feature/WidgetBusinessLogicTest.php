@@ -22,7 +22,14 @@ uses(TestCase::class, DatabaseTransactions::class);
 
 function concreteRowWidget(): RowWidget
 {
+<<<<<<< HEAD
     return new class extends RowWidget {};
+=======
+    return new class extends RowWidget
+    {
+        // ...
+    };
+>>>>>>> laraxot/dev
 }
 
 it('widgets instantiate and extend filament base', function (): void {

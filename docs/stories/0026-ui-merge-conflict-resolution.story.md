@@ -19,7 +19,11 @@ related:
   - ./0022-ui-phpstan-fix.story.md
   - ./12.1.retire-ui-http-livewire.story.md
   - ../bmad/stories/ensures-ui-database-schema-trait-unused.story.md
+<<<<<<< HEAD
   - ../bmad/stories/0023-git-status-fleet-merge-markers-ui.story.md
+=======
+  - ../stories/0036-git-status-fleet-merge-markers-ui.story.md
+>>>>>>> laraxot/dev
 ---
 
 # 19.UI: risoluzione dei marker del merge HEAD vs laraxot/dev

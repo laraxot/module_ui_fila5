@@ -218,7 +218,13 @@ describe('UI highest-miss coverage', function (): void {
         {
             use TableLayoutTrait;
 
+<<<<<<< HEAD
             public function resetTable(): void {}
+=======
+            public function resetTable(): void
+            {
+            }
+>>>>>>> laraxot/dev
         };
         $subject->saveLayout(TableLayoutEnum::LIST, 'table');
         Assert::assertSame(TableLayoutEnum::LIST, $subject->getCurrentLayout('table'));

@@ -41,7 +41,11 @@ test('ui layouts do not depend on the cms module', function (): void {
 
     foreach ($layouts as $layout) {
         if (! is_string($layout)) {
+<<<<<<< HEAD
             throw new \UnexpectedValueException('Layout glob returned a non-string path.');
+=======
+            throw new UnexpectedValueException('Layout glob returned a non-string path.');
+>>>>>>> laraxot/dev
         }
 
         // I commenti Blade possono nominare cms::* per spiegare perche' non lo usano: contano solo i riferimenti reali.

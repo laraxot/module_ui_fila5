@@ -22,7 +22,12 @@ class UiCoverageStateContract implements StateContract
      */
     public function __construct(
         public Model|array|string|null $record = null,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 
     public function label(): string
     {

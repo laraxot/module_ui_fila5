@@ -27,7 +27,12 @@ final class Blocks extends Component
         public string $view,
         public array $blocks = [],
         public ?Model $model = null,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 
     public function render(): View
     {

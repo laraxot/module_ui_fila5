@@ -101,7 +101,14 @@ describe('UI coverage boost — Rules and policies', function (): void {
         TestCase::expectMethod($regular, 'hasRole')->with('super-admin')->andReturn(false);
         TestCase::expectMethod($regular, 'hasRole')->with('ui::admin')->andReturn(false);
 
+<<<<<<< HEAD
         $policy = new class extends UiBasePolicy {};
+=======
+        $policy = new class extends UiBasePolicy
+        {
+            // ...
+        };
+>>>>>>> laraxot/dev
         Assert::assertTrue($policy->before($superAdmin, 'viewAny'));
         Assert::assertTrue($policy->before($panelAdmin, 'viewAny'));
         Assert::assertNull($policy->before($regular, 'viewAny'));

@@ -147,7 +147,11 @@ segnalazioni, poi per ogni modulo git status + BMAD + second brain".
 - `git status --short` (repo indipendente `Modules/UI`, remote `laraxot` +
   `provtv` → `module_ui_fila5.git`, branch `dev`, `HEAD` = merge commit
   `9658f1a8`): **0 righe** (working tree pulito), nessun `.git/MERGE_HEAD`, nessun
+<<<<<<< HEAD
   marker `<<<<<<<` residuo (coerente con `docs/bmad/stories/0023-git-status-fleet-merge-markers-ui.story.md`,
+=======
+  marker `<<<<<<<` residuo (coerente con `docs/stories/0036-git-status-fleet-merge-markers-ui.story.md`,
+>>>>>>> laraxot/dev
   gia' `status: done`, che aveva bonificato 438 file).
 - Nota: durante l'esecuzione, `git status` e' tornato a mostrare centinaia di `docs/*.md`
   in stato `M ` (staged) piu' un file untracked — attivita' di una sessione concorrente

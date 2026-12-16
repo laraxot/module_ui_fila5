@@ -67,4 +67,8 @@ fix alla causa, PHPStan + Pest, aggiornamento docs/QMD. Le abilità ECC sono sce
 
 Contratto document-shell: `@filamentStyles` + `@filamentScripts` + notifications
 nudi nei layout UI (SSoT PTVX). Cms head/foot non applicabile qui.
+<<<<<<< HEAD
 Vedi [0031-filament-layout-directives.story.md](../bmad/stories/0031-filament-layout-directives.story.md).
+=======
+Vedi [0031-filament-layout-directives.story.md](../stories/0044-filament-layout-directives.story.md).
+>>>>>>> laraxot/dev

@@ -106,7 +106,14 @@ describe('UI gap closer 100 — Filament widgets and forms', function (): void {
         Assert::assertSame('Users', $data['label']);
         Assert::assertSame(42, $data['value']);
 
+<<<<<<< HEAD
         $row = new class extends RowWidget {};
+=======
+        $row = new class extends RowWidget
+        {
+            // ...
+        };
+>>>>>>> laraxot/dev
         Assert::assertSame(3, (new ReflectionClass($row))->getMethod('getColumns')->invoke($row));
     });
 

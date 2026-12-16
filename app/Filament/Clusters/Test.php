@@ -13,4 +13,8 @@ use Modules\Xot\Filament\Clusters\XotBaseCluster;
  */
 final class Test extends XotBaseCluster
 {
+<<<<<<< HEAD
+=======
+    // ...
+>>>>>>> laraxot/dev
 }

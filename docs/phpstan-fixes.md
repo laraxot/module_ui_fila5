@@ -855,7 +855,11 @@ Quando serve fare type narrowing di una variabile usata più volte, estrarre il 
 - [PHPStan Compliance Report](phpstan-compliance.md)
 - [UI Module README](README.md)
 - [UI Module README](readme.md)
+<<<<<<< HEAD
 - [Architecture](architecture.md)
+=======
+- [Architecture Rules](archive/architecture-rules.md)
+>>>>>>> laraxot/dev
 
 ---
 
@@ -1057,7 +1061,11 @@ Quando serve fare type narrowing di una variabile usata più volte, estrarre il 
 - [PHPStan Level 10 Documentation](https://phpstan.org/user-guide/rule-levels)
 - [PHPStan Compliance Report](phpstan-compliance.md)
 - [UI Module README](README.md)
+<<<<<<< HEAD
 - [Architecture](architecture.md)
+=======
+- [Architecture Rules](archive/architecture-rules.md)
+>>>>>>> laraxot/dev
 
 ---
 

@@ -96,4 +96,8 @@ php -d memory_limit=3G ./vendor/bin/phpstan analyse Modules/UI --no-progress   #
 
 ## Riferimenti
 
+<<<<<<< HEAD
 - [audit.md](../audit.md) · [story](../stories/0032-module-bmad-audit.story.md) · [ECC](../../ecc/ui-ecc-audit.md)
+=======
+- [audit.md](../audit.md) · [story](../stories/0045-module-bmad-audit.story.md) · [ECC](../../ecc/ui-ecc-audit.md)
+>>>>>>> laraxot/dev

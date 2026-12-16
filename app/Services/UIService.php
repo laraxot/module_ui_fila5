@@ -16,4 +16,11 @@ use Modules\Xot\Actions\File\AssetAction;
  * @deprecated Use AssetAction instead.
  * @see Modules/UI/docs/philosophy.md
  */
+<<<<<<< HEAD
 final class UIService {}
+=======
+final class UIService
+{
+    // ...
+}
+>>>>>>> laraxot/dev

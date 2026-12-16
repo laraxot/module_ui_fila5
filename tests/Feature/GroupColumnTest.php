@@ -7,6 +7,10 @@ namespace Modules\UI\Tests\Feature;
 use Filament\Tables\Columns\TextColumn;
 use Illuminate\View\ComponentAttributeBag;
 use Modules\UI\Filament\Tables\Columns\GroupColumn;
+<<<<<<< HEAD
+=======
+use Modules\Xot\Filament\Traits\GetViewByClass;
+>>>>>>> laraxot/dev
 use PHPUnit\Framework\Assert;
 
 // Test GroupColumn class
@@ -55,7 +59,11 @@ describe('GroupColumn class', function (): void {
         // convenzionale `filament/tables/columns/group` e la base applica la convenzione.
         Assert::assertFileExists(dirname(__DIR__, 2).'/resources/views/filament/tables/columns/group.blade.php');
         Assert::assertContains(
+<<<<<<< HEAD
             \Modules\Xot\Filament\Traits\GetViewByClass::class,
+=======
+            GetViewByClass::class,
+>>>>>>> laraxot/dev
             class_uses_recursive(GroupColumn::class),
         );
     });

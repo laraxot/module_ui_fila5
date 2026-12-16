@@ -18,5 +18,10 @@ final class PanelLinkData extends Data
         public string $id,
         public string $label,
         public string $url,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 }

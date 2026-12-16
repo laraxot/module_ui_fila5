@@ -6,6 +6,7 @@ namespace Modules\UI\Filament\Forms\Components;
 
 use Modules\Xot\Filament\Forms\Components\XotBaseViewField;
 
+<<<<<<< HEAD
 // use Filament\Support\Components\ViewComponent;
 
 final class Children extends XotBaseViewField
@@ -18,4 +19,9 @@ final class Children extends XotBaseViewField
      * return $result;
      * }
      */
+=======
+final class Children extends XotBaseViewField
+{
+    // ...
+>>>>>>> laraxot/dev
 }

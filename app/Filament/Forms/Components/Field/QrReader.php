@@ -8,6 +8,7 @@ use Modules\Xot\Filament\Forms\Components\XotBaseField;
 
 final class QrReader extends XotBaseField
 {
+<<<<<<< HEAD
     /*
      * public static function make($livewire): static
      * {
@@ -16,4 +17,7 @@ final class QrReader extends XotBaseField
      * return $result;
      * }
      */
+=======
+    // ...
+>>>>>>> laraxot/dev
 }
