@@ -13,11 +13,7 @@ namespace Modules\UI\Services;
  * @deprecated Empty stub; do not use.
  * @see Modules/UI/docs/wiki/concepts/ui-services-support-to-actions.md
  */
-<<<<<<< HEAD
-final class ComponentService {}
-=======
 final class ComponentService
 {
     // ...
 }
->>>>>>> laraxot/dev

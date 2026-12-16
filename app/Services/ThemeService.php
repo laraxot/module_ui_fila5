@@ -14,11 +14,7 @@ namespace Modules\UI\Services;
  * @deprecated Empty stub; do not use.
  * @see Modules/UI/docs/wiki/concepts/ui-services-support-to-actions.md
  */
-<<<<<<< HEAD
-final class ThemeService {}
-=======
 final class ThemeService
 {
     // ...
 }
->>>>>>> laraxot/dev

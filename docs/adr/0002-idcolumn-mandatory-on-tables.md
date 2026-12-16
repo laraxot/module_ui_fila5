@@ -13,11 +13,7 @@ qmd: "ADR UI 0002 IDColumn mandatory tables RecordAnchor self-link copyable"
 
 # ADR — IDColumn obbligatoria su ogni tabella Filament
 
-<<<<<<< HEAD
-Storia collegata: [idcolumn-mandatory-filament-tables](../bmad/stories/0012-idcolumn-mandatory-filament-tables.story.md). Il percorso storico senza numero è ora il puntatore
-=======
 Storia collegata: [idcolumn-mandatory-filament-tables](../stories/0012-idcolumn-mandatory-filament-tables.story.md). Il percorso storico senza numero è ora il puntatore
->>>>>>> laraxot/dev
 [id-column-mandatory-on-tables](id-column-mandatory-on-tables.md); il canone è questo file.
 
 ## Contesto

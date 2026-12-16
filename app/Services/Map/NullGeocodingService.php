@@ -15,11 +15,7 @@ use Modules\UI\Adapters\Map\NullGeocodingServiceAdapter;
  * @deprecated Use NullGeocodingServiceAdapter instead.
  * @see Modules/UI/docs/wiki/concepts/ui-services-support-to-actions.md
  */
-<<<<<<< HEAD
-final class NullGeocodingService {}
-=======
 final class NullGeocodingService
 {
     // ...
 }
->>>>>>> laraxot/dev

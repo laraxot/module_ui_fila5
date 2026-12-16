@@ -7,11 +7,7 @@ qmd: "digest ceiling 100 overflow-history"
 
 # Overflow history (ceiling 100)
 
-<<<<<<< HEAD
-Overflow force-cap: 189 file oltre target 100.
-=======
 Overflow force-cap: 211 file oltre target 100.
->>>>>>> laraxot/dev
 
 ### `_integration/archive/flip_cards.md` — flip_cards
 
@@ -84,10 +80,6 @@ The UI module provides:
 
 ### 1. Component Architecture
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `architecture-rules-1.md` — Architectural Rules & Guidelines
 
 # Architectural Rules & Guidelines
@@ -277,10 +269,6 @@ scope: ui-docs
 updated: 2026-10-07
 ---
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `bmad/decision-log.md` — Decision log — UI
 
 
@@ -367,10 +355,6 @@ Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica 
 
 Scelta: **implementare**, perché i driver sopra.
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `bmad/stories/0025-phpstan-ui-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in UI Module
 
 
@@ -393,10 +377,6 @@ UI module has test file errors referencing non-existent Ptv module.
 - [ ] Code style: `pint --test --dirty Modules/UI`
 - [ ] Docs updated in `Modules/UI/docs/`
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `bmad/stories/0026-cluster3-phpstan-swarm-2.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
 
 
@@ -451,11 +431,7 @@ condivisi dei pannelli Filament. Nessuna logica di dominio: solo presentazione.
 ## Stato verificato ora (sessione 2026-09-22, post cleanup marker root)
 
 - Commit recenti reali: `fdda5618` (rimossi `ARCHITECTURE.md`/`PHILOSOPHY.md`/`TESTING.md` root con marker irrisolti) e `e6bb00a1` (risolti marker in `.github/contributing.md` e `README.md` root, corretto `.gitignore` graphify-out) — verificato: `README.md` root ora **0 marker**.
-<<<<<<< HEAD
-- Story `docs/bmad/stories/0021-root-hygiene-conflict-markers.story.md` (status `review`) copre esattamente questi due commit — lavoro fatto, manca solo il flip a `done`.
-=======
 - Story `docs/stories/0034-root-hygiene-conflict-markers.story.md` (status `review`) copre esattamente questi due commit — lavoro fatto, manca solo il flip a `done`.
->>>>>>> laraxot/dev
 - **Il modulo e' scritto in questo momento da un daemon auto-commit concorrente** (commit `.`, autore `marco76tv`/`Marco Xot`): durante *questa stessa sessione* e' arrivato un nuovo commit `c6a14359` (`.`) che ha committato i due file BMAD boilerplat
 
 ### `bmad/stories/0031-filament-layout-directives.story.md` — Direttive Filament nel layout UI
@@ -524,10 +500,6 @@ Come manutentore del modulo UI, voglio una baseline BMAD verificabile, così da 
 - [ ] Decomposizione epic in story più piccole.
 - [ ] Quality gate e second-brain write-back.
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `bmad/stories/0028-ui-guest-header-ux.story.md` — Obiettivo funzionale
 
 
@@ -596,10 +568,6 @@ protected string $view = 'ui::filament.tables.columns.icon-column';
 
 **Impatto**: Errore 404 quando la colonna veniva renderizzata.
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `bugfix-icons-missing.md` — bugfix-icons-missing
 
 
@@ -715,10 +683,6 @@ Secondo le regole di organizzazione della documentazione:
 
 ## Utilizzo dei Componenti UI nel Frontend
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `cms-themes-link.md` — Collegamenti ai Temi nel Modulo Cms
 
 
@@ -813,10 +777,6 @@ composer require saade/filament-fullcalendar:^3.0
 
 In the UI module service provider (`Modules/UI/Providers/UIServiceProvider.php`), register the FullCalendar plugin:
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `concepts/xotbase-never-extend-filament.md` — Mai `Filament\*` — sempre `Modules\Xot\Filament\...\XotBase*`
 
 
@@ -896,10 +856,6 @@ Consolidare la documentazione rimuovendo duplicati e file obsoleti, mantenendo u
 - ❌ `advanced_form_components.md` → Eliminare
 - ✅ `advanced-form-components.md` → Mantenere
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `consolidation-script.md` — Script Consolidamento Documentazione UI
 
 
@@ -922,10 +878,6 @@ rm -f phpstan_fixes.md
 
 ## File Duplicati da Eliminare
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `convenzioni-naming-campi-1.md` — Convenzioni di Naming dei Campi
 
 
@@ -1191,10 +1143,6 @@ Filament fornisce una serie di componenti Blade pronti all'uso che dovrebbero es
 
 ### Componenti UI Principali
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `filament-dropdown-avatar-usage-1.md` — Utilizzo dei Componenti Filament Dropdown e Avatar
 
 
@@ -1564,10 +1512,6 @@ Nel progetto, è fondamentale mantenere una chiara separazione tra moduli funzio
    - Non creare middleware personalizzati per la gestione delle rotte
    - Utilizzare i middleware di localizzazione forniti da Laravel Localization
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `legacy/bugfix-table-layout-action.md` — Bug Fix: TableLayoutToggleTableAction Access Level Error - 27 Gennaio 2025
 
 
@@ -1726,10 +1670,6 @@ cd laravel && git grep -ln '^<<<<<<< ' -- 'Modules/**/*.php'
 1. `Modules\UI\Providers\UIServiceProvider`
 2. `Modules\UI\Providers\Filament\AdminPanelProvider`
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `multi-org-sync-laraxot-provtv.md` — Sincronizzazione multi-organizzazione (laraxot + provtv)
 
 
@@ -1779,10 +1719,6 @@ I moduli devono essere generici e riutilizzabili. L'uso di nomi specifici dell'a
 Il design system di il progetto definisce...
 ```
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `navigation-components-1.md` — Componenti di Navigazione
 
 
@@ -1925,10 +1861,6 @@ All UI components extend Xot base classes:
 // Resources
 class MyResource extends XotBaseResource { }
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `phpmd-improvements.md` — Miglioramenti PHPMD e PHP Insights - Modulo UI - Aggiornamento Finale
 
 
@@ -1997,10 +1929,6 @@ PHPDoc tag @return has invalid value
 
 **Problema**: Sintassi PHPDoc non valida `BackedEnum&HasColor&HasIcon|null`
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `phpstan-fixes_2.md` — phpstan-fixes_2
 
 
@@ -2369,10 +2297,6 @@ La struttura corretta per le risorse pubbliche  è la seguente:
 
 ```
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `redundancy-audit-.md` — UI redundancy audit 2026-05-21
 
 
@@ -2608,10 +2532,6 @@ per-file più alta di
 
 ---
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `selectstatecolumn-confirmation-modal_1.md` — selectstatecolumn-confirmation-modal_1
 
 
@@ -2760,10 +2680,6 @@ Un errore `phpstan.parse` è marcato `non-ignorable`: finché resta, l'analisi n
 attendibile per nessun altro file e il lavoro di verifica di tutti gli agenti in
 parallelo è azzerato.
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `stories/0011-audit-qualita.story.md` — Audit qualita' — modulo UI
 
 
@@ -3056,10 +2972,6 @@ Aumentare la copertura test sui componenti UI con Pest: suite di test per ogni c
 - [ ] Obiettivo copertura > 80%
 - [ ] Documentazione
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `tasks/refactor-complex-components.md` — Task: Refactoring Componenti Complessi - UI
 
 
@@ -3105,10 +3017,6 @@ Lista dei task del modulo con link ai file .md separati. Ogni task è un file ne
 
 ## Fase 3: Testing & Docs
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `tasks/ui-cleanup-docs.md` — Task: UI Docs Cleanup
 
 
@@ -3170,10 +3078,6 @@ Il test `TableLayoutToggleTest` verifica che il componente `TableLayoutToggleTab
 
 Il test `AddressFieldTest` verifica che il componente `AddressField` sia stato correttamente risolto e funzioni come previsto:
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `theme-build.md` — Theme Build & Publish Guide
 
 
@@ -3265,10 +3169,6 @@ npm run build
 
 ### Errore: "View [x-ui::ui.component-name] not found"
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `vscode-filament-plugin-1.md` — Plugin VSCode per Filament
 
 
@@ -3426,10 +3326,6 @@ Questo sostituisce la precedente nota speculativa con una configurazione effetti
 - cache locale: `/.claude/token-optimizer-cache`
 - installazione package: `bashscripts/mcp/package.json`
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/integrazioni-valutate.md` — Integrazioni valutate per il modulo UI
 
 
@@ -3473,10 +3369,6 @@ https://github.com/saade/filament-extra
 
 https://laracasts.com/discuss/channels/livewire/laravel-filament-custom-field-call-function
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/topics/enum-select.md` — Topic enum-select
 
 
@@ -3606,10 +3498,6 @@ _Fonte: `roadmap/legacy/legacy-roadmap-and-issues.md`_
 
 ## 📊 STATO ATTUALE
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/topics/page-builder.md` — Topic page-builder
 
 
@@ -3632,10 +3520,6 @@ https://medium.com/landing-page-tips/5-best-drag-drop-tailwind-css-page-builders
 
 https://medium.com/landing-page-tips/5-best-drag-drop-tailwind-css-page-builders-9c251758d891
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/topics/phpstan-compliance.md` — Topic phpstan-compliance
 
 
@@ -3704,10 +3588,6 @@ Il componente `LocationSelector` presenta errori PHPStan livello 10:
 
 ## Analisi Business Logic
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/topics/phpstan-fixes.md` — Topic phpstan-fixes
 
 
@@ -3832,10 +3712,6 @@ https://keen-slider.io/examples
 
 https://thefullstack.network/u/MananTank/project/blaze-slider-the-fastest-slider-library
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/ui/UI-custom-firm-fields.md` — UI-custom-firm-fields
 
 
@@ -3848,10 +3724,6 @@ https://github.com/saade/filament-extra
 
 https://laracasts.com/discuss/channels/livewire/laravel-filament-custom-field-call-function
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/ui/UI-custom-theme.md` — UI-custom-theme
 
 
@@ -3865,11 +3737,6 @@ add resources/css/filament/admin/theme.css entry to vite.config.js
 in app/Providers/Filament/AdminPanelProvider.php
 ->viteTheme('resources/css/filament/admin/theme.css')
 
-<<<<<<< HEAD
-
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/ui/UI-flip-cards.md` — UI-flip-cards
 
 
@@ -3893,10 +3760,6 @@ https://helpcenter.flourish.studio/hc/en-us/articles/8761537838095-How-to-create
 
 https://github.com/spatie/laravel-searchable
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
 ### `wiki/ui/UI-page-builder.md` — UI-page-builder
 
 
@@ -3908,8 +3771,6 @@ https://medium.com/landing-page-tips/5-best-drag-drop-tailwind-css-page-builders
 https://dev.to/mariann93502220/30-free-tailwind-css-templates-to-kick-start-your-next-project-3igo
 
 https://merakiui.com/
-<<<<<<< HEAD
-=======
 
 ### `blocks-and-cms.md` — Blocchi e integrazione con Cms
 
@@ -4337,4 +4198,3 @@ PHPStan reported:
 `array_merge` and `collect()->toArray()` often return `array<mixed, mixed>` or just `array` in PHPStan's view, which violates level 10 strictness when a more specific array type is declared in PHPDoc.
 
 ## Fix Strategy
->>>>>>> laraxot/dev

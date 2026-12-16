@@ -20,12 +20,8 @@ final class UiCoverageThrowingState implements StateContract
      */
     public function __construct(
         public Model|array|string|null $record = null,
-<<<<<<< HEAD
-    ) {}
-=======
     ) {
     }
->>>>>>> laraxot/dev
 
     public function label(): string
     {
@@ -76,13 +72,9 @@ final class UiCoverageThrowingState implements StateContract
     /**
      * @param  array<string, mixed>  $data
      */
-<<<<<<< HEAD
-    public function modalActionByRecord(Model $record, array $data): void {}
-=======
     public function modalActionByRecord(Model $record, array $data): void
     {
     }
->>>>>>> laraxot/dev
 
     /**
      * @return list<string>
@@ -97,13 +89,9 @@ final class UiCoverageThrowingState implements StateContract
         return false;
     }
 
-<<<<<<< HEAD
-    public function transitionTo(string $state, ?string $message = null): void {}
-=======
     public function transitionTo(string $state, ?string $message = null): void
     {
     }
->>>>>>> laraxot/dev
 
     /**
      * @return Collection<string, string>

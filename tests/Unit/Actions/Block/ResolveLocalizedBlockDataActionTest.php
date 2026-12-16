@@ -45,13 +45,9 @@ it('returns the input untouched when the resolver has no execute or returns a no
 
     expect(app(ResolveLocalizedBlockDataAction::class)->execute(['title' => 'Ciao']))->toBe(['title' => 'Ciao']);
 })->with([
-<<<<<<< HEAD
-    'no execute' => fn (): object => new class {},
-=======
     'no execute' => fn (): object => new class
     {
     },
->>>>>>> laraxot/dev
     'non array result' => fn (): object => new class
     {
         /** @param  array<string, mixed>  $data */

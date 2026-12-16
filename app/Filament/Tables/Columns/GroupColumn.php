@@ -25,10 +25,6 @@ class GroupColumn extends XotBaseColumn
      */
     protected array $schema = [];
 
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
     /**
      * @return array<Column>
      */

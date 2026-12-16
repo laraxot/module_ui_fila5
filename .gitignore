@@ -354,11 +354,8 @@ bun.lockb
 
 # Grafo di graphify: output generato e rigenerabile (graphify update .), mai versionato (ADR Xot 0058)
 docs/graphify/
-<<<<<<< HEAD
-=======
 
 # screenshots demo: canon in resources/img/screenshots (slim .git <=10MiB)
 /public/img/screenshots/
 
 docs/graphify/graphify-out/
->>>>>>> laraxot/dev

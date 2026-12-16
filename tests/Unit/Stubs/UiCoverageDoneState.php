@@ -16,12 +16,8 @@ final class UiCoverageDoneState implements StateContract
      */
     public function __construct(
         public Model|array|string|null $record = null,
-<<<<<<< HEAD
-    ) {}
-=======
     ) {
     }
->>>>>>> laraxot/dev
 
     public function label(): string
     {
@@ -72,13 +68,9 @@ final class UiCoverageDoneState implements StateContract
     /**
      * @param  array<string, mixed>  $data
      */
-<<<<<<< HEAD
-    public function modalActionByRecord(Model $record, array $data): void {}
-=======
     public function modalActionByRecord(Model $record, array $data): void
     {
     }
->>>>>>> laraxot/dev
 
     public function isMessageRequired(): bool
     {

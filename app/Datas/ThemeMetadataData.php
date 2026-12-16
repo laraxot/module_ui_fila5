@@ -24,12 +24,8 @@ class ThemeMetadataData extends Data
             'md' => '768px',
             'lg' => '1024px',
         ],
-<<<<<<< HEAD
-    ) {}
-=======
     ) {
     }
->>>>>>> laraxot/dev
 
     /**
      * @throws \InvalidArgumentException se la chiave non esiste

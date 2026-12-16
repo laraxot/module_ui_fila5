@@ -15,11 +15,7 @@ use Modules\UI\Adapters\Map\NullMapServiceAdapter;
  * @deprecated Use NullMapServiceAdapter instead.
  * @see Modules/UI/docs/wiki/concepts/ui-services-support-to-actions.md
  */
-<<<<<<< HEAD
-final class NullMapService {}
-=======
 final class NullMapService
 {
     // ...
 }
->>>>>>> laraxot/dev
