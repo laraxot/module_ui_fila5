@@ -1,4 +1,5 @@
 ---
+created: 2026-11-30
 updated: 2026-12-16
 title: "Overflow history (ceiling 100)"
 type: digest
@@ -334,7 +335,7 @@ The `UI` module is the dedicated component responsible for managing and standard
 
 1.  **Modular UI Component Discovery:** Serve as the central mechanism for discovering and registering modular Blade components, Livewire components, and other UI-related assets that can be reused throughout the application. The `getComponentViewPath()` method, leveraging `GetModul
 
-### `bmad/stories/0020-schema-org-reusable-components.story.md` — Story: componenti riutilizzabili schema.org
+### `stories/0033-schema-org-reusable-components.story.md` — Story: componenti riutilizzabili schema.org
 
 # Story: componenti riutilizzabili schema.org
 
@@ -356,7 +357,7 @@ Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica 
 
 Scelta: **implementare**, perché i driver sopra.
 
-### `bmad/stories/0025-phpstan-ui-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in UI Module
+### `stories/0038-phpstan-ui-fixes.story.md` — Story: Fix PHPStan Level 10 Errors in UI Module
 
 
 # Story: Fix PHPStan Level 10 Errors in UI Module
@@ -378,7 +379,7 @@ UI module has test file errors referencing non-existent Ptv module.
 - [ ] Code style: `pint --test --dirty Modules/UI`
 - [ ] Docs updated in `Modules/UI/docs/`
 
-### `bmad/stories/0026-cluster3-phpstan-swarm-2.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
+### `stories/0039-cluster3-phpstan-swarm-2.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
 
 
 # UI — swarm cluster3 PHPStan 2026-10-06
@@ -401,7 +402,7 @@ condivisi dei pannelli Filament. Nessuna logica di dominio: solo presentazione.
   fixture locale `tests/Fixtures/UiGroupColumnTypeEnum.php`.
 - `UiPhpstanTraitProbes.php` cancellato da peer (cleanup probe, unstaged):
 
-### `bmad/stories/0042-cluster3-phpstan-swarm.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
+### `stories/0040-cluster3-phpstan-swarm.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
 
 
 # UI — swarm cluster3 PHPStan 2026-10-06
@@ -435,7 +436,7 @@ condivisi dei pannelli Filament. Nessuna logica di dominio: solo presentazione.
 - Story `docs/stories/0034-root-hygiene-conflict-markers.story.md` (status `review`) copre esattamente questi due commit — lavoro fatto, manca solo il flip a `done`.
 - **Il modulo e' scritto in questo momento da un daemon auto-commit concorrente** (commit `.`, autore `marco76tv`/`Marco Xot`): durante *questa stessa sessione* e' arrivato un nuovo commit `c6a14359` (`.`) che ha committato i due file BMAD boilerplat
 
-### `bmad/stories/0031-filament-layout-directives.story.md` — Direttive Filament nel layout UI
+### `stories/0044-filament-layout-directives.story.md` — Direttive Filament nel layout UI
 
 
 # Direttive Filament nel layout UI
@@ -480,7 +481,7 @@ Tool: `bashscripts/tools/resolve-merge-markers.sh` (detection: marker fuori dai 
 
 ## R
 
-### `bmad/stories/0024-module-bmad-audit-2.story.md` — Story — UI: baseline BMAD
+### `stories/0037-module-bmad-audit-2.story.md` — Story — UI: baseline BMAD
 
 # Story — UI: baseline BMAD
 
@@ -501,7 +502,7 @@ Come manutentore del modulo UI, voglio una baseline BMAD verificabile, così da 
 - [ ] Decomposizione epic in story più piccole.
 - [ ] Quality gate e second-brain write-back.
 
-### `bmad/stories/0028-ui-guest-header-ux.story.md` — Obiettivo funzionale
+### `stories/0041-ui-guest-header-ux.story.md` — Obiettivo funzionale
 
 
 ## Obiettivo funzionale
@@ -2144,7 +2145,7 @@ The **UI** module is fully compliant with PHPStan Level 10. No errors were repor
 - **Level**: max (root `laravel/phpstan.neon`)
 - **Errors**: **0**
 - **Last Checked**: 2026-11-16
-- **Story**: [bmad/stories/0026-phpstan-modules-zero.story.md](bmad/stories/0026-phpstan-modules-zero.story.md)
+- **Story**: [stories/0026-phpstan-modules-zero.story.md](stories/0026-phpstan-modules-zero.story.md)
 
 ## Measure
 
@@ -3790,7 +3791,7 @@ Due stili coesistono: classi che estendono `XotBaseBlock` (`Category`, `Contact`
 fabbriche statiche `Nome::make(string $name = '...', string $context = 'form'): Block`. Gli upload dei blocchi:
 [media-upload.md](media-
 
-### `bmad/stories/cluster3-phpstan-swarm.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
+### `stories/0040-cluster3-phpstan-swarm.story.md` — UI — swarm cluster3 PHPStan 2026-10-06
 
 
 # UI — swarm cluster3 PHPStan 2026-10-06
@@ -3824,7 +3825,7 @@ condivisi dei pannelli Filament. Nessuna logica di dominio: solo presentazione.
 - Story `docs/stories/0034-root-hygiene-conflict-markers.story.md` (status `review`) copre esattamente questi due commit — lavoro fatto, manca solo il flip a `done`.
 - **Il modulo e' scritto in questo momento da un daemon auto-commit concorrente** (commit `.`, autore `marco76tv`/`Marco Xot`): durante *questa stessa sessione* e' arrivato un nuovo commit `c6a14359` (`.`) che ha committato i due file BMAD boilerplat
 
-### `bmad/stories/filament-layout-directives.story.md` — Direttive Filament nel layout UI
+### `stories/0044-filament-layout-directives.story.md` — Direttive Filament nel layout UI
 
 
 # Direttive Filament nel layout UI
@@ -3866,7 +3867,7 @@ Bonifica dei marker di merge conflict committati da "laraxot" nel modulo `larave
   contenuto distinto, non un duplicato — solo naming non conforme (segnalato).
 - Debris `ours+theirs` residui
 
-### `bmad/stories/ui-guest-header-ux.story.md` — Obiettivo funzionale
+### `stories/0041-ui-guest-header-ux.story.md` — Obiettivo funzionale
 
 
 ## Obiettivo funzionale
