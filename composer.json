@@ -1,7 +1,7 @@
 {
-    "name": "laraxot/module_ui_fila3",
-    "description": "UI Module for Laraxot applications with Filament integration",
-    "homepage": "https://github.com/laraxot/module_ui_fila3.git",
+    "name": "laraxot/module_ui_fila5",
+    "description": "Modulo UI Laraxot: componenti Blade, Livewire e Filament condivisi, design system, icone e localizzazione per interfacce coerenti. Laravel, Filament 5.",
+    "homepage": "https://github.com/laraxot/module_ui_fila5",
     "license": "MIT",
     "authors": [
         {
@@ -32,7 +32,6 @@
     },
     "require": {
         "owenvoke/blade-fontawesome": "*"
-        
     },
     "require_comment": {
         "coolsam/flatpickr": "*",
