@@ -18,4 +18,4 @@ qmd: "indice BMAD UI audit purpose piano stories"
 - [Brainstorming](./brainstorming.md)
 - [Story audit modulo](../stories/0045-module-bmad-audit.story.md)
 - [ECC](../ecc/00-index.md)
-- [Purpose root](../purpose.md)
+- [Purpose root](../wiki/reference/raccolta-funzionalita-parte-c.md#purpose-8379d77865)

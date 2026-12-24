@@ -3110,7 +3110,7 @@ Il test `AddressFieldTest` verifica che il componente `AddressField` sia stato c
 # Theme Build & Publish Guide
 
 > Gli asset dei temi arrivano in document root con un **symlink**, non con una copia.
-> Canonico: [Xot theme-assets-workflow](../../../Xot/docs/theme-assets-workflow.md).
+> Canonico: [Xot theme-assets-workflow](../../../../Xot/docs/theme-assets-workflow.md).
 > `public_path()` = `public_html/` (mai `laravel/public`).
 
 ## Installazione dipendenze

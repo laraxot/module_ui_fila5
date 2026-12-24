@@ -15,7 +15,7 @@ Ingresso del modulo UI. Nomi: kebab-case, **senza date** nel filename
 
 ## Orientamento
 
-- [completion-status.md](./completion-status.md) — cosa manca
+- [completion-status.md](wiki/reference/raccolta-funzionalita.md#completion-status-0650aa3402) — cosa manca
 - [wiki/index.md](./wiki/index.md) — wiki locale
 - [theme-build.md](./theme-build.md) — build tema
 - [bmad/](./bmad/) — story e decisioni BMAD
@@ -55,9 +55,9 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 | [`concepts/`](concepts/) | 1 |
 | [`ecc/`](ecc/) | 2 |
 | [`epics/`](epics/) | 1 |
-| [`filament/`](filament/) | 3 |
+| [`filament/`](wiki/reference/raccolta-interfaccia-parte-c.md) | 3 |
 | [`icons/`](icons/) | 1 |
-| [`investigation/`](investigation/) | 1 |
+| [`investigation/`](wiki/reference/raccolta-funzionalita-parte-a.md) | 1 |
 | [`lessons-learned/`](lessons-learned/) | 1 |
 | [`llm-wiki/`](llm-wiki/index.md) | 4 |
 | [`prompts/`](prompts/) | 4 |
@@ -71,7 +71,7 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 
 ## Contenuto fuso (origine: INDEX)
 
-- [Purpose](./purpose.md)
+- [Purpose](wiki/reference/raccolta-funzionalita-parte-c.md#purpose-8379d77865)
 - [BMAD](./bmad/00-index.md)
 - [ECC](./ecc/00-index.md)
 - [Audit](./bmad/audit.md)

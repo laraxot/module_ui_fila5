@@ -72,7 +72,6 @@ return [
         'dashboard' => 'Dashboard',
         'primary' => 'Primary navigation',
         'theme_toggle' => 'Switch between light and dark theme',
-        'learn_more' => 'Learn more',
         'profile' => 'Profile',
         'settings' => 'Settings',
     ],

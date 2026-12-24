@@ -70,7 +70,6 @@ return [
         'dashboard' => 'Dashboard',
         'primary' => 'Navigazione principale',
         'theme_toggle' => 'Passa al tema chiaro o scuro',
-        'learn_more' => 'Scopri di più',
         'profile' => 'Profilo',
         'settings' => 'Impostazioni',
     ],

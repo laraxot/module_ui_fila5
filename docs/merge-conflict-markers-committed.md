@@ -50,7 +50,7 @@ php -d memory_limit=-1 ./vendor/bin/phpstan analyse Modules
 un conflitto nested lascia i marker nel commit. Nel modulo `UI` ne sono rientrati nove, tutti sotto `app/`.
 Criterio come sopra: ogni file e' stato confrontato con lo snapshot pulito del repo radice (`6e32612c`), con i
 chiamanti e con i test, non scelto per posizione nel diff. Esito in una riga per file; il dettaglio e' nella
-[story 20](digests/stories-log.md).
+[story 20](wiki/reference/raccolta-storie-e-requisiti-parte-d.md#stories-log-3b3f08630c).
 
 | Classe | A cosa serve | Esito |
 |---|---|---|
@@ -68,5 +68,5 @@ rientrati dal merge. `Xot/tests/Unit/Architecture/DatasFolderConventionTest` vie
 
 ## Riferimenti
 
-- [Story 5.8 — pulizia marker di merge](digests/stories-log.md)
-- [Story 20 — rientro del sync nei nove file di `app/`](digests/stories-log.md)
+- [Story 5.8 — pulizia marker di merge](wiki/reference/raccolta-storie-e-requisiti-parte-d.md#stories-log-3b3f08630c)
+- [Story 20 — rientro del sync nei nove file di `app/`](wiki/reference/raccolta-storie-e-requisiti-parte-d.md#stories-log-3b3f08630c)

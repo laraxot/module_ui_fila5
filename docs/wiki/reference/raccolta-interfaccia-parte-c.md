@@ -2124,7 +2124,7 @@ TextInput::make('first_name')  // ✅ Il LangServiceProvider gestirà automatica
 ## Collegamenti Bidirezionali
 
 - [Documentazione Componenti Filament](../../../../docs/filament/components.md)
-- [Best Practices UI](../../best-practices.md)
+- [Best Practices UI](raccolta-conoscenza.md#best-practices-85c42c903f)
 - [Errori Comuni UI](../../common-errors.md)
 - [Implementazione Corretta](../../examples/correct-implementation.md)
 - [Convenzioni di Naming dei Campi](raccolta-funzionalita.md#convenzioni-naming-campi-d3fb5dad2d)
@@ -2299,7 +2299,7 @@ TextInput::make('first_name')  // ✅ Il LangServiceProvider gestirà automatica
 - [Documentazione Componenti Filament](../../../../docs/project/filament/components.md)
 - [Documentazione Componenti Filament](../../../../docs/project/filament/components.md)
 - [Documentazione Componenti Filament](../../../../docs/project/filament/components.md)
-- [Best Practices UI](../../best-practices.md)
+- [Best Practices UI](raccolta-conoscenza.md#best-practices-85c42c903f)
 - [Errori Comuni UI](../../common-errors.md)
 - [Implementazione Corretta](../../examples/correct-implementation.md)
 - [Convenzioni di Naming dei Campi](raccolta-funzionalita.md#convenzioni-naming-campi-d3fb5dad2d)
@@ -3079,7 +3079,7 @@ status: draft
 
 ### Errori Comuni
 - [Errori nei Componenti Filament](raccolta-interfaccia-parte-c.md#filament-components-errors-489a9e5045)
-- [Best Practices UI](../../best-practices.md)
+- [Best Practices UI](raccolta-conoscenza.md#best-practices-85c42c903f)
 - [Implementazione Corretta](../../examples/correct-implementation.md)
 
 ### Componenti Specifici
@@ -3142,7 +3142,7 @@ status: draft
 
 ### Errori Comuni
 - [Errori nei Componenti Filament](raccolta-interfaccia-parte-c.md#filament-components-errors-489a9e5045)
-- [Best Practices UI](../../best-practices.md)
+- [Best Practices UI](raccolta-conoscenza.md#best-practices-85c42c903f)
 - [Implementazione Corretta](../../examples/correct-implementation.md)
 
 ### Componenti Specifici

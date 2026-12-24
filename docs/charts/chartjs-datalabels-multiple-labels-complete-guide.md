@@ -583,7 +583,7 @@ protected function getOptions(): array
 - [Filament Chart.js Guide](./filament-chart-js-guide.md)
 - [UI Components Documentation](../components/readme.md)
 
-- [UI Components Documentation](../components/README.md)
+- [UI Components Documentation](../wiki/reference/raccolta-interfaccia.md#readme-84e458b4ef)
 
 ### Documentazione Generale
 

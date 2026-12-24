@@ -3573,7 +3573,7 @@ return [
 
 ## 🔗 Collegamenti
 
-- [**README Modulo UI**](../readme.md)
+- [**README Modulo UI**](../README.md)
 - [**Sistema Layout**](../layout/layout-system.md)
 - [**Gestione Asset**](../assets/asset-management.md)
 - [**Personalizzazioni Filament**](../filament/filament-customizations.md)
@@ -3683,7 +3683,7 @@ Nel progetto la regola di default per le componenti Volt interattive è la sinta
 - [Documentazione Volt](https://livewire.laravel.com/docs/volt)
 - [Livewire](https://livewire.laravel.com)
 - [Filament](https://filamentphp.com)
-- [Documentazione UI](../readme.md)
+- [Documentazione UI](../README.md)
 - [Best Practices](raccolta-conoscenza.md#best-practices-85c42c903f)
 - [Layout](../layouts.md)
 - [Temi](../themes.md)

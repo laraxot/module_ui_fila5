@@ -471,10 +471,10 @@ form.addEventListener('submit', (e) => {
 - Cache validazione
 - Ottimizzazione risorse
 ## Collegamenti
-- [Componenti Base](./base-components.md)
-- [Componenti Table](./table-components.md)
-- [Componenti Chart](./chart-components.md)
-- [Componenti Layout](./layout-components.md)
+- [Componenti Base](raccolta-interfaccia.md#base-components-6ff8ef03ee)
+- [Componenti Table](raccolta-interfaccia-parte-f.md#table-components-dd2c170c40)
+- [Componenti Chart](raccolta-interfaccia.md#chart-components-7684c5059c)
+- [Componenti Layout](#layout-components-98dc05305c)
 - [Documentazione Frontend](../cms/project_docs/frontend-architecture.md)
 ## Collegamenti tra versioni di form-components.md
 * [form-components.md](../../../ui/project_docs/form-components.md)

@@ -1952,7 +1952,7 @@ Based on existing UI module tests:
 ## 🔗 Related Documentation
 
 ### **Module Documentation**
-- [UI Module README](../readme.md)
+- [UI Module README](../README.md)
 - [Component Architecture](raccolta-interfaccia-parte-b.md#components-000ec40866)
 - [Theme System](../themes.md)
 

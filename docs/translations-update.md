@@ -149,7 +149,7 @@ Tutte le traduzioni seguono la struttura espansa:
 ## Collegamenti
 
 - [Laraxot Translation Philosophy](../../Xot/docs/translation-philosophy.md)
-- [Translation Standards](../../Xot/docs/translation-standards.md)
+- [Translation Standards](../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
 - [UI Module Documentation](../README.md)
 
 *Intervento completato il: 2026-01-22*

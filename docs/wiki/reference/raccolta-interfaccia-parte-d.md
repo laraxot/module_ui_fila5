@@ -2230,7 +2230,7 @@ TextInput::make('first_name')  // ✅ Il LangServiceProvider gestirà automatica
 ## Collegamenti Bidirezionali
 
 - [Documentazione Componenti Filament](../../../../docs/filament/components.md)
-- [Best Practices UI](../../best-practices.md)
+- [Best Practices UI](raccolta-conoscenza.md#best-practices-85c42c903f)
 - [Errori Comuni UI](../../common-errors.md)
 - [Implementazione Corretta](../../examples/correct-implementation.md)
 - [Convenzioni di Naming dei Campi](raccolta-funzionalita.md#convenzioni-naming-campi-d3fb5dad2d)

@@ -1298,7 +1298,7 @@ Core functionality tests pass:
 
 - [best-practices-1.md](./best-practices-1.md) — Development best practices
 - [naming-conventions-1.md](./naming-conventions-1.md) — Naming rules
-- [module-icons-design-system.md](./module-icons-design-system.md) — Icon design system
+- [module-icons-design-system.md](wiki/reference/raccolta-interfaccia-parte-e.md#module-icons-design-system-9c1c64f095) — Icon design system
 
 ### Related Modules
 

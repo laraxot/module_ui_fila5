@@ -17,7 +17,6 @@ declare(strict_types=1);
                 @php
                     $navLinks = [
                         __('ui::auth.navigation.dashboard') => route('dashboard'),
-                        __('ui::auth.navigation.learn_more') => route('learn'),
                     ];
                 @endphp
                 <!-- Navigation Links -->

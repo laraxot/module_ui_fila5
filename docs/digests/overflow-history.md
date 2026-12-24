@@ -887,7 +887,7 @@ rm -f phpstan_fixes.md
 
 ## Collegamenti Bidirezionali
 - [Best Practices UI](../../Activity/docs/best-practices-3.md)
-- [Errori Comuni UI](../filament-components-errors.md)
+- [Errori Comuni UI](../wiki/reference/raccolta-interfaccia-parte-c.md#filament-components-errors-489a9e5045)
 - [Implementazione Corretta](../examples/correct-implementation.md)
 
 ## Campi Nome e Cognome

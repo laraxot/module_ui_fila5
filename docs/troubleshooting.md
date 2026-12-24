@@ -730,7 +730,7 @@ Se il troubleshooting non risolve:
 5. **Consulta documentation**:
    - [INDEX](./index.md) — Complete file listing
    - [PATTERNS](patterns.md) — Architectural decisions
-   - [architecture/component-registration](./architecture/component-registration.md) — Component setup
+   - [architecture/component-registration](wiki/reference/raccolta-interfaccia.md#component-registration-1cce033f7f) — Component setup
 
 ---
 

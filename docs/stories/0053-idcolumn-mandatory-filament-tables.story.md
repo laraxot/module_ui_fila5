@@ -7,7 +7,7 @@ created: 2026-11-25
 updated: 2026-11-25
 related:
   - ../adr/0002-idcolumn-mandatory-on-tables.md
-  - ../id-column-record-anchor.md
+  - ../wiki/reference/raccolta-funzionalita-parte-a.md#id-column-record-anchor-b814caa75b
   - ../../../../Xot/docs/filament/record-anchor-return-to.md
   - ../../../Progressioni/docs/contracts/sigma-verification-tabs.md
 qmd: "IDColumn mandatory Filament tables RecordAnchor self-link servizi 11254"

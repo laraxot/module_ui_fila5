@@ -3756,7 +3756,7 @@ status: draft
 
 ## Collegamenti Bidirezionali
 - [Errori Comuni FileUpload](raccolta-interfaccia-parte-c.md#filament-components-errors-489a9e5045)
-- [Best Practices UI](../../best-practices.md)
+- [Best Practices UI](raccolta-conoscenza.md#best-practices-85c42c903f)
 - [Implementazione Corretta](../../examples/correct-implementation.md)
 
 ## Metodi Supportati

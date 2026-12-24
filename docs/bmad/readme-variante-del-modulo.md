@@ -102,7 +102,7 @@ resources/views/components/ui/
 - [User Module](../User/docs/)
 
 ## AI Workflows
-- [AI Methodologies](./ai-methodologies.md)
+- [AI Methodologies](../wiki/reference/raccolta-storie-e-requisiti.md#ai-methodologies-106f54876d)
     case LIST = 'list';
     case GRID = 'grid';
 

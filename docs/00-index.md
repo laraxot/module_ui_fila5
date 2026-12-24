@@ -21,22 +21,22 @@ tags: [documentation]
 3. [philosophy.md](./philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
 
 ## 🏗️ **Core Design System**
-- 🎨 **[Layouts & Themes](./layouts-and-themes.md)** - Gestione dei temi per tenant e dark mode.
+- 🎨 **[Layouts & Themes](wiki/reference/raccolta-interfaccia-parte-e.md#layouts-and-themes-a7d38d445a)** - Gestione dei temi per tenant e dark mode.
 - 📐 **[Architecture Rules](./architecture.md)** - Regole per la creazione di nuovi componenti UI.
 - 🖋️ **[Icon System](icons/icon-system.md)** - Integrazione di Blade Icons e set personalizzati.
 
 ## 🧱 **Componenti & Widget**
-- 🧩 **[Blade Components](./blade-components.md)** - Libreria di componenti atomici riutilizzabili.
+- 🧩 **[Blade Components](wiki/reference/raccolta-interfaccia.md#blade-components-dabea4aab7)** - Libreria di componenti atomici riutilizzabili.
 - ⚡ **[Filament Components](archive/filament-components-usage.md)** - Custom columns, fields e widgets per l'Admin Panel.
-- 📍 **[Location Selector](./filament-components-location-studio.md)** - Componente avanzato per la selezione geografica.
+- 📍 **[Location Selector](wiki/reference/raccolta-interfaccia-parte-c.md#filament-components-location-studio-085438e524)** - Componente avanzato per la selezione geografica.
 - 🏛️ **[Design Comuni FAQ Components](./design-comuni-faq-components.md)** - Componenti UI per pagina FAQ (Accordion, Hero, Breadcrumb, Search) ✅ 90%
 
 ## 🏛️ **Design Comuni Italia - Replication**
 
 ### Documentazione UI
 - [FAQ Components](./design-comuni-faq-components.md) - Componenti UI per pagina FAQ
-- [Blocks System](./blocks-system.md) - Sistema blocchi universali
-- [Design System](./design-system.md) - Design tokens e pattern
+- [Blocks System](wiki/reference/raccolta-funzionalita.md#blocks-system-5d55128280) - Sistema blocchi universali
+- [Design System](wiki/reference/raccolta-interfaccia-parte-b.md#design-system-151d98ce1e) - Design tokens e pattern
 
 ### Link Bidirezionali - Tema Sixteen
 - [All Pages Analysis](../../Themes/Sixteen/docs/design-comuni/ALL_PAGES_ANALYSIS.md) - Analisi 54 pagine
@@ -67,7 +67,7 @@ tags: [documentation]
 ## 🛠️ **Integrazioni Tecniche**
 - 🏗️ **[Tailwind v4 Upgrade](./filament-v4-theme-upgrade.md)** - Guida alla migrazione verso l'ultima versione di Tailwind.
 - 🛣️ **[Folio & Volt Themes](archive/struttura-themes-folio.md)** - Gestione dei temi nelle pagine Folio.
-- 🧪 **[Table Layout Enum](./table-layout-enum-complete-guide.md)** - Standardizzazione dei layout tabelle.
+- 🧪 **[Table Layout Enum](wiki/reference/raccolta-interfaccia-parte-f.md#table-layout-enum-complete-guide-5871580dd2)** - Standardizzazione dei layout tabelle.
 
 ## 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Analysis](./phpstan-level-10-cleanup.md)** - Report di conformità Level 10.
@@ -90,11 +90,11 @@ tags: [documentation]
 
 ### Documentazione FAQ
 - [FAQ Components](./design-comuni-faq-components.md) - Componenti UI per pagina FAQ (Accordion, Hero, Breadcrumb, Search)
-- [Blocks System](./blocks-system.md) - Sistema blocchi universali
-- [Design System](./design-system.md) - Design tokens e pattern
+- [Blocks System](wiki/reference/raccolta-funzionalita.md#blocks-system-5d55128280) - Sistema blocchi universali
+- [Design System](wiki/reference/raccolta-interfaccia-parte-b.md#design-system-151d98ce1e) - Design tokens e pattern
 
 ### Link Bidirezionali
-- **Modulo Cms**: [FAQ Page Architecture](../../Cms/docs/design-comuni-faq.md)
+- **Modulo Cms**: [FAQ Page Architecture](../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#design-comuni-faq-ebd24d545b)
 - **Tema Sixteen**:
   - [Analisi HTML](../../../Themes/Sixteen/docs/design-comuni/DOMANDE_FREQUENTI_HTML_ANALYSIS.md)
   - [Implementazione](../../../Themes/Sixteen/docs/design-comuni/DOMANDE_FREQUENTI_IMPLEMENTAZIONE.md)

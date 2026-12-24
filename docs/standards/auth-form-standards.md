@@ -219,7 +219,7 @@ tags: [documentation]
 ## Collegamenti
 - [Form Standards](./form-standards-2.md)
 - [UI Standards](./ui-standards.md)
-- [Accessibility](./accessibility.md)
+- [Accessibility](../wiki/reference/raccolta-funzionalita-parte-c.md#accessibility-6ebca0e8e4)
 # Standard Form di Autenticazione
 
 ## Principi di Design
@@ -434,4 +434,4 @@ tags: [documentation]
 ## Collegamenti
 - [Form Standards](./form-standards-2.md)
 - [UI Standards](./ui-standards.md)
-- [Accessibility](./accessibility.md)
+- [Accessibility](../wiki/reference/raccolta-funzionalita-parte-c.md#accessibility-6ebca0e8e4)

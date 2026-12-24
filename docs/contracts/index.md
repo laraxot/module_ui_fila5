@@ -3,7 +3,7 @@ title: "INDEX contratti — UI"
 type: index
 module: UI
 owner: UI
-updated: 2026-11-26
+updated: 2026-12-24
 qmd: "UI contract INDEX invarianti copertura pest group UI-BLOCKS UI-BLOCKDATA UI-USERDATA UI-ICONS UI-DAYS UI-CALENDAR"
 ---
 
@@ -21,3 +21,7 @@ Registro dei contratti: per ciascuno quante invarianti ci sono e quali hanno un 
 | ApplyCalendarToPanelAction | [apply-calendar-to-panel-action](apply-calendar-to-panel-action.md) | 3 | nessuno | — |
 
 Un'invariante è dimostrata solo se esiste un test con `->group('<ID>')` (`rg -n "group\('UI-" Modules/UI/tests`); un test che prova il comportamento senza il group conta come non dimostrato.
+
+## Altre voci
+
+- Standard: [contract-authoring-standard](../../../Xot/docs/contracts/contract-authoring-standard.md) e [_template](_template.md).

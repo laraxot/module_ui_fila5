@@ -284,7 +284,7 @@ php phpmd.phar Modules/UI/database/factories text cleancode,codesize,controversi
 - [← UI Module README](../readme.md)
 
 - [← UI Module README](../README.md)
-- [← Components Documentation](./components.md)
+- [← Components Documentation](wiki/reference/raccolta-interfaccia-parte-b.md#components-000ec40866)
 - [← Project Roadmap](../../../docs/project-analysis-and-roadmap.md)
 - [← Root Documentation](../../../docs/index.md)
 

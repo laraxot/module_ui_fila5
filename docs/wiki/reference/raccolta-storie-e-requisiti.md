@@ -591,10 +591,10 @@ questa cartella differendo solo per le maiuscole. Due file tracciati che
 differiscono solo per il caso **non possono coesistere su macOS e Windows**:
 `git clone` ne scrive uno sopra l'altro e lascia l'albero sporco, quindi il
 repository non era clonabile
-([docs/audits/collisioni-maiuscole-nomi-file.md](../../../../../docs/audits/collisioni-maiuscole-nomi-file.md)).
+([docs/audits/collisioni-maiuscole-nomi-file.md](../../../../../../docs/audits/collisioni-maiuscole-nomi-file.md)).
 Il nome maiuscolo resta perche' `README` e' fra i nomi convenzionali esentati
 dalla regola del minuscolo
-([docs/rules/convenzione-file-md-rule.md](../../../../../docs/rules/convenzione-file-md-rule.md)).
+([docs/rules/convenzione-file-md-rule.md](../../../../../../docs/rules/convenzione-file-md-rule.md)).
 
 Entrambi i file erano il prodotto di merge automatici mal risolti (vedi
 [stories/0026-ui-merge-conflict-resolution.story.md](raccolta-storie-e-requisiti-parte-d.md#stories-log-3b3f08630c)
@@ -1263,7 +1263,7 @@ bmad-code-review          # Review con focus su accessibilita'
 - **Props**: sempre tipizzate
 - **Accessibility**: ARIA label sempre
 - **Nomi dei file `.md`**: minuscoli, senza date; le date stanno nel frontmatter
-  ([convenzione-file-md-rule.md](../../../../../docs/rules/convenzione-file-md-rule.md))
+  ([convenzione-file-md-rule.md](../../../../../../docs/rules/convenzione-file-md-rule.md))
 
 ## Stato qualita'
 
@@ -1368,8 +1368,8 @@ a "Q1/Q2/Q3 2025", trimestri gia' passati alla data di questa unione:
 ### Regole di progetto
 
 - [Regole operative](../../../../../../docs/rules)
-- [Convenzione dei file markdown](../../../../../docs/rules/convenzione-file-md-rule.md)
-- [Collisioni di maiuscole nei nomi dei file](../../../../../docs/audits/collisioni-maiuscole-nomi-file.md)
+- [Convenzione dei file markdown](../../../../../../docs/rules/convenzione-file-md-rule.md)
+- [Collisioni di maiuscole nei nomi dei file](../../../../../../docs/audits/collisioni-maiuscole-nomi-file.md)
 - [AGENTS.md](../../../../../AGENTS.md) — stack con le versioni reali e quick start
 
 ### Documenti citati dai file originali che non esistono

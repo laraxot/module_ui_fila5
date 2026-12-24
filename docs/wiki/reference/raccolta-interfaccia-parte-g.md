@@ -4320,7 +4320,7 @@ form.addEventListener('submit', async (e) => {
    - Stati di loading appropriati
    - Ottimizzazione delle risorse
 ## Collegamenti
-- [UI Standards](./ui-standards.md)
+- [UI Standards](raccolta-conoscenza.md#ui-standards-884bf84567)
 - [Accessibility](./accessibility.md)
 
 ```
