@@ -13,4 +13,5 @@ Ingresso canonico alla documentazione del modulo UI.
 - [Wiki](wiki/)
 - [Schema](schema/)
 - [Glossario](glossary.md)
+- [Upload file e SafeImageUpload](media-upload.md)
 - [Indice generale](../../../../docs/README.md)
