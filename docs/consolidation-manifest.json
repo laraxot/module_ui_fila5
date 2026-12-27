@@ -1,0 +1,2323 @@
+{
+ "rule": "docs max 100 .md ricorsivi, max 10 sottocartelle ricorsive, manuals utente reale + guest",
+ "source_md": 651,
+ "manuals_kept": [
+  "README.md",
+  "admin.md",
+  "guest.md",
+  "superadmin.md",
+  "user.md"
+ ],
+ "exact_duplicates_dropped": [
+  {
+   "path": "_integration/archive/custom_firm_fields.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/archive/custom_theme.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/archive/flip_cards.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/archive/page_builder.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/archive/tailwind_themes.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/carousel_slider.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/custom_firm_fields.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/custom_theme.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/flip_cards.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/page_builder.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "_integration/tailwind_themes.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "advanced_form_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "algolia_docsearch.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/advanced_form_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/algolia-docsearch-1.md",
+   "duplicate_of": "algolia-docsearch-1.md"
+  },
+  {
+   "path": "archive/algolia_docsearch.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/architecture-rules-1.md",
+   "duplicate_of": "architecture-rules-1.md"
+  },
+  {
+   "path": "archive/architecture_rules.md",
+   "duplicate_of": "architecture_rules.md"
+  },
+  {
+   "path": "archive/auth_pages.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/base_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/best_practices.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/blade_data_handling.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/blocks_system.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/chart_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/cms_link.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/cms_themes_link.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/conflict_resolution_iconstatecolumn.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/conflict_resolution_locationselector.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/conflict_resolution_tablelayoutenum.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/conflict_resolution_translation_files.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/convenzioni_naming_campi.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/custom_404_page.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/customizing_your_site.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/data_display_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/design_system.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/feedback_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament-resources-structure-1.md",
+   "duplicate_of": "architecture/filament-resources-structure.md"
+  },
+  {
+   "path": "archive/filament_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_components_errors.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_components_location_studio.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_error_fileupload_buttonlabel.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_error_fileupload_icon.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_error_fileupload_prefixicon.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_fileupload.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_fileupload_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_resources_structure.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/filament_vscode.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/form_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/getting_started.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/iconstatesplitcolumn_actions_implementation.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/iconstatesplitcolumn_implementation.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/inline_date_picker.md",
+   "duplicate_of": "archive/inline-date-picker-1.md"
+  },
+  {
+   "path": "archive/italian_language_corrections.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/lang_link.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/layout_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/layouts_and_themes.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/naming_conventions.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/naming_rules.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/never_use_label_rule.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/opening_hours_rule_localization.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/opening_hours_translation_fix.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/optimization_recommendations.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/phpstan_fixes_2025.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/phpstan_radio_badge_fix.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/radio_collection_component.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/selectstatecolumn_confirmation_modal.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/spatie_media_library_migration.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/state_transitions.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/studio_card_selector_implementation.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/table_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/table_layout_enum_analysis.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/table_layout_enum_implementation_example.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/table_layout_enum_usage.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/transclass_rule.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/validation_files_multilingua.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/vscode_filament_extension.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/vscode_filament_plugin.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "archive/vscode_php_setup.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "auth_pages.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "base_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "best-practices/naming-conventions.md",
+   "duplicate_of": "archive/naming-conventions-1.md"
+  },
+  {
+   "path": "best-practices-1.md",
+   "duplicate_of": "archive/best-practices-1.md"
+  },
+  {
+   "path": "best_practices.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "blade-data-handling-1.md",
+   "duplicate_of": "archive/blade-data-handling-1.md"
+  },
+  {
+   "path": "blade_data_handling.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "blocks-system-1.md",
+   "duplicate_of": "archive/blocks-system-1.md"
+  },
+  {
+   "path": "blocks_system.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "bugfix-icons-missing-.md",
+   "duplicate_of": "archive/bugfix-icons-missing-.md"
+  },
+  {
+   "path": "bugfix-table-layout-action-.md",
+   "duplicate_of": "archive/bugfix-table-layout-action-.md"
+  },
+  {
+   "path": "chart-components-1.md",
+   "duplicate_of": "archive/chart-components-1.md"
+  },
+  {
+   "path": "chart_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "cms-link-1.md",
+   "duplicate_of": "archive/cms-link-1.md"
+  },
+  {
+   "path": "cms-themes-link-1.md",
+   "duplicate_of": "archive/cms-themes-link-1.md"
+  },
+  {
+   "path": "cms_link.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "cms_themes_link.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "components/full_calendar.md",
+   "duplicate_of": "components/archive/full_calendar.md"
+  },
+  {
+   "path": "components_guide.md",
+   "duplicate_of": "archive/components_guide.md"
+  },
+  {
+   "path": "conflict_resolution_iconstatecolumn.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "conflict_resolution_locationselector.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "conflict_resolution_tablelayoutenum.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "conflict_resolution_translation_files.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "convenzioni-naming-campi-1.md",
+   "duplicate_of": "archive/convenzioni-naming-campi-1.md"
+  },
+  {
+   "path": "convenzioni_naming_campi.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "custom-404-page-1.md",
+   "duplicate_of": "archive/custom-404-page-1.md"
+  },
+  {
+   "path": "custom_404_page.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "customizing-your-site-1.md",
+   "duplicate_of": "archive/customizing-your-site-1.md"
+  },
+  {
+   "path": "customizing_your_site.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "data_display_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "design-system-1.md",
+   "duplicate_of": "archive/design-system-1.md"
+  },
+  {
+   "path": "design_system.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "dry-kiss-analysis-conflict.md",
+   "duplicate_of": "dry-kiss-analysis-.md"
+  },
+  {
+   "path": "feedback_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament/archive/listrecords.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament/listrecords.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament-blade-components-usage-1.md",
+   "duplicate_of": "archive/filament-blade-components-usage-1.md"
+  },
+  {
+   "path": "filament-components-1.md",
+   "duplicate_of": "archive/filament-components-1.md"
+  },
+  {
+   "path": "filament-components-errors-1.md",
+   "duplicate_of": "archive/filament-components-errors-1.md"
+  },
+  {
+   "path": "filament-components-location-studio-1.md",
+   "duplicate_of": "archive/filament-components-location-studio-1.md"
+  },
+  {
+   "path": "filament-components-usage-1.md",
+   "duplicate_of": "archive/filament-components-usage-1.md"
+  },
+  {
+   "path": "filament-dropdown-avatar-usage-1.md",
+   "duplicate_of": "archive/filament-dropdown-avatar-usage-1.md"
+  },
+  {
+   "path": "filament-error-fileupload-buttonlabel-1.md",
+   "duplicate_of": "archive/filament-error-fileupload-buttonlabel-1.md"
+  },
+  {
+   "path": "filament-error-fileupload-icon-1.md",
+   "duplicate_of": "archive/filament-error-fileupload-icon-1.md"
+  },
+  {
+   "path": "filament-error-fileupload-prefixicon-1.md",
+   "duplicate_of": "archive/filament-error-fileupload-prefixicon-1.md"
+  },
+  {
+   "path": "filament-fileupload-1.md",
+   "duplicate_of": "archive/filament-fileupload-1.md"
+  },
+  {
+   "path": "filament-fileupload-components-1.md",
+   "duplicate_of": "archive/filament-fileupload-components-1.md"
+  },
+  {
+   "path": "filament-pages-structure.md",
+   "duplicate_of": "architecture/filament-pages-structure.md"
+  },
+  {
+   "path": "filament-resources-structure-1.md",
+   "duplicate_of": "architecture/filament-resources-structure.md"
+  },
+  {
+   "path": "filament-vscode-1.md",
+   "duplicate_of": "archive/filament-vscode-1.md"
+  },
+  {
+   "path": "filament_blade_components_usage.md",
+   "duplicate_of": "archive/filament_blade_components_usage.md"
+  },
+  {
+   "path": "filament_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_components_errors.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_components_location_studio.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_components_usage.md",
+   "duplicate_of": "archive/filament_components_usage.md"
+  },
+  {
+   "path": "filament_dropdown_avatar_components.md",
+   "duplicate_of": "archive/filament_dropdown_avatar_components.md"
+  },
+  {
+   "path": "filament_dropdown_avatar_usage.md",
+   "duplicate_of": "archive/filament_dropdown_avatar_usage.md"
+  },
+  {
+   "path": "filament_error_fileupload_buttonlabel.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_error_fileupload_icon.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_error_fileupload_prefixicon.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_fileupload.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_fileupload_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_pages_refactoring.md",
+   "duplicate_of": "archive/filament_pages_refactoring.md"
+  },
+  {
+   "path": "filament_resources_structure.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "filament_vscode.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "flags-components-1.md",
+   "duplicate_of": "archive/flags-components-1.md"
+  },
+  {
+   "path": "flags_components.md",
+   "duplicate_of": "archive/flags_components.md"
+  },
+  {
+   "path": "form-components-1.md",
+   "duplicate_of": "archive/form-components-1.md"
+  },
+  {
+   "path": "form_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "getting-started-1.md",
+   "duplicate_of": "archive/getting-started-1.md"
+  },
+  {
+   "path": "getting_started.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "iconstatesplitcolumn-implementation-1.md",
+   "duplicate_of": "archive/iconstatesplitcolumn-implementation-1.md"
+  },
+  {
+   "path": "iconstatesplitcolumn_actions_implementation.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "iconstatesplitcolumn_implementation.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "inline-date-picker-1.md",
+   "duplicate_of": "archive/inline-date-picker-1.md"
+  },
+  {
+   "path": "inline_date_picker.md",
+   "duplicate_of": "archive/inline-date-picker-1.md"
+  },
+  {
+   "path": "italian_language_corrections.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "lang-link-1.md",
+   "duplicate_of": "archive/lang-link-1.md"
+  },
+  {
+   "path": "lang_link.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "layout_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "layouts-and-themes-1.md",
+   "duplicate_of": "archive/layouts-and-themes-1.md"
+  },
+  {
+   "path": "layouts_and_themes.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "mcp_integration.md",
+   "duplicate_of": "archive/mcp_integration.md"
+  },
+  {
+   "path": "mcp_server_recommended.md",
+   "duplicate_of": "archive/mcp_server_recommended.md"
+  },
+  {
+   "path": "naming-conventions-1.md",
+   "duplicate_of": "archive/naming-conventions-1.md"
+  },
+  {
+   "path": "naming-rules-1.md",
+   "duplicate_of": "archive/naming-rules-1.md"
+  },
+  {
+   "path": "naming_conventions.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "naming_rules.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "navigation-components-1.md",
+   "duplicate_of": "archive/navigation-components-1.md"
+  },
+  {
+   "path": "navigation_components.md",
+   "duplicate_of": "archive/navigation_components.md"
+  },
+  {
+   "path": "never_use_label_rule.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "opening_hours_rule_localization.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "opening_hours_translation_fix.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "optimization_recommendations.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "paths-and-assets-1.md",
+   "duplicate_of": "archive/paths-and-assets-1.md"
+  },
+  {
+   "path": "paths_and_assets.md",
+   "duplicate_of": "archive/paths_and_assets.md"
+  },
+  {
+   "path": "phpstan-corrections-january.md",
+   "duplicate_of": "phpstan-corrections-gennaio.md"
+  },
+  {
+   "path": "phpstan-fixes-1.md",
+   "duplicate_of": "archive/phpstan-fixes-1.md"
+  },
+  {
+   "path": "phpstan-fixes-2025.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "phpstan-fixes-conflict-d41d8c.md",
+   "duplicate_of": "components/inline-date-picker-component.md"
+  },
+  {
+   "path": "phpstan-fixes-conflict.md",
+   "duplicate_of": "components/inline-date-picker-component.md"
+  },
+  {
+   "path": "phpstan-fixes-gennaio.md",
+   "duplicate_of": "phpstan-fixes-gennaio-.md"
+  },
+  {
+   "path": "phpstan-fixes-january-1.md",
+   "duplicate_of": "phpstan-fixes-january-.md"
+  },
+  {
+   "path": "phpstan-fixes-january.md",
+   "duplicate_of": "phpstan-fixes-gennaio-.md"
+  },
+  {
+   "path": "phpstan-fixes-november.md",
+   "duplicate_of": "phpstan-fixes-november-.md"
+  },
+  {
+   "path": "phpstan-level-10-cleanup.md",
+   "duplicate_of": "archive/phpstan-level-10-cleanup.md"
+  },
+  {
+   "path": "phpstan-level-10-compliance.md",
+   "duplicate_of": "archive/phpstan-level-10-compliance.md"
+  },
+  {
+   "path": "phpstan-radio-badge-fix-1.md",
+   "duplicate_of": "archive/phpstan-radio-badge-fix-1.md"
+  },
+  {
+   "path": "phpstan_corrections_summary.md",
+   "duplicate_of": "archive/phpstan_corrections_summary.md"
+  },
+  {
+   "path": "phpstan_fixes_2025.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "phpstan_radio_badge_fix.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "public-resources-management-1.md",
+   "duplicate_of": "archive/public-resources-management-1.md"
+  },
+  {
+   "path": "public_resources_management.md",
+   "duplicate_of": "archive/public_resources_management.md"
+  },
+  {
+   "path": "radio_collection_component.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "roadmap/bottlenecks.md",
+   "duplicate_of": "development/roadmap/bottlenecks.md"
+  },
+  {
+   "path": "roadmap/component_system.md",
+   "duplicate_of": "roadmap/archive/component_system.md"
+  },
+  {
+   "path": "roadmap/form-components.md",
+   "duplicate_of": "development/roadmap/form-components.md"
+  },
+  {
+   "path": "roadmap/form_component.md",
+   "duplicate_of": "roadmap/archive/form_component.md"
+  },
+  {
+   "path": "roadmap/theme_system.md",
+   "duplicate_of": "roadmap/archive/theme_system.md"
+  },
+  {
+   "path": "selectstatecolumn-confirmation-modal-1.md",
+   "duplicate_of": "archive/selectstatecolumn-confirmation-modal-1.md"
+  },
+  {
+   "path": "selectstatecolumn_confirmation_modal.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "spatie-media-library-migration-1.md",
+   "duplicate_of": "archive/spatie-media-library-migration-1.md"
+  },
+  {
+   "path": "spatie_media_library_migration.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "state_transitions.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "strict_types_implementation.md",
+   "duplicate_of": "archive/strict_types_implementation.md"
+  },
+  {
+   "path": "structure.md",
+   "duplicate_of": "architecture/structure.md"
+  },
+  {
+   "path": "struttura_themes_folio.md",
+   "duplicate_of": "archive/struttura_themes_folio.md"
+  },
+  {
+   "path": "studio-card-selector-implementation-1.md",
+   "duplicate_of": "archive/studio-card-selector-implementation-1.md"
+  },
+  {
+   "path": "studio_card_selector_implementation.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "table-components-1.md",
+   "duplicate_of": "archive/table-components-1.md"
+  },
+  {
+   "path": "table-layout-enum-usage-1.md",
+   "duplicate_of": "archive/table-layout-enum-usage-1.md"
+  },
+  {
+   "path": "table_components.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "table_layout_enum_analysis.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "table_layout_enum_implementation_example.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "table_layout_enum_usage.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "themes/compilation.md",
+   "duplicate_of": "components/inline-date-picker-component.md"
+  },
+  {
+   "path": "transclass_rule.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "translations-update-january.md",
+   "duplicate_of": "translations-update-january-2026.md"
+  },
+  {
+   "path": "validation_files_multilingua.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "vscode-filament-plugin-1.md",
+   "duplicate_of": "archive/vscode-filament-plugin-1.md"
+  },
+  {
+   "path": "vscode_filament_extension.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "vscode_filament_plugin.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "vscode_php_setup.md",
+   "duplicate_of": "_integration/archive/carousel_slider.md"
+  },
+  {
+   "path": "widget_optimization.md",
+   "duplicate_of": "archive/widget_optimization.md"
+  }
+ ],
+ "assignment": {
+  "architecture/component-registration.md": "wiki/architecture-01.md",
+  "architecture/filament-pages-structure.md": "wiki/architecture-01.md",
+  "architecture/filament-resources-structure.md": "wiki/architecture-01.md",
+  "architecture/structure.md": "wiki/architecture-01.md",
+  "architecture-.md": "wiki/architecture-01.md",
+  "architecture-rules-1.md": "wiki/architecture-01.md",
+  "architecture-rules.md": "wiki/architecture-01.md",
+  "architecture.md": "wiki/architecture-01.md",
+  "architecture_rules.md": "wiki/architecture-01.md",
+  "archive/convenzioni-naming-campi-1.md": "wiki/architecture-01.md",
+  "archive/naming-conventions-1.md": "wiki/architecture-01.md",
+  "archive/naming-rules-1.md": "wiki/architecture-01.md",
+  "bugfix/groupcolumn-architectural-violations.md": "wiki/architecture-01.md",
+  "convenzioni-naming-campi.md": "wiki/architecture-01.md",
+  "core/architecture.md": "wiki/architecture-01.md",
+  "filament/wizard-step-naming.md": "wiki/architecture-01.md",
+  "filament-resources-structure.md": "wiki/architecture-01.md",
+  "file-naming-rules.md": "wiki/architecture-01.md",
+  "naming-conventions.md": "wiki/architecture-01.md",
+  "naming-rules.md": "wiki/architecture-01.md",
+  "00-index.md": "wiki/domain-01.md",
+  "CHANGELOG.md": "wiki/domain-01.md",
+  "README.md": "wiki/domain-01.md",
+  "actions/table-layout-toggle.md": "wiki/domain-01.md",
+  "advanced-form-components.md": "wiki/domain-01.md",
+  "algolia-docsearch-1.md": "wiki/domain-01.md",
+  "algolia-docsearch.md": "wiki/domain-01.md",
+  "altro.md": "wiki/domain-01.md",
+  "analysis.md": "wiki/domain-01.md",
+  "archive/best-practices-1.md": "wiki/domain-01.md",
+  "archive/blade-data-handling-1.md": "wiki/domain-01.md",
+  "archive/blocks-system-1.md": "wiki/domain-01.md",
+  "archive/bugfix-icons-missing-.md": "wiki/domain-01.md",
+  "archive/bugfix-table-layout-action-.md": "wiki/domain-01.md",
+  "archive/chart-components-1.md": "wiki/domain-01.md",
+  "archive/cms-link-1.md": "wiki/domain-01.md",
+  "archive/cms-themes-link-1.md": "wiki/domain-01.md",
+  "archive/components_guide.md": "wiki/domain-01.md",
+  "archive/custom-404-page-1.md": "wiki/domain-01.md",
+  "archive/customizing-your-site-1.md": "wiki/domain-01.md",
+  "archive/design-system-1.md": "wiki/domain-01.md",
+  "archive/filament-blade-components-usage-1.md": "wiki/domain-01.md",
+  "archive/filament-components-1.md": "wiki/domain-01.md",
+  "archive/filament-components-errors-1.md": "wiki/domain-01.md",
+  "archive/filament-components-location-studio-1.md": "wiki/domain-01.md",
+  "archive/filament-components-usage-1.md": "wiki/domain-01.md",
+  "archive/filament-dropdown-avatar-usage-1.md": "wiki/domain-01.md",
+  "archive/filament-error-fileupload-buttonlabel-1.md": "wiki/domain-01.md",
+  "archive/filament-error-fileupload-icon-1.md": "wiki/domain-01.md",
+  "archive/filament-error-fileupload-prefixicon-1.md": "wiki/domain-01.md",
+  "archive/filament-fileupload-1.md": "wiki/domain-01.md",
+  "archive/filament-fileupload-components-1.md": "wiki/domain-01.md",
+  "archive/filament-vscode-1.md": "wiki/domain-01.md",
+  "archive/filament_blade_components_usage.md": "wiki/domain-01.md",
+  "archive/filament_components_usage.md": "wiki/domain-01.md",
+  "archive/filament_dropdown_avatar_components.md": "wiki/domain-01.md",
+  "archive/filament_dropdown_avatar_usage.md": "wiki/domain-01.md",
+  "archive/filament_pages_refactoring.md": "wiki/domain-01.md",
+  "archive/flags-components-1.md": "wiki/domain-02.md",
+  "archive/flags_components.md": "wiki/domain-02.md",
+  "archive/form-components-1.md": "wiki/domain-02.md",
+  "archive/getting-started-1.md": "wiki/domain-02.md",
+  "archive/iconstatesplitcolumn-implementation-1.md": "wiki/domain-02.md",
+  "archive/inline-date-picker-1.md": "wiki/domain-02.md",
+  "archive/lang-link-1.md": "wiki/domain-02.md",
+  "archive/layouts-and-themes-1.md": "wiki/domain-02.md",
+  "archive/mcp_server_recommended.md": "wiki/domain-02.md",
+  "archive/navigation-components-1.md": "wiki/domain-02.md",
+  "archive/navigation_components.md": "wiki/domain-02.md",
+  "archive/paths-and-assets-1.md": "wiki/domain-02.md",
+  "archive/paths_and_assets.md": "wiki/domain-02.md",
+  "archive/phpstan_corrections_summary.md": "wiki/domain-02.md",
+  "archive/public-resources-management-1.md": "wiki/domain-02.md",
+  "archive/public_resources_management.md": "wiki/domain-02.md",
+  "archive/selectstatecolumn-confirmation-modal-1.md": "wiki/domain-02.md",
+  "archive/spatie-media-library-migration-1.md": "wiki/domain-02.md",
+  "archive/strict_types_implementation.md": "wiki/domain-02.md",
+  "archive/struttura_themes_folio.md": "wiki/domain-02.md",
+  "archive/studio-card-selector-implementation-1.md": "wiki/domain-02.md",
+  "archive/table-components-1.md": "wiki/domain-02.md",
+  "archive/table-layout-enum-usage-1.md": "wiki/domain-02.md",
+  "archive/vscode-filament-plugin-1.md": "wiki/domain-02.md",
+  "archive/widget_optimization.md": "wiki/domain-02.md",
+  "audit-columns-laraxot-compliance.md": "wiki/domain-02.md",
+  "auth-pages.md": "wiki/domain-02.md",
+  "authentication.md": "wiki/domain-02.md",
+  "base-components.md": "wiki/domain-02.md",
+  "best-practices.md": "wiki/domain-02.md",
+  "blade/component-registration.md": "wiki/domain-02.md",
+  "blade/filament-components.md": "wiki/domain-02.md",
+  "blade-components.md": "wiki/domain-02.md",
+  "blade-data-handling.md": "wiki/domain-03.md",
+  "blade-icons.md": "wiki/domain-03.md",
+  "blocks/README.md": "wiki/domain-03.md",
+  "blocks/correct-filament-components.md": "wiki/domain-03.md",
+  "blocks/logo.md": "wiki/domain-03.md",
+  "blocks/navigation.md": "wiki/domain-03.md",
+  "blocks/user-dropdown.md": "wiki/domain-03.md",
+  "blocks-system.md": "wiki/domain-03.md",
+  "blocks.md": "wiki/domain-03.md",
+  "bottlenecks.md": "wiki/domain-03.md",
+  "bugfix/iconcolumn-extends-filament-column.md": "wiki/domain-03.md",
+  "bugfix/iconcolumn-view-path-fix.md": "wiki/domain-03.md",
+  "bugfix-icons-missing.md": "wiki/domain-03.md",
+  "bugfix-table-layout-action-conflict.md": "wiki/domain-03.md",
+  "bugfix-table-layout-action.md": "wiki/domain-03.md",
+  "case-conflicts.md": "wiki/domain-03.md",
+  "chart-components.md": "wiki/domain-03.md",
+  "charts/chartjs-datalabels-multiple-labels-complete-guide.md": "wiki/domain-03.md",
+  "charts/chartjs-plugin-datalabels-filament5.md": "wiki/domain-03.md",
+  "charts/export-strategy.md": "wiki/domain-03.md",
+  "charts/filament-chart-js-guide.md": "wiki/domain-03.md",
+  "charts/server-side-actions.md": "wiki/domain-03.md",
+  "charts/shared-hosting-strategy.md": "wiki/domain-03.md",
+  "clean-code/no-obvious-comments.md": "wiki/domain-03.md",
+  "clean-code/syntax-error-fixes.md": "wiki/domain-03.md",
+  "clean-code/wizard-schema-separation.md": "wiki/domain-03.md",
+  "clean-code/wizard-steps.md": "wiki/domain-03.md",
+  "cms-link.md": "wiki/domain-03.md",
+  "cms-themes-link.md": "wiki/domain-03.md",
+  "components/README.md": "wiki/domain-03.md",
+  "components/address-field.md": "wiki/domain-03.md",
+  "components/archive/full_calendar.md": "wiki/domain-03.md",
+  "components/blade-component-registration.md": "wiki/domain-03.md",
+  "components/filament-usage.md": "wiki/domain-03.md",
+  "components/filament.md": "wiki/domain-03.md",
+  "components/file-upload.md": "wiki/domain-03.md",
+  "components/footer.md": "wiki/domain-03.md",
+  "components/full-calendar.md": "wiki/domain-04.md",
+  "components/iconstatesplicolumn-improvements.md": "wiki/domain-04.md",
+  "components/inline-date-picker-component.md": "wiki/domain-04.md",
+  "components/inline-date-picker.md": "wiki/domain-04.md",
+  "components/opening-hours-field.md": "wiki/domain-04.md",
+  "components/page-component-migration.md": "wiki/domain-04.md",
+  "components/radio-card-selector-component.md": "wiki/domain-04.md",
+  "components/radio-collection-component.md": "wiki/domain-04.md",
+  "components/radio-collection-debugging.md": "wiki/domain-04.md",
+  "components/radio-collection-fix-summary.md": "wiki/domain-04.md",
+  "components/radio-collection-implementation.md": "wiki/domain-04.md",
+  "components/radio-collection-philosophy.md": "wiki/domain-04.md",
+  "components/radio-collection-usage-examples.md": "wiki/domain-04.md",
+  "components/studio-card-selector-component.md": "wiki/domain-04.md",
+  "components/studio-selection-component.md": "wiki/domain-04.md",
+  "components/table-columns.md": "wiki/domain-04.md",
+  "components/ui-components.md": "wiki/domain-04.md",
+  "components/ui_components/full-calendar.md": "wiki/domain-04.md",
+  "components/volt.md": "wiki/domain-04.md",
+  "components-guide.md": "wiki/domain-05.md",
+  "components.md": "wiki/domain-05.md",
+  "conflict-resolution-iconstatecolumn.md": "wiki/domain-05.md",
+  "conflict-resolution-locationselector.md": "wiki/domain-05.md",
+  "conflict-resolution-tablelayoutenum.md": "wiki/domain-05.md",
+  "conflict-resolution-translation-files.md": "wiki/domain-05.md",
+  "conflict-resolution.md": "wiki/domain-05.md",
+  "conflicts.md": "wiki/domain-05.md",
+  "conflitti-merge-risolti.md": "wiki/domain-05.md",
+  "consolidation-plan.md": "wiki/domain-05.md",
+  "consolidation-script.md": "wiki/domain-05.md",
+  "coverage.md": "wiki/domain-05.md",
+  "custom-404-page.md": "wiki/domain-05.md",
+  "customizing-your-site.md": "wiki/domain-05.md",
+  "cyclomatic-complexity-report.md": "wiki/domain-05.md",
+  "data-display-components.md": "wiki/domain-05.md",
+  "design-system.md": "wiki/domain-05.md",
+  "development/roadmap.md": "wiki/domain-05.md",
+  "development-workflow-rules.md": "wiki/domain-05.md",
+  "dry-kiss-analysis-.md": "wiki/domain-05.md",
+  "dry-kiss-analysis.md": "wiki/domain-05.md",
+  "duplicate-methods-analysis.md": "wiki/domain-05.md",
+  "eloquent-isset-vs-property-exists.md": "wiki/domain-05.md",
+  "eloquent-properties-isset-vs-property-exists.md": "wiki/domain-05.md",
+  "enum-transclass-implementation.md": "wiki/domain-05.md",
+  "examples/inline-date-picker-usage.md": "wiki/domain-05.md",
+  "examples/table-layout-implementation-example.md": "wiki/domain-05.md",
+  "feedback-components.md": "wiki/domain-06.md",
+  "filament/actions/attach.md": "wiki/domain-06.md",
+  "filament/actions/pdf.md": "wiki/domain-06.md",
+  "filament/automatic-translations.md": "wiki/domain-06.md",
+  "filament/best-practices.md": "wiki/domain-06.md",
+  "filament/component-icon-support.md": "wiki/domain-06.md",
+  "filament/component-methods-compatibility.md": "wiki/domain-06.md",
+  "filament/errors/common-errors.md": "wiki/domain-06.md",
+  "filament/errors/dropdown-list-item-tag.md": "wiki/domain-06.md",
+  "filament/errors/static-instance-method-incompatibility.md": "wiki/domain-06.md",
+  "filament/filament-4-components-guide.md": "wiki/domain-06.md",
+  "filament/filament-4-migration-guide.md": "wiki/domain-06.md",
+  "filament/filament-4-migration-summary.md": "wiki/domain-06.md",
+  "filament/file-upload-component.md": "wiki/domain-06.md",
+  "filament/label-translation-system.md": "wiki/domain-06.md",
+  "filament/list-records.md": "wiki/domain-06.md",
+  "filament/modules.md": "wiki/domain-06.md",
+  "filament/nested-resource.md": "wiki/domain-06.md",
+  "filament/no-label-rule.md": "wiki/domain-06.md",
+  "filament/pulse.md": "wiki/domain-06.md",
+  "filament/resource.md": "wiki/domain-06.md",
+  "filament/resources.md": "wiki/domain-06.md",
+  "filament/theme.md": "wiki/domain-06.md",
+  "filament/vendor.md": "wiki/domain-06.md",
+  "filament/wizard-best-practices.md": "wiki/domain-06.md",
+  "filament-4x-upgrade-report.md": "wiki/domain-06.md",
+  "filament-4x-upgrade.md": "wiki/domain-06.md",
+  "filament-blade-components-usage.md": "wiki/domain-06.md",
+  "filament-components/file-upload.md": "wiki/domain-06.md",
+  "filament-components-errors.md": "wiki/domain-06.md",
+  "filament-components-location-studio.md": "wiki/domain-06.md",
+  "filament-components-usage.md": "wiki/domain-06.md",
+  "filament-components.md": "wiki/domain-06.md",
+  "filament-custom-columns-relationship-resolution.md": "wiki/domain-06.md",
+  "filament-dropdown-avatar-components.md": "wiki/domain-07.md",
+  "filament-dropdown-avatar-usage.md": "wiki/domain-07.md",
+  "filament-error-fileupload-buttonlabel.md": "wiki/domain-07.md",
+  "filament-error-fileupload-icon.md": "wiki/domain-07.md",
+  "filament-error-fileupload-prefixicon.md": "wiki/domain-07.md",
+  "filament-extension-fixes.md": "wiki/domain-07.md",
+  "filament-fileupload-components.md": "wiki/domain-07.md",
+  "filament-fileupload.md": "wiki/domain-07.md",
+  "filament-groupcolumn-and-custom-columns.md": "wiki/domain-07.md",
+  "filament-pages-refactoring.md": "wiki/domain-07.md",
+  "filament-v4-theme-upgrade.md": "wiki/domain-07.md",
+  "filament-vscode.md": "wiki/domain-07.md",
+  "filament-widgets-frontend.md": "wiki/domain-07.md",
+  "filosofia-modulo-ui.md": "wiki/domain-07.md",
+  "flags-components.md": "wiki/domain-07.md",
+  "folio-volt-best-practices.md": "wiki/domain-07.md",
+  "form-components.md": "wiki/domain-07.md",
+  "form-filament-widgets.md": "wiki/domain-07.md",
+  "frontend.md": "wiki/domain-07.md",
+  "full-calendar.md": "wiki/domain-07.md",
+  "getting-started.md": "wiki/domain-07.md",
+  "git-conflicts-inventory.md": "wiki/domain-07.md",
+  "git-conflicts-resolution-summary.md": "wiki/domain-07.md",
+  "group-column-fix.md": "wiki/domain-08.md",
+  "groupcolumn-relationship-resolution-analysis.md": "wiki/domain-08.md",
+  "groupcolumn.md": "wiki/domain-08.md",
+  "html2pdf/advanced.md": "wiki/domain-08.md",
+  "html2pdf/index.md": "wiki/domain-08.md",
+  "html2pdf/laravel.md": "wiki/domain-08.md",
+  "html2pdf/security.md": "wiki/domain-08.md",
+  "html2pdf/styling.md": "wiki/domain-08.md",
+  "html2pdf/usage.md": "wiki/domain-08.md",
+  "icon-state-column-business-logic.md": "wiki/domain-08.md",
+  "icon-system.md": "wiki/domain-08.md",
+  "icons.md": "wiki/domain-08.md",
+  "iconstatesplitcolumn-actions-implementation.md": "wiki/domain-08.md",
+  "iconstatesplitcolumn-implementation.md": "wiki/domain-08.md",
+  "index.md": "wiki/domain-08.md",
+  "infolist-schema-guidelines.md": "wiki/domain-08.md",
+  "inline-date-picker.md": "wiki/domain-08.md",
+  "internal-debate-psr4-resolution.md": "wiki/domain-08.md",
+  "italian-language-corrections.md": "wiki/domain-08.md",
+  "lang-link.md": "wiki/domain-09.md",
+  "layout-components.md": "wiki/domain-09.md",
+  "layouts/master.md": "wiki/domain-09.md",
+  "layouts-and-themes.md": "wiki/domain-09.md",
+  "links.md": "wiki/domain-09.md",
+  "localization.md": "wiki/domain-09.md",
+  "mcp-server-recommended.md": "wiki/domain-09.md",
+  "metodi-duplicati-analisi.md": "wiki/domain-09.md",
+  "models-factory-seeder-analysis.md": "wiki/domain-09.md",
+  "modularity-optimizations.md": "wiki/domain-09.md",
+  "module-analysis-complete.md": "wiki/domain-09.md",
+  "module-analysis.md": "wiki/domain-09.md",
+  "module-icons-design-system.md": "wiki/domain-09.md",
+  "module-ui.md": "wiki/domain-09.md",
+  "navigation-components.md": "wiki/domain-09.md",
+  "navigation.md": "wiki/domain-09.md",
+  "nestedset-migration-best-practices.md": "wiki/domain-09.md",
+  "never-use-label-rule.md": "wiki/domain-09.md",
+  "opening-hours-rule-localization.md": "wiki/domain-09.md",
+  "opening-hours-translation-fix.md": "wiki/domain-10.md",
+  "optimization-analysis-dry-kiss.md": "wiki/domain-10.md",
+  "optimization-analysis.md": "wiki/domain-10.md",
+  "optimization-recommendations.md": "wiki/domain-10.md",
+  "ottimizzazioni-approfondite-modulo-ui.md": "wiki/domain-10.md",
+  "ottimizzazioni-modulo-ui.md": "wiki/domain-10.md",
+  "ottimizzazioni-super-dry-kiss.md": "wiki/domain-10.md",
+  "packages.md": "wiki/domain-10.md",
+  "paths-and-assets.md": "wiki/domain-10.md",
+  "philosophy.md": "wiki/domain-10.md",
+  "phpmd-improvements.md": "wiki/domain-10.md",
+  "prompt-rules-link.md": "wiki/domain-10.md",
+  "psr4-autoloading-error-analysis.md": "wiki/domain-10.md",
+  "psr4-fix-implementation-plan.md": "wiki/domain-10.md",
+  "psr4-namespace-violations.md": "wiki/domain-10.md",
+  "public-resources-management.md": "wiki/domain-10.md",
+  "radio-collection-component.md": "wiki/domain-10.md",
+  "resolution-conflitti-tablelayouttrait.md": "wiki/domain-10.md",
+  "risoluzione-conflitti-tablelayouttrait.md": "wiki/domain-10.md",
+  "roadmap-.md": "wiki/domain-11.md",
+  "roadmap-and-issues.md": "wiki/domain-11.md",
+  "roadmap-conflict.md": "wiki/domain-11.md",
+  "roadmap.md": "wiki/domain-11.md",
+  "s3test.md": "wiki/domain-11.md",
+  "selectstatecolumn-confirmation-modal.md": "wiki/domain-11.md",
+  "selectstatecolumn.md": "wiki/domain-11.md",
+  "spatie-media-library-migration.md": "wiki/domain-11.md",
+  "standards/README.md": "wiki/domain-11.md",
+  "standards/accessibility.md": "wiki/domain-11.md",
+  "standards/auth-form-standards.md": "wiki/domain-11.md",
+  "standards/form-standards.md": "wiki/domain-11.md",
+  "standards/performance.md": "wiki/domain-11.md",
+  "standards/ui-standards.md": "wiki/domain-11.md",
+  "state-transitions.md": "wiki/domain-11.md",
+  "strict-types-implementation.md": "wiki/domain-11.md",
+  "struttura-themes-folio.md": "wiki/domain-11.md",
+  "studio-card-selector-implementation.md": "wiki/domain-11.md",
+  "table-components.md": "wiki/domain-12.md",
+  "table-layout-enum-analysis.md": "wiki/domain-12.md",
+  "table-layout-enum-complete-guide.md": "wiki/domain-12.md",
+  "table-layout-enum-comprehensive.md": "wiki/domain-12.md",
+  "table-layout-enum-implementation-example.md": "wiki/domain-12.md",
+  "table-layout-enum-usage.md": "wiki/domain-12.md",
+  "tasks/001-design-system-components.md": "wiki/domain-12.md",
+  "tasks/cleanup-redundant-files.md": "wiki/domain-12.md",
+  "tasks/filament-v5-alignment.md": "wiki/domain-12.md",
+  "tasks/refactor-complex-components.md": "wiki/domain-12.md",
+  "tasks/tasks-index.md": "wiki/domain-12.md",
+  "tasks/ui-cleanup-docs.md": "wiki/domain-12.md",
+  "tasks/ui-filament-v5.md": "wiki/domain-12.md",
+  "testing/pest-testing-guide.md": "wiki/domain-12.md",
+  "testing-rules.md": "wiki/domain-12.md",
+  "testing.md": "wiki/domain-12.md",
+  "theme-build.md": "wiki/domain-12.md",
+  "theme-translation-sync.md": "wiki/domain-12.md",
+  "theme-widget-translations.md": "wiki/domain-12.md",
+  "themes/README.md": "wiki/domain-12.md",
+  "themes/asset-management.md": "wiki/domain-12.md",
+  "themes/components.md": "wiki/domain-12.md",
+  "themes/optimizations.md": "wiki/domain-12.md",
+  "transclass-rule.md": "wiki/domain-12.md",
+  "translations-update-january-2026.md": "wiki/domain-12.md",
+  "translations.md": "wiki/domain-12.md",
+  "ui-module.md": "wiki/domain-13.md",
+  "ui-table-layout-enum.md": "wiki/domain-13.md",
+  "ui.md": "wiki/domain-13.md",
+  "validation-files-multilingua.md": "wiki/domain-13.md",
+  "vscode-filament-extension.md": "wiki/domain-13.md",
+  "vscode-filament-plugin.md": "wiki/domain-13.md",
+  "widget-optimization.md": "wiki/domain-13.md",
+  "widgets.md": "wiki/domain-13.md",
+  "_integration/api.md": "wiki/integrations-01.md",
+  "_integration/archive/carousel_slider.md": "wiki/integrations-01.md",
+  "_integration/blocks.md": "wiki/integrations-01.md",
+  "_integration/carousel-slider.md": "wiki/integrations-01.md",
+  "_integration/chunk.md": "wiki/integrations-01.md",
+  "_integration/ci.md": "wiki/integrations-01.md",
+  "_integration/custom-firm-fields.md": "wiki/integrations-01.md",
+  "_integration/custom-theme.md": "wiki/integrations-01.md",
+  "_integration/eav.md": "wiki/integrations-01.md",
+  "_integration/effetcts.md": "wiki/integrations-01.md",
+  "_integration/filament.md": "wiki/integrations-01.md",
+  "_integration/flip-cards.md": "wiki/integrations-01.md",
+  "_integration/links.md": "wiki/integrations-01.md",
+  "_integration/media.md": "wiki/integrations-01.md",
+  "_integration/megamenu.md": "wiki/integrations-01.md",
+  "_integration/navbar.md": "wiki/integrations-01.md",
+  "_integration/page-builder.md": "wiki/integrations-01.md",
+  "_integration/qrcode.md": "wiki/integrations-01.md",
+  "_integration/ratings.md": "wiki/integrations-01.md",
+  "_integration/tailwind-themes.md": "wiki/integrations-01.md",
+  "_integration/theme.md": "wiki/integrations-01.md",
+  "_integration/ubuntu.md": "wiki/integrations-01.md",
+  "_integration/widgets.md": "wiki/integrations-01.md",
+  "archive/mcp_integration.md": "wiki/integrations-01.md",
+  "blocks/filament-component-integration.md": "wiki/integrations-01.md",
+  "map-integration-guide.md": "wiki/integrations-01.md",
+  "mcp-integration.md": "wiki/integrations-01.md",
+  "translations/lang-service-provider.md": "wiki/integrations-01.md",
+  "filament/installation.md": "wiki/operations-01.md",
+  "troubleshooting.md": "wiki/operations-01.md",
+  "vscode-php-setup.md": "wiki/operations-01.md",
+  "development/roadmap/bottlenecks.md": "wiki/product-stories-01.md",
+  "development/roadmap/component-system.md": "wiki/product-stories-01.md",
+  "development/roadmap/form-component.md": "wiki/product-stories-01.md",
+  "development/roadmap/form-components.md": "wiki/product-stories-01.md",
+  "development/roadmap/theme-system.md": "wiki/product-stories-01.md",
+  "roadmap/archive/component_system.md": "wiki/product-stories-01.md",
+  "roadmap/archive/form_component.md": "wiki/product-stories-01.md",
+  "roadmap/archive/theme_system.md": "wiki/product-stories-01.md",
+  "roadmap/component-system.md": "wiki/product-stories-01.md",
+  "roadmap/form-component.md": "wiki/product-stories-01.md",
+  "roadmap/q4-roadmap.md": "wiki/product-stories-01.md",
+  "roadmap/theme-system.md": "wiki/product-stories-01.md",
+  "archive/phpstan-fixes-1.md": "wiki/testing-quality-01.md",
+  "archive/phpstan-level-10-cleanup.md": "wiki/testing-quality-01.md",
+  "archive/phpstan-level-10-compliance.md": "wiki/testing-quality-01.md",
+  "archive/phpstan-radio-badge-fix-1.md": "wiki/testing-quality-01.md",
+  "awstest-bugfix-undefined-variable.md": "wiki/testing-quality-01.md",
+  "bugfix-awstest-undefined-variable.md": "wiki/testing-quality-01.md",
+  "code-quality-analysis.md": "wiki/testing-quality-01.md",
+  "phpstan-compliance-status.md": "wiki/testing-quality-01.md",
+  "phpstan-compliance.md": "wiki/testing-quality-01.md",
+  "phpstan-corrections-final.md": "wiki/testing-quality-01.md",
+  "phpstan-corrections-gennaio-.md": "wiki/testing-quality-01.md",
+  "phpstan-corrections-gennaio.md": "wiki/testing-quality-01.md",
+  "phpstan-corrections-january-.md": "wiki/testing-quality-01.md",
+  "phpstan-corrections-summary.md": "wiki/testing-quality-01.md",
+  "phpstan-corrections.md": "wiki/testing-quality-01.md",
+  "phpstan-error-analysis-strategy.md": "wiki/testing-quality-01.md",
+  "phpstan-error-analysis.md": "wiki/testing-quality-01.md",
+  "phpstan-errors-locationselector.md": "wiki/testing-quality-01.md",
+  "phpstan-errors-roadmap.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-2.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-gennaio-.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-january-.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-november-.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-summary.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes.md": "wiki/testing-quality-01.md",
+  "phpstan-level10-bugfixes-comprehensive.md": "wiki/testing-quality-01.md",
+  "phpstan-namespace-correction.md": "wiki/testing-quality-01.md",
+  "phpstan-patterns.md": "wiki/testing-quality-01.md",
+  "phpstan-property-exists-elimination.md": "wiki/testing-quality-01.md",
+  "phpstan-radio-badge-fix.md": "wiki/testing-quality-01.md",
+  "phpstan-roadmap.md": "wiki/testing-quality-01.md",
+  "phpstan-status.md": "wiki/testing-quality-01.md",
+  "quality-analysis/ui-module-quality-report.md": "wiki/testing-quality-01.md",
+  "s3test-bugfix-null-errorcode.md": "wiki/testing-quality-01.md",
+  "s3test-critical-errors-analysis.md": "wiki/testing-quality-01.md",
+  "s3test-method-duplication-bugfix.md": "wiki/testing-quality-02.md",
+  "tasks/increase-test-coverage.md": "wiki/testing-quality-02.md",
+  "test-conflicts-resolution.md": "wiki/testing-quality-02.md",
+  "test-fix-philosophy.md": "wiki/testing-quality-02.md",
+  "test-structure-cleanup.md": "wiki/testing-quality-02.md",
+  "_integration/archive/custom_firm_fields.md": "wiki/integrations-01.md",
+  "_integration/archive/custom_theme.md": "wiki/integrations-01.md",
+  "_integration/archive/flip_cards.md": "wiki/integrations-01.md",
+  "_integration/archive/page_builder.md": "wiki/integrations-01.md",
+  "_integration/archive/tailwind_themes.md": "wiki/integrations-01.md",
+  "_integration/carousel_slider.md": "wiki/integrations-01.md",
+  "_integration/custom_firm_fields.md": "wiki/integrations-01.md",
+  "_integration/custom_theme.md": "wiki/integrations-01.md",
+  "_integration/flip_cards.md": "wiki/integrations-01.md",
+  "_integration/page_builder.md": "wiki/integrations-01.md",
+  "_integration/tailwind_themes.md": "wiki/integrations-01.md",
+  "advanced_form_components.md": "wiki/integrations-01.md",
+  "algolia_docsearch.md": "wiki/integrations-01.md",
+  "archive/advanced_form_components.md": "wiki/integrations-01.md",
+  "archive/algolia-docsearch-1.md": "wiki/domain-01.md",
+  "archive/algolia_docsearch.md": "wiki/integrations-01.md",
+  "archive/architecture-rules-1.md": "wiki/architecture-01.md",
+  "archive/architecture_rules.md": "wiki/architecture-01.md",
+  "archive/auth_pages.md": "wiki/integrations-01.md",
+  "archive/base_components.md": "wiki/integrations-01.md",
+  "archive/best_practices.md": "wiki/integrations-01.md",
+  "archive/blade_data_handling.md": "wiki/integrations-01.md",
+  "archive/blocks_system.md": "wiki/integrations-01.md",
+  "archive/chart_components.md": "wiki/integrations-01.md",
+  "archive/cms_link.md": "wiki/integrations-01.md",
+  "archive/cms_themes_link.md": "wiki/integrations-01.md",
+  "archive/conflict_resolution_iconstatecolumn.md": "wiki/integrations-01.md",
+  "archive/conflict_resolution_locationselector.md": "wiki/integrations-01.md",
+  "archive/conflict_resolution_tablelayoutenum.md": "wiki/integrations-01.md",
+  "archive/conflict_resolution_translation_files.md": "wiki/integrations-01.md",
+  "archive/convenzioni_naming_campi.md": "wiki/integrations-01.md",
+  "archive/custom_404_page.md": "wiki/integrations-01.md",
+  "archive/customizing_your_site.md": "wiki/integrations-01.md",
+  "archive/data_display_components.md": "wiki/integrations-01.md",
+  "archive/design_system.md": "wiki/integrations-01.md",
+  "archive/feedback_components.md": "wiki/integrations-01.md",
+  "archive/filament-resources-structure-1.md": "wiki/architecture-01.md",
+  "archive/filament_components.md": "wiki/integrations-01.md",
+  "archive/filament_components_errors.md": "wiki/integrations-01.md",
+  "archive/filament_components_location_studio.md": "wiki/integrations-01.md",
+  "archive/filament_error_fileupload_buttonlabel.md": "wiki/integrations-01.md",
+  "archive/filament_error_fileupload_icon.md": "wiki/integrations-01.md",
+  "archive/filament_error_fileupload_prefixicon.md": "wiki/integrations-01.md",
+  "archive/filament_fileupload.md": "wiki/integrations-01.md",
+  "archive/filament_fileupload_components.md": "wiki/integrations-01.md",
+  "archive/filament_resources_structure.md": "wiki/integrations-01.md",
+  "archive/filament_vscode.md": "wiki/integrations-01.md",
+  "archive/form_components.md": "wiki/integrations-01.md",
+  "archive/getting_started.md": "wiki/integrations-01.md",
+  "archive/iconstatesplitcolumn_actions_implementation.md": "wiki/integrations-01.md",
+  "archive/iconstatesplitcolumn_implementation.md": "wiki/integrations-01.md",
+  "archive/inline_date_picker.md": "wiki/domain-02.md",
+  "archive/italian_language_corrections.md": "wiki/integrations-01.md",
+  "archive/lang_link.md": "wiki/integrations-01.md",
+  "archive/layout_components.md": "wiki/integrations-01.md",
+  "archive/layouts_and_themes.md": "wiki/integrations-01.md",
+  "archive/naming_conventions.md": "wiki/integrations-01.md",
+  "archive/naming_rules.md": "wiki/integrations-01.md",
+  "archive/never_use_label_rule.md": "wiki/integrations-01.md",
+  "archive/opening_hours_rule_localization.md": "wiki/integrations-01.md",
+  "archive/opening_hours_translation_fix.md": "wiki/integrations-01.md",
+  "archive/optimization_recommendations.md": "wiki/integrations-01.md",
+  "archive/phpstan_fixes_2025.md": "wiki/integrations-01.md",
+  "archive/phpstan_radio_badge_fix.md": "wiki/integrations-01.md",
+  "archive/radio_collection_component.md": "wiki/integrations-01.md",
+  "archive/selectstatecolumn_confirmation_modal.md": "wiki/integrations-01.md",
+  "archive/spatie_media_library_migration.md": "wiki/integrations-01.md",
+  "archive/state_transitions.md": "wiki/integrations-01.md",
+  "archive/studio_card_selector_implementation.md": "wiki/integrations-01.md",
+  "archive/table_components.md": "wiki/integrations-01.md",
+  "archive/table_layout_enum_analysis.md": "wiki/integrations-01.md",
+  "archive/table_layout_enum_implementation_example.md": "wiki/integrations-01.md",
+  "archive/table_layout_enum_usage.md": "wiki/integrations-01.md",
+  "archive/transclass_rule.md": "wiki/integrations-01.md",
+  "archive/validation_files_multilingua.md": "wiki/integrations-01.md",
+  "archive/vscode_filament_extension.md": "wiki/integrations-01.md",
+  "archive/vscode_filament_plugin.md": "wiki/integrations-01.md",
+  "archive/vscode_php_setup.md": "wiki/integrations-01.md",
+  "auth_pages.md": "wiki/integrations-01.md",
+  "base_components.md": "wiki/integrations-01.md",
+  "best-practices/naming-conventions.md": "wiki/architecture-01.md",
+  "best-practices-1.md": "wiki/domain-01.md",
+  "best_practices.md": "wiki/integrations-01.md",
+  "blade-data-handling-1.md": "wiki/domain-01.md",
+  "blade_data_handling.md": "wiki/integrations-01.md",
+  "blocks-system-1.md": "wiki/domain-01.md",
+  "blocks_system.md": "wiki/integrations-01.md",
+  "bugfix-icons-missing-.md": "wiki/domain-01.md",
+  "bugfix-table-layout-action-.md": "wiki/domain-01.md",
+  "chart-components-1.md": "wiki/domain-01.md",
+  "chart_components.md": "wiki/integrations-01.md",
+  "cms-link-1.md": "wiki/domain-01.md",
+  "cms-themes-link-1.md": "wiki/domain-01.md",
+  "cms_link.md": "wiki/integrations-01.md",
+  "cms_themes_link.md": "wiki/integrations-01.md",
+  "components/full_calendar.md": "wiki/domain-03.md",
+  "components_guide.md": "wiki/domain-01.md",
+  "conflict_resolution_iconstatecolumn.md": "wiki/integrations-01.md",
+  "conflict_resolution_locationselector.md": "wiki/integrations-01.md",
+  "conflict_resolution_tablelayoutenum.md": "wiki/integrations-01.md",
+  "conflict_resolution_translation_files.md": "wiki/integrations-01.md",
+  "convenzioni-naming-campi-1.md": "wiki/architecture-01.md",
+  "convenzioni_naming_campi.md": "wiki/integrations-01.md",
+  "custom-404-page-1.md": "wiki/domain-01.md",
+  "custom_404_page.md": "wiki/integrations-01.md",
+  "customizing-your-site-1.md": "wiki/domain-01.md",
+  "customizing_your_site.md": "wiki/integrations-01.md",
+  "data_display_components.md": "wiki/integrations-01.md",
+  "design-system-1.md": "wiki/domain-01.md",
+  "design_system.md": "wiki/integrations-01.md",
+  "dry-kiss-analysis-conflict.md": "wiki/domain-05.md",
+  "feedback_components.md": "wiki/integrations-01.md",
+  "filament/archive/listrecords.md": "wiki/integrations-01.md",
+  "filament/listrecords.md": "wiki/integrations-01.md",
+  "filament-blade-components-usage-1.md": "wiki/domain-01.md",
+  "filament-components-1.md": "wiki/domain-01.md",
+  "filament-components-errors-1.md": "wiki/domain-01.md",
+  "filament-components-location-studio-1.md": "wiki/domain-01.md",
+  "filament-components-usage-1.md": "wiki/domain-01.md",
+  "filament-dropdown-avatar-usage-1.md": "wiki/domain-01.md",
+  "filament-error-fileupload-buttonlabel-1.md": "wiki/domain-01.md",
+  "filament-error-fileupload-icon-1.md": "wiki/domain-01.md",
+  "filament-error-fileupload-prefixicon-1.md": "wiki/domain-01.md",
+  "filament-fileupload-1.md": "wiki/domain-01.md",
+  "filament-fileupload-components-1.md": "wiki/domain-01.md",
+  "filament-pages-structure.md": "wiki/architecture-01.md",
+  "filament-resources-structure-1.md": "wiki/architecture-01.md",
+  "filament-vscode-1.md": "wiki/domain-01.md",
+  "filament_blade_components_usage.md": "wiki/domain-01.md",
+  "filament_components.md": "wiki/integrations-01.md",
+  "filament_components_errors.md": "wiki/integrations-01.md",
+  "filament_components_location_studio.md": "wiki/integrations-01.md",
+  "filament_components_usage.md": "wiki/domain-01.md",
+  "filament_dropdown_avatar_components.md": "wiki/domain-01.md",
+  "filament_dropdown_avatar_usage.md": "wiki/domain-01.md",
+  "filament_error_fileupload_buttonlabel.md": "wiki/integrations-01.md",
+  "filament_error_fileupload_icon.md": "wiki/integrations-01.md",
+  "filament_error_fileupload_prefixicon.md": "wiki/integrations-01.md",
+  "filament_fileupload.md": "wiki/integrations-01.md",
+  "filament_fileupload_components.md": "wiki/integrations-01.md",
+  "filament_pages_refactoring.md": "wiki/domain-01.md",
+  "filament_resources_structure.md": "wiki/integrations-01.md",
+  "filament_vscode.md": "wiki/integrations-01.md",
+  "flags-components-1.md": "wiki/domain-02.md",
+  "flags_components.md": "wiki/domain-02.md",
+  "form-components-1.md": "wiki/domain-02.md",
+  "form_components.md": "wiki/integrations-01.md",
+  "getting-started-1.md": "wiki/domain-02.md",
+  "getting_started.md": "wiki/integrations-01.md",
+  "iconstatesplitcolumn-implementation-1.md": "wiki/domain-02.md",
+  "iconstatesplitcolumn_actions_implementation.md": "wiki/integrations-01.md",
+  "iconstatesplitcolumn_implementation.md": "wiki/integrations-01.md",
+  "inline-date-picker-1.md": "wiki/domain-02.md",
+  "inline_date_picker.md": "wiki/domain-02.md",
+  "italian_language_corrections.md": "wiki/integrations-01.md",
+  "lang-link-1.md": "wiki/domain-02.md",
+  "lang_link.md": "wiki/integrations-01.md",
+  "layout_components.md": "wiki/integrations-01.md",
+  "layouts-and-themes-1.md": "wiki/domain-02.md",
+  "layouts_and_themes.md": "wiki/integrations-01.md",
+  "mcp_integration.md": "wiki/integrations-01.md",
+  "mcp_server_recommended.md": "wiki/domain-02.md",
+  "naming-conventions-1.md": "wiki/architecture-01.md",
+  "naming-rules-1.md": "wiki/architecture-01.md",
+  "naming_conventions.md": "wiki/integrations-01.md",
+  "naming_rules.md": "wiki/integrations-01.md",
+  "navigation-components-1.md": "wiki/domain-02.md",
+  "navigation_components.md": "wiki/domain-02.md",
+  "never_use_label_rule.md": "wiki/integrations-01.md",
+  "opening_hours_rule_localization.md": "wiki/integrations-01.md",
+  "opening_hours_translation_fix.md": "wiki/integrations-01.md",
+  "optimization_recommendations.md": "wiki/integrations-01.md",
+  "paths-and-assets-1.md": "wiki/domain-02.md",
+  "paths_and_assets.md": "wiki/domain-02.md",
+  "phpstan-corrections-january.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-1.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-2025.md": "wiki/integrations-01.md",
+  "phpstan-fixes-conflict-d41d8c.md": "wiki/domain-04.md",
+  "phpstan-fixes-conflict.md": "wiki/domain-04.md",
+  "phpstan-fixes-gennaio.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-january-1.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-january.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-november.md": "wiki/testing-quality-01.md",
+  "phpstan-level-10-cleanup.md": "wiki/testing-quality-01.md",
+  "phpstan-level-10-compliance.md": "wiki/testing-quality-01.md",
+  "phpstan-radio-badge-fix-1.md": "wiki/testing-quality-01.md",
+  "phpstan_corrections_summary.md": "wiki/domain-02.md",
+  "phpstan_fixes_2025.md": "wiki/integrations-01.md",
+  "phpstan_radio_badge_fix.md": "wiki/integrations-01.md",
+  "public-resources-management-1.md": "wiki/domain-02.md",
+  "public_resources_management.md": "wiki/domain-02.md",
+  "radio_collection_component.md": "wiki/integrations-01.md",
+  "roadmap/bottlenecks.md": "wiki/product-stories-01.md",
+  "roadmap/component_system.md": "wiki/product-stories-01.md",
+  "roadmap/form-components.md": "wiki/product-stories-01.md",
+  "roadmap/form_component.md": "wiki/product-stories-01.md",
+  "roadmap/theme_system.md": "wiki/product-stories-01.md",
+  "selectstatecolumn-confirmation-modal-1.md": "wiki/domain-02.md",
+  "selectstatecolumn_confirmation_modal.md": "wiki/integrations-01.md",
+  "spatie-media-library-migration-1.md": "wiki/domain-02.md",
+  "spatie_media_library_migration.md": "wiki/integrations-01.md",
+  "state_transitions.md": "wiki/integrations-01.md",
+  "strict_types_implementation.md": "wiki/domain-02.md",
+  "structure.md": "wiki/architecture-01.md",
+  "struttura_themes_folio.md": "wiki/domain-02.md",
+  "studio-card-selector-implementation-1.md": "wiki/domain-02.md",
+  "studio_card_selector_implementation.md": "wiki/integrations-01.md",
+  "table-components-1.md": "wiki/domain-02.md",
+  "table-layout-enum-usage-1.md": "wiki/domain-02.md",
+  "table_components.md": "wiki/integrations-01.md",
+  "table_layout_enum_analysis.md": "wiki/integrations-01.md",
+  "table_layout_enum_implementation_example.md": "wiki/integrations-01.md",
+  "table_layout_enum_usage.md": "wiki/integrations-01.md",
+  "themes/compilation.md": "wiki/domain-04.md",
+  "transclass_rule.md": "wiki/integrations-01.md",
+  "translations-update-january.md": "wiki/domain-12.md",
+  "validation_files_multilingua.md": "wiki/integrations-01.md",
+  "vscode-filament-plugin-1.md": "wiki/domain-02.md",
+  "vscode_filament_extension.md": "wiki/integrations-01.md",
+  "vscode_filament_plugin.md": "wiki/integrations-01.md",
+  "vscode_php_setup.md": "wiki/integrations-01.md",
+  "widget_optimization.md": "wiki/domain-02.md"
+ },
+ "deleted_source_paths": [
+  "00-index.md",
+  "CHANGELOG.md",
+  "README.md",
+  "_integration/api.md",
+  "_integration/archive/carousel_slider.md",
+  "_integration/archive/custom_firm_fields.md",
+  "_integration/archive/custom_theme.md",
+  "_integration/archive/flip_cards.md",
+  "_integration/archive/page_builder.md",
+  "_integration/archive/tailwind_themes.md",
+  "_integration/blocks.md",
+  "_integration/carousel-slider.md",
+  "_integration/carousel_slider.md",
+  "_integration/chunk.md",
+  "_integration/ci.md",
+  "_integration/custom-firm-fields.md",
+  "_integration/custom-theme.md",
+  "_integration/custom_firm_fields.md",
+  "_integration/custom_theme.md",
+  "_integration/eav.md",
+  "_integration/effetcts.md",
+  "_integration/filament.md",
+  "_integration/flip-cards.md",
+  "_integration/flip_cards.md",
+  "_integration/links.md",
+  "_integration/media.md",
+  "_integration/megamenu.md",
+  "_integration/navbar.md",
+  "_integration/page-builder.md",
+  "_integration/page_builder.md",
+  "_integration/qrcode.md",
+  "_integration/ratings.md",
+  "_integration/tailwind-themes.md",
+  "_integration/tailwind_themes.md",
+  "_integration/theme.md",
+  "_integration/ubuntu.md",
+  "_integration/widgets.md",
+  "actions/table-layout-toggle.md",
+  "advanced-form-components.md",
+  "advanced_form_components.md",
+  "algolia-docsearch-1.md",
+  "algolia-docsearch.md",
+  "algolia_docsearch.md",
+  "altro.md",
+  "analysis.md",
+  "architecture-.md",
+  "architecture-rules-1.md",
+  "architecture-rules.md",
+  "architecture.md",
+  "architecture/component-registration.md",
+  "architecture/filament-pages-structure.md",
+  "architecture/filament-resources-structure.md",
+  "architecture/structure.md",
+  "architecture_rules.md",
+  "archive/advanced_form_components.md",
+  "archive/algolia-docsearch-1.md",
+  "archive/algolia_docsearch.md",
+  "archive/architecture-rules-1.md",
+  "archive/architecture_rules.md",
+  "archive/auth_pages.md",
+  "archive/base_components.md",
+  "archive/best-practices-1.md",
+  "archive/best_practices.md",
+  "archive/blade-data-handling-1.md",
+  "archive/blade_data_handling.md",
+  "archive/blocks-system-1.md",
+  "archive/blocks_system.md",
+  "archive/bugfix-icons-missing-.md",
+  "archive/bugfix-table-layout-action-.md",
+  "archive/chart-components-1.md",
+  "archive/chart_components.md",
+  "archive/cms-link-1.md",
+  "archive/cms-themes-link-1.md",
+  "archive/cms_link.md",
+  "archive/cms_themes_link.md",
+  "archive/components_guide.md",
+  "archive/conflict_resolution_iconstatecolumn.md",
+  "archive/conflict_resolution_locationselector.md",
+  "archive/conflict_resolution_tablelayoutenum.md",
+  "archive/conflict_resolution_translation_files.md",
+  "archive/convenzioni-naming-campi-1.md",
+  "archive/convenzioni_naming_campi.md",
+  "archive/custom-404-page-1.md",
+  "archive/custom_404_page.md",
+  "archive/customizing-your-site-1.md",
+  "archive/customizing_your_site.md",
+  "archive/data_display_components.md",
+  "archive/design-system-1.md",
+  "archive/design_system.md",
+  "archive/feedback_components.md",
+  "archive/filament-blade-components-usage-1.md",
+  "archive/filament-components-1.md",
+  "archive/filament-components-errors-1.md",
+  "archive/filament-components-location-studio-1.md",
+  "archive/filament-components-usage-1.md",
+  "archive/filament-dropdown-avatar-usage-1.md",
+  "archive/filament-error-fileupload-buttonlabel-1.md",
+  "archive/filament-error-fileupload-icon-1.md",
+  "archive/filament-error-fileupload-prefixicon-1.md",
+  "archive/filament-fileupload-1.md",
+  "archive/filament-fileupload-components-1.md",
+  "archive/filament-resources-structure-1.md",
+  "archive/filament-vscode-1.md",
+  "archive/filament_blade_components_usage.md",
+  "archive/filament_components.md",
+  "archive/filament_components_errors.md",
+  "archive/filament_components_location_studio.md",
+  "archive/filament_components_usage.md",
+  "archive/filament_dropdown_avatar_components.md",
+  "archive/filament_dropdown_avatar_usage.md",
+  "archive/filament_error_fileupload_buttonlabel.md",
+  "archive/filament_error_fileupload_icon.md",
+  "archive/filament_error_fileupload_prefixicon.md",
+  "archive/filament_fileupload.md",
+  "archive/filament_fileupload_components.md",
+  "archive/filament_pages_refactoring.md",
+  "archive/filament_resources_structure.md",
+  "archive/filament_vscode.md",
+  "archive/flags-components-1.md",
+  "archive/flags_components.md",
+  "archive/form-components-1.md",
+  "archive/form_components.md",
+  "archive/getting-started-1.md",
+  "archive/getting_started.md",
+  "archive/iconstatesplitcolumn-implementation-1.md",
+  "archive/iconstatesplitcolumn_actions_implementation.md",
+  "archive/iconstatesplitcolumn_implementation.md",
+  "archive/inline-date-picker-1.md",
+  "archive/inline_date_picker.md",
+  "archive/italian_language_corrections.md",
+  "archive/lang-link-1.md",
+  "archive/lang_link.md",
+  "archive/layout_components.md",
+  "archive/layouts-and-themes-1.md",
+  "archive/layouts_and_themes.md",
+  "archive/mcp_integration.md",
+  "archive/mcp_server_recommended.md",
+  "archive/naming-conventions-1.md",
+  "archive/naming-rules-1.md",
+  "archive/naming_conventions.md",
+  "archive/naming_rules.md",
+  "archive/navigation-components-1.md",
+  "archive/navigation_components.md",
+  "archive/never_use_label_rule.md",
+  "archive/opening_hours_rule_localization.md",
+  "archive/opening_hours_translation_fix.md",
+  "archive/optimization_recommendations.md",
+  "archive/paths-and-assets-1.md",
+  "archive/paths_and_assets.md",
+  "archive/phpstan-fixes-1.md",
+  "archive/phpstan-level-10-cleanup.md",
+  "archive/phpstan-level-10-compliance.md",
+  "archive/phpstan-radio-badge-fix-1.md",
+  "archive/phpstan_corrections_summary.md",
+  "archive/phpstan_fixes_2025.md",
+  "archive/phpstan_radio_badge_fix.md",
+  "archive/public-resources-management-1.md",
+  "archive/public_resources_management.md",
+  "archive/radio_collection_component.md",
+  "archive/selectstatecolumn-confirmation-modal-1.md",
+  "archive/selectstatecolumn_confirmation_modal.md",
+  "archive/spatie-media-library-migration-1.md",
+  "archive/spatie_media_library_migration.md",
+  "archive/state_transitions.md",
+  "archive/strict_types_implementation.md",
+  "archive/struttura_themes_folio.md",
+  "archive/studio-card-selector-implementation-1.md",
+  "archive/studio_card_selector_implementation.md",
+  "archive/table-components-1.md",
+  "archive/table-layout-enum-usage-1.md",
+  "archive/table_components.md",
+  "archive/table_layout_enum_analysis.md",
+  "archive/table_layout_enum_implementation_example.md",
+  "archive/table_layout_enum_usage.md",
+  "archive/transclass_rule.md",
+  "archive/validation_files_multilingua.md",
+  "archive/vscode-filament-plugin-1.md",
+  "archive/vscode_filament_extension.md",
+  "archive/vscode_filament_plugin.md",
+  "archive/vscode_php_setup.md",
+  "archive/widget_optimization.md",
+  "audit-columns-laraxot-compliance.md",
+  "auth-pages.md",
+  "auth_pages.md",
+  "authentication.md",
+  "awstest-bugfix-undefined-variable.md",
+  "base-components.md",
+  "base_components.md",
+  "best-practices-1.md",
+  "best-practices.md",
+  "best-practices/naming-conventions.md",
+  "best_practices.md",
+  "blade-components.md",
+  "blade-data-handling-1.md",
+  "blade-data-handling.md",
+  "blade-icons.md",
+  "blade/component-registration.md",
+  "blade/filament-components.md",
+  "blade_data_handling.md",
+  "blocks-system-1.md",
+  "blocks-system.md",
+  "blocks.md",
+  "blocks/README.md",
+  "blocks/correct-filament-components.md",
+  "blocks/filament-component-integration.md",
+  "blocks/logo.md",
+  "blocks/navigation.md",
+  "blocks/user-dropdown.md",
+  "blocks_system.md",
+  "bottlenecks.md",
+  "bugfix-awstest-undefined-variable.md",
+  "bugfix-icons-missing-.md",
+  "bugfix-icons-missing.md",
+  "bugfix-table-layout-action-.md",
+  "bugfix-table-layout-action-conflict.md",
+  "bugfix-table-layout-action.md",
+  "bugfix/groupcolumn-architectural-violations.md",
+  "bugfix/iconcolumn-extends-filament-column.md",
+  "bugfix/iconcolumn-view-path-fix.md",
+  "case-conflicts.md",
+  "chart-components-1.md",
+  "chart-components.md",
+  "chart_components.md",
+  "charts/chartjs-datalabels-multiple-labels-complete-guide.md",
+  "charts/chartjs-plugin-datalabels-filament5.md",
+  "charts/export-strategy.md",
+  "charts/filament-chart-js-guide.md",
+  "charts/server-side-actions.md",
+  "charts/shared-hosting-strategy.md",
+  "clean-code/no-obvious-comments.md",
+  "clean-code/syntax-error-fixes.md",
+  "clean-code/wizard-schema-separation.md",
+  "clean-code/wizard-steps.md",
+  "cms-link-1.md",
+  "cms-link.md",
+  "cms-themes-link-1.md",
+  "cms-themes-link.md",
+  "cms_link.md",
+  "cms_themes_link.md",
+  "code-quality-analysis.md",
+  "components-guide.md",
+  "components.md",
+  "components/README.md",
+  "components/address-field.md",
+  "components/archive/full_calendar.md",
+  "components/blade-component-registration.md",
+  "components/filament-usage.md",
+  "components/filament.md",
+  "components/file-upload.md",
+  "components/footer.md",
+  "components/full-calendar.md",
+  "components/full_calendar.md",
+  "components/iconstatesplicolumn-improvements.md",
+  "components/inline-date-picker-component.md",
+  "components/inline-date-picker.md",
+  "components/opening-hours-field.md",
+  "components/page-component-migration.md",
+  "components/radio-card-selector-component.md",
+  "components/radio-collection-component.md",
+  "components/radio-collection-debugging.md",
+  "components/radio-collection-fix-summary.md",
+  "components/radio-collection-implementation.md",
+  "components/radio-collection-philosophy.md",
+  "components/radio-collection-usage-examples.md",
+  "components/studio-card-selector-component.md",
+  "components/studio-selection-component.md",
+  "components/table-columns.md",
+  "components/ui-components.md",
+  "components/ui_components/full-calendar.md",
+  "components/volt.md",
+  "components_guide.md",
+  "conflict-resolution-iconstatecolumn.md",
+  "conflict-resolution-locationselector.md",
+  "conflict-resolution-tablelayoutenum.md",
+  "conflict-resolution-translation-files.md",
+  "conflict-resolution.md",
+  "conflict_resolution_iconstatecolumn.md",
+  "conflict_resolution_locationselector.md",
+  "conflict_resolution_tablelayoutenum.md",
+  "conflict_resolution_translation_files.md",
+  "conflicts.md",
+  "conflitti-merge-risolti.md",
+  "consolidation-plan.md",
+  "consolidation-script.md",
+  "convenzioni-naming-campi-1.md",
+  "convenzioni-naming-campi.md",
+  "convenzioni_naming_campi.md",
+  "core/architecture.md",
+  "coverage.md",
+  "custom-404-page-1.md",
+  "custom-404-page.md",
+  "custom_404_page.md",
+  "customizing-your-site-1.md",
+  "customizing-your-site.md",
+  "customizing_your_site.md",
+  "cyclomatic-complexity-report.md",
+  "data-display-components.md",
+  "data_display_components.md",
+  "design-system-1.md",
+  "design-system.md",
+  "design_system.md",
+  "development-workflow-rules.md",
+  "development/roadmap.md",
+  "development/roadmap/bottlenecks.md",
+  "development/roadmap/component-system.md",
+  "development/roadmap/form-component.md",
+  "development/roadmap/form-components.md",
+  "development/roadmap/theme-system.md",
+  "dry-kiss-analysis-.md",
+  "dry-kiss-analysis-conflict.md",
+  "dry-kiss-analysis.md",
+  "duplicate-methods-analysis.md",
+  "eloquent-isset-vs-property-exists.md",
+  "eloquent-properties-isset-vs-property-exists.md",
+  "enum-transclass-implementation.md",
+  "examples/inline-date-picker-usage.md",
+  "examples/table-layout-implementation-example.md",
+  "feedback-components.md",
+  "feedback_components.md",
+  "filament-4x-upgrade-report.md",
+  "filament-4x-upgrade.md",
+  "filament-blade-components-usage-1.md",
+  "filament-blade-components-usage.md",
+  "filament-components-1.md",
+  "filament-components-errors-1.md",
+  "filament-components-errors.md",
+  "filament-components-location-studio-1.md",
+  "filament-components-location-studio.md",
+  "filament-components-usage-1.md",
+  "filament-components-usage.md",
+  "filament-components.md",
+  "filament-components/file-upload.md",
+  "filament-custom-columns-relationship-resolution.md",
+  "filament-dropdown-avatar-components.md",
+  "filament-dropdown-avatar-usage-1.md",
+  "filament-dropdown-avatar-usage.md",
+  "filament-error-fileupload-buttonlabel-1.md",
+  "filament-error-fileupload-buttonlabel.md",
+  "filament-error-fileupload-icon-1.md",
+  "filament-error-fileupload-icon.md",
+  "filament-error-fileupload-prefixicon-1.md",
+  "filament-error-fileupload-prefixicon.md",
+  "filament-extension-fixes.md",
+  "filament-fileupload-1.md",
+  "filament-fileupload-components-1.md",
+  "filament-fileupload-components.md",
+  "filament-fileupload.md",
+  "filament-groupcolumn-and-custom-columns.md",
+  "filament-pages-refactoring.md",
+  "filament-pages-structure.md",
+  "filament-resources-structure-1.md",
+  "filament-resources-structure.md",
+  "filament-v4-theme-upgrade.md",
+  "filament-vscode-1.md",
+  "filament-vscode.md",
+  "filament-widgets-frontend.md",
+  "filament/actions/attach.md",
+  "filament/actions/pdf.md",
+  "filament/archive/listrecords.md",
+  "filament/automatic-translations.md",
+  "filament/best-practices.md",
+  "filament/component-icon-support.md",
+  "filament/component-methods-compatibility.md",
+  "filament/errors/common-errors.md",
+  "filament/errors/dropdown-list-item-tag.md",
+  "filament/errors/static-instance-method-incompatibility.md",
+  "filament/filament-4-components-guide.md",
+  "filament/filament-4-migration-guide.md",
+  "filament/filament-4-migration-summary.md",
+  "filament/file-upload-component.md",
+  "filament/installation.md",
+  "filament/label-translation-system.md",
+  "filament/list-records.md",
+  "filament/listrecords.md",
+  "filament/modules.md",
+  "filament/nested-resource.md",
+  "filament/no-label-rule.md",
+  "filament/pulse.md",
+  "filament/resource.md",
+  "filament/resources.md",
+  "filament/theme.md",
+  "filament/vendor.md",
+  "filament/wizard-best-practices.md",
+  "filament/wizard-step-naming.md",
+  "filament_blade_components_usage.md",
+  "filament_components.md",
+  "filament_components_errors.md",
+  "filament_components_location_studio.md",
+  "filament_components_usage.md",
+  "filament_dropdown_avatar_components.md",
+  "filament_dropdown_avatar_usage.md",
+  "filament_error_fileupload_buttonlabel.md",
+  "filament_error_fileupload_icon.md",
+  "filament_error_fileupload_prefixicon.md",
+  "filament_fileupload.md",
+  "filament_fileupload_components.md",
+  "filament_pages_refactoring.md",
+  "filament_resources_structure.md",
+  "filament_vscode.md",
+  "file-naming-rules.md",
+  "filosofia-modulo-ui.md",
+  "flags-components-1.md",
+  "flags-components.md",
+  "flags_components.md",
+  "folio-volt-best-practices.md",
+  "form-components-1.md",
+  "form-components.md",
+  "form-filament-widgets.md",
+  "form_components.md",
+  "frontend.md",
+  "full-calendar.md",
+  "getting-started-1.md",
+  "getting-started.md",
+  "getting_started.md",
+  "git-conflicts-inventory.md",
+  "git-conflicts-resolution-summary.md",
+  "group-column-fix.md",
+  "groupcolumn-relationship-resolution-analysis.md",
+  "groupcolumn.md",
+  "html2pdf/advanced.md",
+  "html2pdf/index.md",
+  "html2pdf/laravel.md",
+  "html2pdf/security.md",
+  "html2pdf/styling.md",
+  "html2pdf/usage.md",
+  "icon-state-column-business-logic.md",
+  "icon-system.md",
+  "icons.md",
+  "iconstatesplitcolumn-actions-implementation.md",
+  "iconstatesplitcolumn-implementation-1.md",
+  "iconstatesplitcolumn-implementation.md",
+  "iconstatesplitcolumn_actions_implementation.md",
+  "iconstatesplitcolumn_implementation.md",
+  "index.md",
+  "infolist-schema-guidelines.md",
+  "inline-date-picker-1.md",
+  "inline-date-picker.md",
+  "inline_date_picker.md",
+  "internal-debate-psr4-resolution.md",
+  "italian-language-corrections.md",
+  "italian_language_corrections.md",
+  "lang-link-1.md",
+  "lang-link.md",
+  "lang_link.md",
+  "layout-components.md",
+  "layout_components.md",
+  "layouts-and-themes-1.md",
+  "layouts-and-themes.md",
+  "layouts/master.md",
+  "layouts_and_themes.md",
+  "links.md",
+  "localization.md",
+  "map-integration-guide.md",
+  "mcp-integration.md",
+  "mcp-server-recommended.md",
+  "mcp_integration.md",
+  "mcp_server_recommended.md",
+  "metodi-duplicati-analisi.md",
+  "models-factory-seeder-analysis.md",
+  "modularity-optimizations.md",
+  "module-analysis-complete.md",
+  "module-analysis.md",
+  "module-icons-design-system.md",
+  "module-ui.md",
+  "naming-conventions-1.md",
+  "naming-conventions.md",
+  "naming-rules-1.md",
+  "naming-rules.md",
+  "naming_conventions.md",
+  "naming_rules.md",
+  "navigation-components-1.md",
+  "navigation-components.md",
+  "navigation.md",
+  "navigation_components.md",
+  "nestedset-migration-best-practices.md",
+  "never-use-label-rule.md",
+  "never_use_label_rule.md",
+  "opening-hours-rule-localization.md",
+  "opening-hours-translation-fix.md",
+  "opening_hours_rule_localization.md",
+  "opening_hours_translation_fix.md",
+  "optimization-analysis-dry-kiss.md",
+  "optimization-analysis.md",
+  "optimization-recommendations.md",
+  "optimization_recommendations.md",
+  "ottimizzazioni-approfondite-modulo-ui.md",
+  "ottimizzazioni-modulo-ui.md",
+  "ottimizzazioni-super-dry-kiss.md",
+  "packages.md",
+  "paths-and-assets-1.md",
+  "paths-and-assets.md",
+  "paths_and_assets.md",
+  "philosophy.md",
+  "phpmd-improvements.md",
+  "phpstan-compliance-status.md",
+  "phpstan-compliance.md",
+  "phpstan-corrections-final.md",
+  "phpstan-corrections-gennaio-.md",
+  "phpstan-corrections-gennaio.md",
+  "phpstan-corrections-january-.md",
+  "phpstan-corrections-january.md",
+  "phpstan-corrections-summary.md",
+  "phpstan-corrections.md",
+  "phpstan-error-analysis-strategy.md",
+  "phpstan-error-analysis.md",
+  "phpstan-errors-locationselector.md",
+  "phpstan-errors-roadmap.md",
+  "phpstan-fixes-.md",
+  "phpstan-fixes-1.md",
+  "phpstan-fixes-2.md",
+  "phpstan-fixes-2025.md",
+  "phpstan-fixes-conflict-d41d8c.md",
+  "phpstan-fixes-conflict.md",
+  "phpstan-fixes-gennaio-.md",
+  "phpstan-fixes-gennaio.md",
+  "phpstan-fixes-january-.md",
+  "phpstan-fixes-january-1.md",
+  "phpstan-fixes-january.md",
+  "phpstan-fixes-november-.md",
+  "phpstan-fixes-november.md",
+  "phpstan-fixes-summary.md",
+  "phpstan-fixes.md",
+  "phpstan-level-10-cleanup.md",
+  "phpstan-level-10-compliance.md",
+  "phpstan-level10-bugfixes-comprehensive.md",
+  "phpstan-namespace-correction.md",
+  "phpstan-patterns.md",
+  "phpstan-property-exists-elimination.md",
+  "phpstan-radio-badge-fix-1.md",
+  "phpstan-radio-badge-fix.md",
+  "phpstan-roadmap.md",
+  "phpstan-status.md",
+  "phpstan_corrections_summary.md",
+  "phpstan_fixes_2025.md",
+  "phpstan_radio_badge_fix.md",
+  "prompt-rules-link.md",
+  "psr4-autoloading-error-analysis.md",
+  "psr4-fix-implementation-plan.md",
+  "psr4-namespace-violations.md",
+  "public-resources-management-1.md",
+  "public-resources-management.md",
+  "public_resources_management.md",
+  "quality-analysis/ui-module-quality-report.md",
+  "radio-collection-component.md",
+  "radio_collection_component.md",
+  "resolution-conflitti-tablelayouttrait.md",
+  "risoluzione-conflitti-tablelayouttrait.md",
+  "roadmap-.md",
+  "roadmap-and-issues.md",
+  "roadmap-conflict.md",
+  "roadmap.md",
+  "roadmap/archive/component_system.md",
+  "roadmap/archive/form_component.md",
+  "roadmap/archive/theme_system.md",
+  "roadmap/bottlenecks.md",
+  "roadmap/component-system.md",
+  "roadmap/component_system.md",
+  "roadmap/form-component.md",
+  "roadmap/form-components.md",
+  "roadmap/form_component.md",
+  "roadmap/q4-roadmap.md",
+  "roadmap/theme-system.md",
+  "roadmap/theme_system.md",
+  "s3test-bugfix-null-errorcode.md",
+  "s3test-critical-errors-analysis.md",
+  "s3test-method-duplication-bugfix.md",
+  "s3test.md",
+  "selectstatecolumn-confirmation-modal-1.md",
+  "selectstatecolumn-confirmation-modal.md",
+  "selectstatecolumn.md",
+  "selectstatecolumn_confirmation_modal.md",
+  "spatie-media-library-migration-1.md",
+  "spatie-media-library-migration.md",
+  "spatie_media_library_migration.md",
+  "standards/README.md",
+  "standards/accessibility.md",
+  "standards/auth-form-standards.md",
+  "standards/form-standards.md",
+  "standards/performance.md",
+  "standards/ui-standards.md",
+  "state-transitions.md",
+  "state_transitions.md",
+  "strict-types-implementation.md",
+  "strict_types_implementation.md",
+  "structure.md",
+  "struttura-themes-folio.md",
+  "struttura_themes_folio.md",
+  "studio-card-selector-implementation-1.md",
+  "studio-card-selector-implementation.md",
+  "studio_card_selector_implementation.md",
+  "table-components-1.md",
+  "table-components.md",
+  "table-layout-enum-analysis.md",
+  "table-layout-enum-complete-guide.md",
+  "table-layout-enum-comprehensive.md",
+  "table-layout-enum-implementation-example.md",
+  "table-layout-enum-usage-1.md",
+  "table-layout-enum-usage.md",
+  "table_components.md",
+  "table_layout_enum_analysis.md",
+  "table_layout_enum_implementation_example.md",
+  "table_layout_enum_usage.md",
+  "tasks/001-design-system-components.md",
+  "tasks/cleanup-redundant-files.md",
+  "tasks/filament-v5-alignment.md",
+  "tasks/increase-test-coverage.md",
+  "tasks/refactor-complex-components.md",
+  "tasks/tasks-index.md",
+  "tasks/ui-cleanup-docs.md",
+  "tasks/ui-filament-v5.md",
+  "test-conflicts-resolution.md",
+  "test-fix-philosophy.md",
+  "test-structure-cleanup.md",
+  "testing-rules.md",
+  "testing.md",
+  "testing/pest-testing-guide.md",
+  "theme-build.md",
+  "theme-translation-sync.md",
+  "theme-widget-translations.md",
+  "themes/README.md",
+  "themes/asset-management.md",
+  "themes/compilation.md",
+  "themes/components.md",
+  "themes/optimizations.md",
+  "transclass-rule.md",
+  "transclass_rule.md",
+  "translations-update-january-2026.md",
+  "translations-update-january.md",
+  "translations.md",
+  "translations/lang-service-provider.md",
+  "troubleshooting.md",
+  "ui-module.md",
+  "ui-table-layout-enum.md",
+  "ui.md",
+  "validation-files-multilingua.md",
+  "validation_files_multilingua.md",
+  "vscode-filament-extension.md",
+  "vscode-filament-plugin-1.md",
+  "vscode-filament-plugin.md",
+  "vscode-php-setup.md",
+  "vscode_filament_extension.md",
+  "vscode_filament_plugin.md",
+  "vscode_php_setup.md",
+  "widget-optimization.md",
+  "widget_optimization.md",
+  "widgets.md"
+ ],
+ "asset_moves": [
+  {
+   "from": "api.txt",
+   "to": "wiki/assets/api.txt"
+  },
+  {
+   "from": "blocks.txt",
+   "to": "wiki/assets/blocks.txt"
+  },
+  {
+   "from": "carousel-slider.txt",
+   "to": "wiki/assets/carousel-slider.txt"
+  },
+  {
+   "from": "carousel_slider.txt",
+   "to": "wiki/assets/carousel_slider.txt"
+  },
+  {
+   "from": "chunk.txt",
+   "to": "wiki/assets/chunk.txt"
+  },
+  {
+   "from": "ci.txt",
+   "to": "wiki/assets/ci.txt"
+  },
+  {
+   "from": "custom-firm-fields.txt",
+   "to": "wiki/assets/custom-firm-fields.txt"
+  },
+  {
+   "from": "custom-theme.txt",
+   "to": "wiki/assets/custom-theme.txt"
+  },
+  {
+   "from": "custom_firm_fields.txt",
+   "to": "wiki/assets/custom_firm_fields.txt"
+  },
+  {
+   "from": "custom_theme.txt",
+   "to": "wiki/assets/custom_theme.txt"
+  },
+  {
+   "from": "eav.txt",
+   "to": "wiki/assets/eav.txt"
+  },
+  {
+   "from": "effetcts.txt",
+   "to": "wiki/assets/effetcts.txt"
+  },
+  {
+   "from": "filament.txt",
+   "to": "wiki/assets/filament.txt"
+  },
+  {
+   "from": "flip-cards.txt",
+   "to": "wiki/assets/flip-cards.txt"
+  },
+  {
+   "from": "flip_cards.txt",
+   "to": "wiki/assets/flip_cards.txt"
+  },
+  {
+   "from": "global-search.txt",
+   "to": "wiki/assets/global-search.txt"
+  },
+  {
+   "from": "global_search.txt",
+   "to": "wiki/assets/global_search.txt"
+  },
+  {
+   "from": "links.txt",
+   "to": "wiki/assets/links.txt"
+  },
+  {
+   "from": "media.txt",
+   "to": "wiki/assets/media.txt"
+  },
+  {
+   "from": "megamenu.txt",
+   "to": "wiki/assets/megamenu.txt"
+  },
+  {
+   "from": "navbar.txt",
+   "to": "wiki/assets/navbar.txt"
+  },
+  {
+   "from": "page-builder.txt",
+   "to": "wiki/assets/page-builder.txt"
+  },
+  {
+   "from": "page_builder.txt",
+   "to": "wiki/assets/page_builder.txt"
+  },
+  {
+   "from": "qrcode.txt",
+   "to": "wiki/assets/qrcode.txt"
+  },
+  {
+   "from": "ratings.txt",
+   "to": "wiki/assets/ratings.txt"
+  },
+  {
+   "from": "tailwind-themes.txt",
+   "to": "wiki/assets/tailwind-themes.txt"
+  },
+  {
+   "from": "tailwind_themes.txt",
+   "to": "wiki/assets/tailwind_themes.txt"
+  },
+  {
+   "from": "theme.txt",
+   "to": "wiki/assets/theme.txt"
+  },
+  {
+   "from": "ubuntu.txt",
+   "to": "wiki/assets/ubuntu.txt"
+  },
+  {
+   "from": "widgets.txt",
+   "to": "wiki/assets/widgets.txt"
+  }
+ ],
+ "symlinks_seen": [],
+ "result_md": 25,
+ "chunk_bytes": 180000,
+ "note": "contenuto sorgente accodato verbatim nelle pagine wiki; sintesi editoriale successiva bucket per bucket senza perdere fonti"
+}

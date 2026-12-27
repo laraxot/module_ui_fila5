@@ -78,3 +78,9 @@ Su `dev` esistono `docs/manuals/assets/` e `screenshots.json`, ma
 sono dell'altro branch e dei vecchi manuali: non referenziarli qui
 finché i branch non sono allineati e le immagini ricontrollate.
 Vedi «Screenshot da catturare» in ciascun manuale.
+
+## Ospite non loggato e cap docs
+
+- [Ospite non loggato (guest)](guest.md)
+
+Regola: `docs/` max 100 file `.md` ricorsivi e 10 sottocartelle ricorsive; guard `scripts/check-docs-cap.py` da eseguire prima di ogni push che tocca `docs/`.
