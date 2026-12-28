@@ -73,3 +73,16 @@ Nessuno screenshot referenziato: non verificata la presenza in repo
   `docs/wiki/`, `docs/adr/`, `docs/contracts/`, `docs/bmad/`;
   tutto il resto si consolida in `docs/wiki/` con nomi semantici,
   un file per argomento, link inbound aggiornati.
+
+## Prototipo manuals (28/12/2026)
+
+File minimi obbligatori in `docs/manuals/`: `README.md` (indice),
+`guest.md`, `user.md`, `admin.md`, `superadmin.md`,
+`assets/README.md` (indice catture: reali esistenti citati + capture
+list mancanti esatta). `commercialista.md` solo dove il ruolo è reale
+(base e modulo Fabrino: `accountant_readonly`). Pagine argomento extra
+solo se già reali in repo, linkate da questo indice, mai duplicati
+`manuale-utente.md`/`user-manual.md`. Cap: `docs/` max 100 `.md`
+ricorsivi e 10 sottocartelle ricorsive, guard
+`scripts/check-docs-cap.sh`. Screenshot solo reali (app accesa, seed
+sintetico dichiarato), nessun mockup presentato come reale.
