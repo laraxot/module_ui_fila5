@@ -44,8 +44,8 @@ declare(strict_types=1);
                 : ['filament/filament', 'filament/support', 'filament/actions', 'filament/forms', 'filament/schemas', 'filament/notifications', 'gdpr'];
         @endphp
         @filamentStyles($filamentPackages)
-        {{-- Una sola @vite css+js (round7 #1296): due chiamate separate riemettevano
-             app.css (preload+stylesheet) per il js, che lo importa. --}}
+        {{-- Solo il CSS: Livewire inietta da solo i propri script, Alpine compreso. Un ingresso
+             js in piu' riemetterebbe app.css (preload+stylesheet), che importa (round7 #1296). --}}
         @vite(['resources/css/app.css'])
 
         {{-- SEO: description, robots, canonical, hreflang e Open Graph come il tema Zero (#1315, story 6215) --}}

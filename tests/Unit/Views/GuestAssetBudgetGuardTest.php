@@ -5,7 +5,7 @@ declare(strict_types=1);
 use function Safe\file_get_contents;
 
 /*
- * Budget asset guest / LCP (corsia CSP+LCP 2026-12-27, story 6269; base
+ * Budget asset guest / LCP (corsia CSP+LCP 2026-12-27, story 6296; base
  * corsia D: home lab 9 richieste, 677 KB trasferiti, LCP throttled ~4,7 s
  * per payload livewire/filament/app.css). La guardia pinna il perimetro
  * slim delle vetrine guest: actions/forms/schemas/tables Filament non
