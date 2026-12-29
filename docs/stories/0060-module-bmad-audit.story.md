@@ -45,7 +45,7 @@ Rendere verificabile lo stato di UI: vocabolario visivo condiviso (componenti, w
 ## Acceptance
 
 - [x] Inventario source-first misurato (2026-11-16).
-- [x] Audit approfondito con finding P0/P1/P2 e path: [audits/ui-audit.md](../wiki/reference/raccolta-funzionalita.md#documenti-condensati-a67bf47cb7).
+- [x] Audit approfondito con finding P0/P1/P2 e path: [audits/ui-audit.md](../wiki/reference.md#documenti-condensati-a67bf47cb7).
 - [x] Pack: audit, decision-log, epics, brainstorming, ECC, [piano](../../piano-miglioramento.md).
 - [x] PHPStan `Modules/UI`: 0 errori.
 - [ ] Pest modulo eseguito su DB `*_test` raggiungibile (oggi: skip documentato).

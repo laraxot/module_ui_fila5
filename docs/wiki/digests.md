@@ -210,7 +210,7 @@ laravel/Modules/Cms/
 
 # Audit BMAD — UI
 
-SSoT dettagliata: [audits/ui-audit.md](../argomenti/documentazione-e-agenti.md#ui-audit-8866591d48) · scopo: [purpose.md](../argomenti/documentazione-e-agenti.md#purpose-cb867c86a2)
+SSoT dettagliata: [audits/ui-audit.md](argomenti.md#ui-audit-8866591d48) · scopo: [purpose.md](argomenti.md#purpose-cb867c86a2)
 
 **In una frase:** UI è il vocabolario visivo condiviso (componenti, widget, colonne, layout tabella): fa sì che la stessa cosa abbia lo stesso aspetto e lo stesso comportamento in tutti i moduli che lo consumano.
 
@@ -287,7 +287,7 @@ Decisioni proposte dall'audit. Formato: ADR breve (stato, impatto, decisione, pe
 - **Impatto:** Medio
 - **Decisione:** La dashboard del pannello `ui::admin` mostra solo widget reali; `TestWidget`/`TestChartWidget` passano a `tests/Fixtures`.
 - **Perché:** Un admin non deve leggere metriche inventate; UI è il vocabolario condiviso, non una vetrina.
-- **Evidenza:** [audits/ui-audit.md](../argomenti/documentazione-e-agenti.md#ui-audit-8866591d48)
+- **Evidenza:** [audits/ui-audit.md](argomenti.md#ui-audit-8866591d48)
 
 ### ADR-UI-02 — Nessun test per modelli inesistenti
 
@@ -299,11 +299,11 @@ Decisioni proposte dall'audit. Formato: ADR breve (stato, impatto, decisione, pe
 
 # Epic e story — UI
 
-Scopo del modulo: vocabolario visivo condiviso (componenti, widget, colonne, layout tabella) consumato da tutti i moduli ([purpose.md](../argomenti/documentazione-e-agenti.md#purpose-cb867c86a2)).
+Scopo del modulo: vocabolario visivo condiviso (componenti, widget, colonne, layout tabella) consumato da tutti i moduli ([purpose.md](argomenti.md#purpose-cb867c86a2)).
 
 ## Epic da audit 2026-11-16
 
-Ogni story nasce da un finding di [audits/ui-audit.md](../argomenti/documentazione-e-agenti.md#ui-audit-8866591d48); prima del fix:
+Ogni story nasce da un finding di [audits/ui-audit.md](argomenti.md#ui-audit-8866591d48); prima del fix:
 lock (`bashscripts/lock/lock.sh`), Pest rosso, PHPStan max, poi `unlock.sh`. Nessun `migrate:fresh`, solo migrate additivo.
 
 ### Epic UI-A — Rimuovere demo e dati finti (P1)
@@ -651,7 +651,7 @@ I componenti chart forniscono visualizzazioni grafiche dei dati, utilizzando Cha
 **Livello:** Guida "a prova di stupido" - passo dopo passo
 
 > **Riferimento Ufficiale:** [chartjs-plugin-datalabels - Multiple Labels Sample](https://chartjs-plugin-datalabels.netlify.app/samples/advanced/multiple-labels.html)
-> **Guida Generale:** [Guida Completa Chart Module](../argomenti/componenti-ui.md#chartjs-datalabels-multiple-labels-complete-guide-0e33d6ff1f)
+> **Guida Generale:** [Guida Completa Chart Module](argomenti.md#chartjs-datalabels-multiple-labels-complete-guide-0e33d6ff1f)
 
 ---
 
@@ -887,7 +887,7 @@ rm -f phpstan_fixes.md
 
 ## Collegamenti Bidirezionali
 - [Best Practices UI](../../../Activity/docs/best-practices-3.md)
-- [Errori Comuni UI](../reference/raccolta-interfaccia-parte-f.md#filament-components-errors-489a9e5045)
+- [Errori Comuni UI](reference.md#filament-components-errors-489a9e5045)
 - [Implementazione Corretta](../../examples/correct-implementation.md)
 
 ## Campi Nome e Cognome
@@ -1412,7 +1412,7 @@ The `IconStateSplitColumn` is a custom Filament table column component designed 
 
 # IDColumn: colonna id e ancora della riga
 
-SSoT decisione: [ADR 0002](../../adr/0002-idcolumn-mandatory-on-tables.md).
+SSoT decisione: [ADR 0002](../adr/0002-idcolumn-mandatory-on-tables.md).
 Sigma history: foglie = `getTableColumns()` + `withIdColumn()` (ADR Ptv
 [0005](../../Ptv/docs/adr/0005-gettablecolumns-not-domain-prefix.md)) — mai
 `getSigmaTableColumns`.
@@ -1749,7 +1749,7 @@ Questo documento descrive l'utilizzo corretto dei componenti di navigazione , co
 
 # On-Demand Pattern — Module **UI**
 
-**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../argomenti/documentazione-e-agenti.md#on-demand-pattern-6348417de9)
+**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](argomenti.md#on-demand-pattern-6348417de9)
 
 ## Principio
 
@@ -2610,7 +2610,7 @@ in `app/Filament/Blocks/` (`Category.php`, `Contact.php`, `Image.php`, `Navigati
 **Fase BMAD:** Docs/Review (chiusura del merge, verifica, tracciamento followups)
 **Story ID:** 19.UI-merge-conflict-resolution
 **Stato:** done (risoluzione); followups aperti elencati sotto
-**Precedenti dello stesso problema:** [5.8](../argomenti/storie-concluse.md#0021-merge-conflict-markers-cleanup-b9296915e1), [5.12](../argomenti/storie-concluse.md#0020-merge-markers-regressione-c89696dc-e13441f5f1)
+**Precedenti dello stesso problema:** [5.8](argomenti.md#0021-merge-conflict-markers-cleanup-b9296915e1), [5.12](argomenti.md#0020-merge-markers-regressione-c89696dc-e13441f5f1)
 
 ## Problema
 
@@ -2625,7 +2625,7 @@ Il commit `e7e667b11` (7 ottobre 2026) ha portato nel repository un merge `HEAD`
 
 **Fase BMAD:** Dev/Review (risoluzione e verifica; nessun codice nuovo)
 **Stato:** done per i file PHP; restano aperti i punti sotto "Fuori scope"
-**Precedenti:** [19](../argomenti/storie-concluse.md#0026-ui-merge-conflict-resolution-c3303ab9b3), [5.12](../argomenti/storie-concluse.md#0020-merge-markers-regressione-c89696dc-e13441f5f1)
+**Precedenti:** [19](argomenti.md#0026-ui-merge-conflict-resolution-c3303ab9b3), [5.12](argomenti.md#0020-merge-markers-regressione-c89696dc-e13441f5f1)
 
 ## Obiettivo
 
@@ -2647,7 +2647,7 @@ Obiettivo: ogni file torna a fare quello per cui esiste, senza scegliere un lato
 **Epic:** 5 — Code Quality & Infrastructure
 **Status:** done
 **Created:** 2026-08-27
-**Precedente:** [5.8 merge-conflict-markers-cleanup](../argomenti/storie-concluse.md#0021-merge-conflict-markers-cleanup-b9296915e1) — stessa causa, chiusa il 18 agosto 2026 e **rientrata**
+**Precedente:** [5.8 merge-conflict-markers-cleanup](argomenti.md#0021-merge-conflict-markers-cleanup-b9296915e1) — stessa causa, chiusa il 18 agosto 2026 e **rientrata**
 
 ## Story
 
@@ -2759,7 +2759,7 @@ cluster "Moduli piccoli").
 
 ## Analisi (lo scopo, non il messaggio)
 
-La story di settembre [`ui-services-to-actions`](../argomenti/storie-concluse.md#0023-ui-services-to-actions-0588b31566) aveva gia' chiuso la questione:
+La story di settembre [`ui-services-to-actions`](argomenti.md#0023-ui-services-to-actions-0588b31566) aveva gia' chiuso la questione:
 i cinque file erano gia' stati archiviati e `UIService` era stato cancellato. Nel commit `3bae460` (2026-10-07) sono
 ricomparsi tutti e cinque. Verificato prima di toccare qualunque cosa:
 
@@ -3002,7 +3002,7 @@ Refactoring di componenti che superano 100/200 righe (es. OpeningHoursField): sc
 
 # Indice task - Modulo UI
 
-Lista dei task del modulo con link ai file .md separati. Ogni task è un file nella cartella `tasks/`. Dettagli dalla [roadmap](../reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4).
+Lista dei task del modulo con link ai file .md separati. Ogni task è un file nella cartella `tasks/`. Dettagli dalla [roadmap](reference.md#roadmap-51abe96bc4).
 
 ## Fase 1: Qualità e Pulizia
 
@@ -3039,7 +3039,7 @@ Riorganizzare la mastodontica cartella docs del modulo UI (280+ file) per render
 - [ ] Eliminazione di file frammentari come `altro.md` (11 byte) o `chunk.txt`.
 
 ## 🔗 Riferimenti
-- [Index Documentazione](../../00-index.md)
+- [Index Documentazione](../00-index.md)
 
 ### `tasks/ui-filament-v5.md` — Task: UI Filament v5 \u0026 Tailwind v4 Alignment
 
@@ -3056,7 +3056,7 @@ Aggiornare il pacchetto UI per sfruttare appieno le potenzialità di Filament v5
 - [ ] Implementazione dei nuovi **Theme Clusters** per la gestione separata dei temi Frontend e Admin.
 
 ## 🔗 Riferimenti
-- [Roadmap UI](../reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+- [Roadmap UI](reference.md#roadmap-51abe96bc4)
 
 ### `test-conflicts-resolution.md` — Test di Risoluzione Conflitti nel Modulo UI
 
@@ -3780,8 +3780,8 @@ https://merakiui.com/
 # Blocchi e integrazione con Cms
 
 UI definisce *come si compone* una pagina da blocchi; il contenuto e la localizzazione vivono in Cms (dipendenza
-**opzionale**, vedi [ADR 0004](../../adr/0004-optional-cms-delegation-for-block-data.md) e
-[ADR 0005](../../adr/0005-ui-blocks-use-cms-localization.md)).
+**opzionale**, vedi [ADR 0004](../adr/0004-optional-cms-delegation-for-block-data.md) e
+[ADR 0005](../adr/0005-ui-blocks-use-cms-localization.md)).
 
 ## Definizione dei blocchi
 
@@ -3898,7 +3898,7 @@ offrire CTA chiare per Login e Register.
 Codice: `app/Filament/Forms/Components/` (21 classi + `Field/QrReader`), view in
 `resources/views/filament/forms/components/`. Stessa regola delle colonne: si estende lo specchio `XotBase*`, mai
 `Filament\*` ([conventions.md](conventions.md)). Gemelli lista: [table-columns.md](table-columns.md) e
-[form-column-parity.md](../../form-column-parity.md).
+[form-column-parity.md](../form-column-parity.md).
 
 ## Catalogo
 
@@ -4115,13 +4115,13 @@ marker di conflitto non risolti; UI era stat
 Codice: `app/Filament/Tables/Columns/` (17 classi), view in `resources/views/filament/tables/columns/`
 (`group`, `icon`, `icon-state-split`, `tree`, `dummy-actions`). Ogni colonna estende la base speculare
 `Modules\Xot\Filament\Tables\Columns\XotBase*` (vedi [conventions.md](conventions.md)). La regola di parita'
-con i componenti form e' in [form-column-parity.md](../../form-column-parity.md).
+con i componenti form e' in [form-column-parity.md](../form-column-parity.md).
 
 ## Catalogo
 
 | Classe | Base | A cosa serve |
 |---|---|---|
-| `IDColumn` | `XotBaseTextColumn` | PK obbligatoria in ogni tabella ([ADR 0002](../../adr/0002-idcolumn-mandatory-on-tables.md)): ordinabile, copiabile, la cella emette l'ancora `#record-{id}` |
+| `IDColumn` | `XotBaseTextColumn` | PK obbligatoria in ogni tabella ([ADR 0002](../adr/0002-idcolumn-mandatory-on-tables.md)): ordinabile, copiabile, la cella emette l'ancora `#record-{id}` |
 | `SortableIdColumn` | `XotBaseTextColumn` | `id` "di convenzione": `sortable()->copyable()->toggleable(isToggledHiddenByDefault: true)`; 
 
 ### `table-layout.md` — Layout tabella: lista / griglia

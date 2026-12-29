@@ -16,10 +16,10 @@ Ingresso del modulo UI. Nomi: kebab-case, **senza date** nel filename
 
 ## Orientamento
 
-- [completion-status.md](wiki/reference/raccolta-funzionalita.md#completion-status-0650aa3402) — cosa manca
-- [wiki/index.md](./wiki/index.md) — wiki locale
-- [theme-build.md](wiki/reference/raccolta-interfaccia-parte-f.md#theme-build-d4499c2ee4) — build tema
-- [bmad/](./bmad/) — story e decisioni BMAD
+- [completion-status.md](wiki/reference.md#completion-status-0650aa3402) — cosa manca
+- [wiki/index.md](wiki/index.md) — wiki locale
+- [theme-build.md](wiki/reference.md#theme-build-d4499c2ee4) — build tema
+- [bmad/](bmad) — story e decisioni BMAD
 - [tasks/tasks-index.md](./tasks/tasks-index.md) — task aperti
 
 ## Debito naming (flag)
@@ -47,33 +47,33 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 |---|---|
 | [`actions/`](actions/) | 3 |
 | [`archive/`](archive/) | 140 |
-| [`audits/`](wiki/reference/raccolta-verifiche.md) | 1 |
+| [`audits/`](wiki/reference.md#sorgente-wiki-reference-raccolta-verifiche-md) | 1 |
 | [`bmad/`](bmad/README.md) | 52 |
-| [`bugfix/`](wiki/argomenti/errori-risolti.md) | 4 |
-| [`charts/`](wiki/argomenti/dati.md) | 6 |
+| [`bugfix/`](wiki/argomenti.md#sorgente-wiki-argomenti-errori-risolti-md) | 4 |
+| [`charts/`](wiki/argomenti.md#sorgente-wiki-argomenti-dati-md) | 6 |
 | [`clean-code/`](clean-code/) | 1 |
 | [`components/`](components/) | 5 |
-| [`concepts/`](wiki/argomenti/filament.md) | 1 |
-| [`ecc/`](wiki/argomenti/documentazione-e-agenti.md) | 2 |
+| [`concepts/`](wiki/argomenti.md#sorgente-wiki-argomenti-filament-md) | 1 |
+| [`ecc/`](wiki/argomenti.md#sorgente-wiki-argomenti-documentazione-e-agenti-md) | 2 |
 | [`epics/`](epics/) | 1 |
-| [`filament/`](wiki/reference/raccolta-interfaccia-parte-a.md) | 3 |
+| [`filament/`](wiki/reference.md#sorgente-wiki-reference-raccolta-interfaccia-parte-a-md) | 3 |
 | [`icons/`](icons/) | 1 |
-| [`investigation/`](wiki/reference/raccolta-funzionalita-parte-a.md) | 1 |
+| [`investigation/`](wiki/reference.md#sorgente-wiki-reference-raccolta-funzionalita-parte-a-md) | 1 |
 | [`lessons-learned/`](lessons-learned/) | 1 |
-| [`wiki/llm-wiki/`](wiki/reference/raccolta-conoscenza.md#index-f8a87b09f0) | 4 |
+| [`wiki/llm-wiki/`](wiki/reference.md#index-f8a87b09f0) | 4 |
 | [`prompts/`](prompts/) | 4 |
 | [`quality-analysis/`](quality-analysis/) | 1 |
-| [`roadmap/`](wiki/argomenti/prodotto-e-roadmap.md#index-b9770007b1) | 34 |
-| [`standards/`](wiki/reference/raccolta-funzionalita.md#readme-5aa908a6af) | 6 |
-| [`stories/`](stories/) | 37 |
+| [`roadmap/`](wiki/argomenti.md#index-b9770007b1) | 34 |
+| [`standards/`](wiki/reference.md#readme-5aa908a6af) | 6 |
+| [`stories/`](stories) | 37 |
 | [`tasks/`](tasks/) | 9 |
 | [`themes/`](themes/) | 2 |
 | [`wiki/`](wiki/index.md) | 119 |
 
 ## Contenuto fuso (origine: INDEX)
 
-- [Purpose](wiki/reference/raccolta-funzionalita.md#purpose-8379d77865)
-- [BMAD](wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f)
-- [ECC](wiki/argomenti/documentazione-e-agenti.md#00-index-f2ea291f2e)
-- [Audit](wiki/argomenti/documentazione-e-agenti.md#audit-47e20ca7c9)
+- [Purpose](wiki/reference.md#purpose-8379d77865)
+- [BMAD](wiki/reference.md#00-index-0e6117235f)
+- [ECC](wiki/argomenti.md#00-index-f2ea291f2e)
+- [Audit](wiki/argomenti.md#audit-47e20ca7c9)
 - [Piano di miglioramento](./bmad/piano-miglioramento.md)

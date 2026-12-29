@@ -44,7 +44,7 @@ dalla regola del minuscolo
 ([docs/agenti-e-operazioni/rules/convenzione-file-md-rule.md](../../../../../docs/agenti-e-operazioni/rules/convenzione-file-md-rule.md)).
 
 Entrambi i file erano il prodotto di merge automatici mal risolti (vedi
-[stories/0026-ui-merge-conflict-resolution.story.md](../wiki/argomenti/storie-concluse.md#0026-ui-merge-conflict-resolution-c3303ab9b3)
+[stories/0026-ui-merge-conflict-resolution.story.md](../wiki/argomenti.md#0026-ui-merge-conflict-resolution-c3303ab9b3)
 e [stories/0025-ui-readme-architecture-conflict-cleanup.story.md](../stories/0025-ui-readme-architecture-conflict-cleanup.story.md)):
 sezioni ripetute tre volte, frontmatter YAML finiti nel corpo del testo, recinti
 di codice ```` ``` ```` spariti da meta' del documento. Nell'unione le
@@ -91,7 +91,7 @@ non dovrebbe mai percepire un cambio di paradigma visivo. Il sistema e'
 progettato per l'**estensione controllata**: i moduli possono specializzare i
 componenti ma non possono rompere il contratto visivo.
 
-Vedi anche [philosophy.md](../wiki/reference/raccolta-storie-e-requisiti.md#philosophy-6a565ca156), che approfondisce purpose, zen e
+Vedi anche [philosophy.md](../wiki/reference.md#philosophy-6a565ca156), che approfondisce purpose, zen e
 business logic del modulo.
 
 ## Politica
@@ -578,14 +578,14 @@ colonne responsive serve `TableLayoutEnum::GRID`.
 
 ### Kit BMAD owner (canonico)
 
-- [Indice BMAD del modulo](../wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f)
-- [Audit](../wiki/argomenti/documentazione-e-agenti.md#audit-47e20ca7c9)
-- [Epic e story](../wiki/reference/raccolta-storie-e-requisiti.md#epics-b7fd8ae987)
-- [Brainstorming](../wiki/reference/raccolta-storie-e-requisiti.md#brainstorming-7630b6d385)
-- [Decision log](../wiki/reference/raccolta-storie-e-requisiti.md#decision-log-844831935a)
-- [Philosophy](../wiki/reference/raccolta-storie-e-requisiti.md#philosophy-6a565ca156)
-- [Inventario Livewire](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-inventory-2296922195)
-- [Story del modulo](../stories/)
+- [Indice BMAD del modulo](../wiki/reference.md#00-index-0e6117235f)
+- [Audit](../wiki/argomenti.md#audit-47e20ca7c9)
+- [Epic e story](../wiki/reference.md#epics-b7fd8ae987)
+- [Brainstorming](../wiki/reference.md#brainstorming-7630b6d385)
+- [Decision log](../wiki/reference.md#decision-log-844831935a)
+- [Philosophy](../wiki/reference.md#philosophy-6a565ca156)
+- [Inventario Livewire](../wiki/reference.md#livewire-inventory-2296922195)
+- [Story del modulo](../stories)
 
 ### Workflow consigliati
 
@@ -719,17 +719,17 @@ a "Q1/Q2/Q3 2025", trimestri gia' passati alla data di questa unione:
 ### Documentazione del modulo (esiste)
 
 - [Indice docs UI](../index.md) · [00-index](../00-index.md)
-- [Architettura](../wiki/argomenti/architettura.md#architecture-b82bfe7e81) · [Pattern di architettura](../wiki/argomenti/architettura.md#architecture-patterns-dced09e0b9)
+- [Architettura](../wiki/argomenti.md#architecture-b82bfe7e81) · [Pattern di architettura](../wiki/argomenti.md#architecture-patterns-dced09e0b9)
 - [ADR](../adr/index.md) · [Contratti delle Action](../contracts/index.md)
-- [Philosophy](../wiki/reference/raccolta-storie-e-requisiti.md#philosophy-6a565ca156) · [Philosophy e regole dev](../wiki/argomenti/documentazione-e-agenti.md#philosophy-dev-rules-f3f475bdc0)
-- [On-Demand Pattern](../wiki/argomenti/documentazione-e-agenti.md#on-demand-pattern-6348417de9) · [Performance](../wiki/argomenti/prestazioni.md#performance-optimization-ae8e4e0a53) · [Project Structure](../wiki/argomenti/architettura.md#project-structure-5e1a1756ac)
-- [Glossario](../wiki/argomenti/altri-argomenti.md#glossary-d3ab3df725) · [Pattern](../wiki/argomenti/architettura.md#patterns-25969847e2) · [Troubleshooting](../wiki/argomenti/errori-risolti.md#troubleshooting-9f50835d85)
-- [Conflitti di maiuscole nel modulo](../wiki/argomenti/git-e-conflitti.md#case-conflicts-6149a3cf37)
-- [Bugfix: icone mancanti](../wiki/reference/raccolta-diagnostica.md#bugfix-icons-missing-7dbb89311a) · [Bugfix: action di table layout](../wiki/reference/raccolta-interfaccia.md#bugfix-table-layout-action-2a6d6b3b57)
-- [Analisi DRY/KISS](../wiki/argomenti/qualita-del-codice.md#dry-kiss-analysis-447b2927da) · [Audit di ridondanza](../wiki/argomenti/qualita-del-codice.md#redundancy-audit-8fd421d303)
-- [Manuale d'uso per attori](../manuale-uso-attori.md) · [Manuali](../manuals/)
-- [ECC](../wiki/argomenti/documentazione-e-agenti.md#00-index-f2ea291f2e) · [LLM wiki](../wiki/llm-wiki/) · [Standard](../wiki/reference/raccolta-funzionalita.md)
-- [Report upgrade Filament 4.x](../wiki/argomenti/prodotto-e-roadmap.md#filament-4x-upgrade-report-f5956539cd) · [Changelog](../wiki/reference/raccolta-funzionalita.md#changelog-3bd14d0781)
+- [Philosophy](../wiki/reference.md#philosophy-6a565ca156) · [Philosophy e regole dev](../wiki/argomenti.md#philosophy-dev-rules-f3f475bdc0)
+- [On-Demand Pattern](../wiki/argomenti.md#on-demand-pattern-6348417de9) · [Performance](../wiki/argomenti.md#performance-optimization-ae8e4e0a53) · [Project Structure](../wiki/argomenti.md#project-structure-5e1a1756ac)
+- [Glossario](../wiki/argomenti.md#glossary-d3ab3df725) · [Pattern](../wiki/argomenti.md#patterns-25969847e2) · [Troubleshooting](../wiki/argomenti.md#troubleshooting-9f50835d85)
+- [Conflitti di maiuscole nel modulo](../wiki/argomenti.md#case-conflicts-6149a3cf37)
+- [Bugfix: icone mancanti](../wiki/reference.md#bugfix-icons-missing-7dbb89311a) · [Bugfix: action di table layout](../wiki/reference.md#bugfix-table-layout-action-2a6d6b3b57)
+- [Analisi DRY/KISS](../wiki/argomenti.md#dry-kiss-analysis-447b2927da) · [Audit di ridondanza](../wiki/argomenti.md#redundancy-audit-8fd421d303)
+- [Manuale d'uso per attori](../manuale-uso-attori.md) · [Manuali](../manuals)
+- [ECC](../wiki/argomenti.md#00-index-f2ea291f2e) · [LLM wiki](../wiki/llm-wiki.md) · [Standard](../wiki/reference.md#sorgente-wiki-reference-raccolta-funzionalita-md)
+- [Report upgrade Filament 4.x](../wiki/argomenti.md#filament-4x-upgrade-report-f5956539cd) · [Changelog](../wiki/reference.md#changelog-3bd14d0781)
 
 ### Moduli collegati
 

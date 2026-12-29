@@ -116,7 +116,7 @@ Dopo **Salva** la pagina mostra la notifica «Impostazioni salvate» (`BaseSetti
 - Catture e provenienza: [screenshots.json](screenshots.json), `assets/*.webp`
 - Pannello: [AdminPanelProvider](../../app/Providers/Filament/AdminPanelProvider.php), [Dashboard](../../app/Filament/Pages/Dashboard.php), [SettingPage](../../app/Filament/Pages/SettingPage.php)
 - Configurazione: [UIConfigData](../../app/Datas/UIConfigData.php), [DarkModeSwitcherWidget](../../app/Filament/Widgets/DarkModeSwitcherWidget.php)
-- Altri documenti del modulo: [filosofia](../wiki/reference/raccolta-conoscenza.md#philosophy-7b0270b522), [componenti form](../wiki/reference/raccolta-funzionalita.md#documenti-condensati-a67bf47cb7)
+- Altri documenti del modulo: [filosofia](../wiki/reference.md#philosophy-7b0270b522), [componenti form](../wiki/reference.md#documenti-condensati-a67bf47cb7)
 
 ## Riferimenti semantici per gli agenti AI (@see)
 

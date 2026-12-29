@@ -14,7 +14,7 @@ qmd: "ADR UI 0002 IDColumn mandatory tables RecordAnchor self-link copyable"
 # ADR — IDColumn obbligatoria su ogni tabella Filament
 
 Storia collegata: [idcolumn-mandatory-filament-tables](../stories/0012-idcolumn-mandatory-filament-tables.story.md). Il percorso storico senza numero è ora il puntatore
-[id-column-mandatory-on-tables](../wiki/reference/raccolta-funzionalita.md#documenti-condensati-a67bf47cb7); il canone è questo file.
+[id-column-mandatory-on-tables](../wiki/reference.md#documenti-condensati-a67bf47cb7); il canone è questo file.
 
 ## Contesto
 
