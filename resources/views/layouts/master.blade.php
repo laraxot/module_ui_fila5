@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <x-cms::head />
+    <x-dynamic-component component="cms::head" />
     <body>
         @yield('content')
-        <x-cms::foot />
+        <x-dynamic-component component="cms::foot" />
     </body>
 </html>
