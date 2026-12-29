@@ -75,6 +75,12 @@ Ordine: 1359, 1361, 1360. Prima i percorsi delle cartelle, poi la logica nuova, 
 
 Rinunce: negli ingressi dei 7 moduli l'elenco delle schermate (resta in `screenshots.json`) e i codici interni delle vecchie prove; il pulsante «Verifica worker» di Job, tolto su `dev` e non ripristinato; lo stile `fi-ta` scritto a mano nella tabella della 1361.
 
+### Dopo l'unione: filtro per gestore
+
+La suite completa ha trovato due pagine (`QualityDashboardPage`, `ReportDeliveriesPage`) che toglievano `CustomerScope` per
+leggere i nomi delle indagini. Non serviva: per il super-admin lo scope non filtra, per gli altri il filtro è quello voluto.
+Le query ora passano dallo scope, invece di aggiungere un'eccezione a `BuildTenantScopeBypassCensusAction::APPROVED`.
+
 ### Confirmation
 
 - `bin/capture-manuals.cjs` fotografa e registra la provenienza; `bin/check-manuals-provenance.py` controlla anche i file minimi.

@@ -58,13 +58,13 @@ chiamanti e con i test, non scelto per posizione nel diff. Esito in una riga per
 | `Actions/Block/GetLocalizedBlockDataAction` | delega al modulo `Cms` la risoluzione dei dati localizzati di un block, se presente | `@see` al contratto, lato vuoto scartato |
 | `Actions/GetUserDataAction` | dati dell'utente autenticato (identita', ruolo, permessi, `profile.extra`) come `Datas\UserData` | descrizione + `@see` al contratto |
 | `Services/{ComponentService,ThemeService}` e `Services/Map/Null{Map,Geocoding}Service` | stub `SUPERSEDED`, zero caller, in `tests/Arch/debt.php` (`services`) | forma Pint (`{}`, `use` dell'adapter), `@see` a [ui-services-support-to-actions](wiki/reference/raccolta-architettura.md#ui-services-support-to-actions-5d36d4e0f0) |
-| `Data/UserData` | **duplicato** di `Datas/UserData`, zero caller | tenuto come `@deprecated`: vedi sotto |
+| `Data/UserData` | **duplicato** di `Datas/UserData`, zero caller | rimosso il 29/12/2026 (#1313): vedi sotto |
 | `Forms/Components/RadioCardSelector` | **duplicato** di `Filament/Forms/Components/RadioCardSelector` (quello importato dai test) | tenuto come `@deprecated`: vedi sotto |
 
 I due duplicati erano gia' stati rimossi dalla story [audit-qualita](./stories/0028-audit-qualita.story.md) e sono
 rientrati dal merge. `Xot/tests/Unit/Architecture/DatasFolderConventionTest` vieta qualunque `*.php` sotto
-`app/Data`, quindi finche' `Data/UserData.php` esiste quel test e' rosso. Cancellarli richiede autorizzazione
-(regola no-delete): fino ad allora restano marcati `@deprecated` con il rimando a questa pagina.
+`app/Data`: `Data/UserData.php`, senza chiamanti, e' stato rimosso il 29/12/2026 su mandato di eliminare le ridondanze
+(#1313). `Forms/Components/RadioCardSelector` resta marcato `@deprecated` con il rimando a questa pagina.
 
 ## Riferimenti
 

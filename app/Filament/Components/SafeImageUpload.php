@@ -14,7 +14,7 @@ use Filament\Forms\Components\FileUpload;
  * Qui la lista dei tipi è esplicita (regola `mimetypes`, controllata sul contenuto del file, e attributo `accept` del browser).
  * Una sola definizione per tutti i moduli: chi aggiunge un upload di immagini usa `make()` o `apply()`.
  *
- * @see Modules/UI/docs/media-upload.md
+ * @see Modules/UI/docs/wiki/reference/raccolta-storie-e-requisiti.md
  */
 final class SafeImageUpload
 {
@@ -24,7 +24,7 @@ final class SafeImageUpload
     /** Dimensione massima predefinita, in kilobyte (5 MB). */
     public const int MAX_SIZE_KB = 5120;
 
-    /** @see Modules/UI/docs/media-upload.md */
+    /** @see Modules/UI/docs/wiki/reference/raccolta-storie-e-requisiti.md */
     public static function make(string $name, int $maxSizeKb = self::MAX_SIZE_KB): FileUpload
     {
         return self::apply(FileUpload::make($name), $maxSizeKb);
@@ -38,7 +38,7 @@ final class SafeImageUpload
      * @param  TUpload  $upload
      * @return TUpload
      *
-     * @see Modules/UI/docs/media-upload.md
+     * @see Modules/UI/docs/wiki/reference/raccolta-storie-e-requisiti.md
      */
     public static function apply(FileUpload $upload, int $maxSizeKb = self::MAX_SIZE_KB): FileUpload
     {
