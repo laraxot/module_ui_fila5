@@ -1,4 +1,5 @@
 ---
+created: 2026-11-30
 title: "INDEX contratti — UI"
 type: index
 module: UI

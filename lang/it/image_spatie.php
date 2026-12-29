@@ -6,15 +6,15 @@ return [
     'fields' => [
         'caption' => [
             'tooltip' => '',
-            'label' => 'caption',
+            'label' => 'Didascalia',
         ],
         'image' => [
             'tooltip' => '',
-            'label' => 'image',
+            'label' => 'Immagine',
         ],
         'img_uuid' => [
             'tooltip' => '',
-            'label' => 'img_uuid',
+            'label' => 'UUID dell\'immagine',
         ],
     ],
     'label' => 'Image Spatie',
@@ -32,13 +32,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Image Spatie',
+            'label' => 'Crea image Spatie',
         ],
         'edit' => [
-            'label' => 'Modifica Image Spatie',
+            'label' => 'Modifica image Spatie',
         ],
         'delete' => [
-            'label' => 'Elimina Image Spatie',
+            'label' => 'Elimina image Spatie',
         ],
     ],
 ];

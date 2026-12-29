@@ -160,7 +160,7 @@ class IconStateColumn extends XotBaseIconColumn
                     $currentState->transitionTo($state, $message);
 
                     Notification::make()
-                        ->title('Status updated to '.$label)
+                        ->title(__('ui::hardcoded_ui.status_updated_to', ['label' => $label]))
                         ->success()
                         ->send();
                 }),

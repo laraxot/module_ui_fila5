@@ -21,7 +21,7 @@ UI è un modulo di base usato da Cms, dai temi e dai pannelli: le sue decisioni 
 Un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale. Non è un diario ne' una spiegazione retroattiva inventata. Una modifica sostanziale crea un nuovo ADR e segna il vecchio `superseded` (con `superseded_by`); le decisioni vanno verificate contro codice e test correnti.
 Il nome del file è `NNNN-argomento-in-kebab-case.md`, senza date (la data sta nella frontmatter): lo impone `Modules/Xot/tests/Unit/Docs/AdrFilenamesAreNumberedTest.php`.
 Eccezioni: `README.md`, `INDEX.md`/`index.md`, `0000-template.md` e i puntatori `status: superseded`.
-Regola canonica: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md); standard condivisi: [Xot ADR](../../../Xot/docs/adr/README.md); template: [0000-template](0000-template.md).
+Regola canonica: [action-behavioral-contract](../../../Xot/docs/adr/rules/action-behavioral-contract.md); standard condivisi: [Xot ADR](../../../Xot/docs/adr/README.md); template: [0000-template](0000-template.md).
 
 ## Formato
 

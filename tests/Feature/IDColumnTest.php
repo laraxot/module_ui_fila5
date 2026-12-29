@@ -15,7 +15,7 @@ describe('IDColumn — identificatore e target di ritorno della riga', function 
         $html = IDColumn::renderAnchor(42)->toHtml();
 
         Assert::assertSame(
-            '<a id="record-42" href="#record-42" class="scroll-mt-24 fi-link text-primary-600 hover:underline" title="#record-42">42</a>',
+            '<a id="record-42" href="#record-42" class="scroll-mt-24 fi-link hover:underline" title="#record-42">42</a>',
             $html,
         );
     });
@@ -24,7 +24,7 @@ describe('IDColumn — identificatore e target di ritorno della riga', function 
         $html = IDColumn::renderAnchor('a&b')->toHtml();
 
         Assert::assertSame(
-            '<a id="record-a&amp;b" href="#record-a&amp;b" class="scroll-mt-24 fi-link text-primary-600 hover:underline" title="#record-a&amp;b">a&amp;b</a>',
+            '<a id="record-a&amp;b" href="#record-a&amp;b" class="scroll-mt-24 fi-link hover:underline" title="#record-a&amp;b">a&amp;b</a>',
             $html,
         );
     });

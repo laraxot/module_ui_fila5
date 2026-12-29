@@ -28,13 +28,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -42,13 +42,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Txt',
+            'label' => 'Crea TXT',
         ],
         'edit' => [
-            'label' => 'Modifica Txt',
+            'label' => 'Modifica TXT',
         ],
         'delete' => [
-            'label' => 'Elimina Txt',
+            'label' => 'Elimina TXT',
         ],
     ],
 ];

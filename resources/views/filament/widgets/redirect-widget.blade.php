@@ -13,7 +13,7 @@ declare(strict_types=1);
     <p><small>{{ __('ui::redirect.widget.destination.label', ['url' => $to]) }}</small></p>
 </div>
 
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
     // Fallback JavaScript redirect
     setTimeout(function() {
         window.location.href = @json($to);

@@ -19,8 +19,9 @@ final class Hero
             TextInput::make('title'),
             RichEditor::make('text'),
             FileUpload::make('background')
-                // ->acceptedFileTypes(['application/pdf'])
-                // ->image()
+                // Solo immagini raster: il file finisce su un disco servito dal web, dove HTML e SVG eseguono script.
+                ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                ->maxSize(5120)
                 // niente ->preserveFilenames(): conservare il nome scelto dal client su un disco servito dal web permette di caricare un .php eseguibile (audit DCP-181, B-1)
                 ->directory('blocks'),
             /*

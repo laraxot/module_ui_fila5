@@ -1,4 +1,5 @@
 ---
+created: 2026-11-23
 title: "Contratto — <Classe>"
 type: contract
 status: proposed
@@ -9,7 +10,7 @@ updated: YYYY-MM-DD
 
 # <operazione> — contratto comportamentale
 
-Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`. Classe: `<FQCN>`. Riferimento nel codice: `@see docs/contracts/<file>.md` e `@contract docs/contracts/<file>.md` nel docblock della classe.
+Regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`. Classe: `<FQCN>`. Riferimento nel codice: `@see docs/contracts/<file>.md` e `@contract docs/contracts/<file>.md` nel docblock della classe.
 
 ## Input
 

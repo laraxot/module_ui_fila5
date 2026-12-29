@@ -12,23 +12,23 @@ tags: [documentation]
 
 ## 🪮 Ponytail audit
 
-- [ponytail-audit-over-engineering.md](./ponytail-audit-over-engineering.md)
+- [ponytail-audit-over-engineering.md](wiki/argomenti/documentazione-e-agenti.md#ponytail-audit-over-engineering-cb9eb677f6)
 - [wiki/concepts/ponytail-audit.md](./wiki/concepts/ponytail-audit.md)
 
 ## 🎯 **Lettura Essenziale**
 1. [README.md](./README.md) - Design System e overview componenti.
-2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Tailwind v4 e Flux UI integration.
-3. [philosophy.md](./philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
+2. [roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4) - Evoluzione 2026: Tailwind v4 e Flux UI integration.
+3. [philosophy.md](wiki/reference/raccolta-conoscenza.md#philosophy-7b0270b522) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
 
 ## 🏗️ **Core Design System**
-- 🎨 **[Layouts & Themes](wiki/reference/raccolta-interfaccia-parte-e.md#layouts-and-themes-a7d38d445a)** - Gestione dei temi per tenant e dark mode.
-- 📐 **[Architecture Rules](./architecture.md)** - Regole per la creazione di nuovi componenti UI.
+- 🎨 **[Layouts & Themes](wiki/reference/raccolta-interfaccia.md#layouts-and-themes-a7d38d445a)** - Gestione dei temi per tenant e dark mode.
+- 📐 **[Architecture Rules](wiki/argomenti/architettura.md#architecture-b82bfe7e81)** - Regole per la creazione di nuovi componenti UI.
 - 🖋️ **[Icon System](icons/icon-system.md)** - Integrazione di Blade Icons e set personalizzati.
 
 ## 🧱 **Componenti & Widget**
 - 🧩 **[Blade Components](wiki/reference/raccolta-interfaccia.md#blade-components-dabea4aab7)** - Libreria di componenti atomici riutilizzabili.
 - ⚡ **[Filament Components](archive/filament-components-usage.md)** - Custom columns, fields e widgets per l'Admin Panel.
-- 📍 **[Location Selector](wiki/reference/raccolta-interfaccia-parte-c.md#filament-components-location-studio-085438e524)** - Componente avanzato per la selezione geografica.
+- 📍 **[Location Selector](wiki/reference/raccolta-interfaccia-parte-f.md#filament-components-location-studio-085438e524)** - Componente avanzato per la selezione geografica.
 - 🏛️ **[Design Comuni FAQ Components](./design-comuni-faq-components.md)** - Componenti UI per pagina FAQ (Accordion, Hero, Breadcrumb, Search) ✅ 90%
 
 ## 🏛️ **Design Comuni Italia - Replication**
@@ -36,7 +36,7 @@ tags: [documentation]
 ### Documentazione UI
 - [FAQ Components](./design-comuni-faq-components.md) - Componenti UI per pagina FAQ
 - [Blocks System](wiki/reference/raccolta-funzionalita.md#blocks-system-5d55128280) - Sistema blocchi universali
-- [Design System](wiki/reference/raccolta-interfaccia-parte-b.md#design-system-151d98ce1e) - Design tokens e pattern
+- [Design System](wiki/reference/raccolta-interfaccia-parte-f.md#design-system-151d98ce1e) - Design tokens e pattern
 
 ### Link Bidirezionali - Tema Sixteen
 - [All Pages Analysis](../../Themes/Sixteen/docs/design-comuni/ALL_PAGES_ANALYSIS.md) - Analisi 54 pagine
@@ -74,10 +74,10 @@ tags: [documentation]
 - 🔬 **[Testing UI](wiki/concepts/testing.md)** - Test di regressione visuale e componenti.
 
 ## 🧹 **Manutenzione**
-- 🗑️ **[Cleanup Plan](./consolidation-plan.md)** - Strategia per ridurre i 280+ file di documentazione.
+- 🗑️ **[Cleanup Plan](wiki/argomenti/prodotto-e-roadmap.md#consolidation-plan-0ba1b7d8e3)** - Strategia per ridurre i 280+ file di documentazione.
 
 ## 📦 **Pacchetti Composer**
-- [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md)
+- [Riferimento completo](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architettura/architecture/composer-packages-full-inventory.md)
 - `owenvoke/blade-fontawesome` - Icone FontAwesome
 
 ## 🔗 **Moduli Correlati**
@@ -91,10 +91,10 @@ tags: [documentation]
 ### Documentazione FAQ
 - [FAQ Components](./design-comuni-faq-components.md) - Componenti UI per pagina FAQ (Accordion, Hero, Breadcrumb, Search)
 - [Blocks System](wiki/reference/raccolta-funzionalita.md#blocks-system-5d55128280) - Sistema blocchi universali
-- [Design System](wiki/reference/raccolta-interfaccia-parte-b.md#design-system-151d98ce1e) - Design tokens e pattern
+- [Design System](wiki/reference/raccolta-interfaccia-parte-f.md#design-system-151d98ce1e) - Design tokens e pattern
 
 ### Link Bidirezionali
-- **Modulo Cms**: [FAQ Page Architecture](../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#design-comuni-faq-ebd24d545b)
+- **Modulo Cms**: [FAQ Page Architecture](../../Cms/docs/wiki/reference/raccolta-interfaccia.md#design-comuni-faq-ebd24d545b)
 - **Tema Sixteen**:
   - [Analisi HTML](../../../Themes/Sixteen/docs/design-comuni/DOMANDE_FREQUENTI_HTML_ANALYSIS.md)
   - [Implementazione](../../../Themes/Sixteen/docs/design-comuni/DOMANDE_FREQUENTI_IMPLEMENTAZIONE.md)

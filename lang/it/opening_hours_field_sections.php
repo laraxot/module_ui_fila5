@@ -13,7 +13,7 @@ return [
             'description' => 'Configura gli orari di apertura per ogni giorno della settimana',
         ],
         'availability_settings' => [
-            'label' => 'Impostazioni Disponibilità',
+            'label' => 'Impostazioni disponibilità',
             'description' => 'Gestisci le tue fasce orarie di disponibilità',
         ],
     ],

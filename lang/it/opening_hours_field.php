@@ -392,18 +392,18 @@ return [
             'description' => 'Configura gli orari di apertura per ogni giorno della settimana',
         ],
         'availability_settings' => [
-            'label' => 'Impostazioni Disponibilità',
+            'label' => 'Impostazioni disponibilità',
             'description' => 'Gestisci le tue fasce orarie di disponibilità',
         ],
     ],
     'actions' => [
         'copy_schedule' => [
-            'label' => 'Copia Orari',
+            'label' => 'Copia orari',
             'success' => 'Orari copiati con successo',
             'error' => 'Errore durante la copia degli orari',
         ],
         'clear_schedule' => [
-            'label' => 'Cancella Orari',
+            'label' => 'Cancella orari',
             'success' => 'Orari cancellati con successo',
             'confirmation' => 'Sei sicuro di voler cancellare tutti gli orari?',
         ],

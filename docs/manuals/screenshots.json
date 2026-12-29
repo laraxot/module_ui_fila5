@@ -1,73 +1,73 @@
 {
+  "module": "UI",
+  "note": "Ogni voce e' una schermata reale: 'captured' lo scrive node bin/capture-manuals.cjs UI, non si compila a mano. {tenant} e' il gestore di prova, {first} il primo record dell'elenco. Dati sintetici; /setting richiede un super-admin.",
   "shots": [
     {
       "name": "login",
       "path": "/ui/admin/login",
+      "caption": "Accesso al pannello UI",
       "auth": false,
-      "fullPage": false,
-      "settleMs": 1500,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
       "captured": {
-        "at": "2026-12-01T11:27:34.251Z",
+        "at": "2026-12-28T10:42:16.416Z",
         "status": 200,
-        "url": "http://trade.local/ui/admin/login",
-        "bytes": 9306,
-        "sha256": "32c02e107e32648f1d6af58df2f0ce2cc06fa519fde90a7b36be206f8b2f9cd5"
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 32968,
+        "sha256": "aac2f25857b39ce1df07a5dc9210aceb893850852c13ff2c44610ffb2fc34501"
       }
     },
     {
       "name": "password-reset-request",
       "path": "/ui/admin/password-reset/request",
+      "caption": "Richiesta di recupero password",
       "auth": false,
-      "fullPage": false,
-      "settleMs": 1500,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
       "captured": {
-        "at": "2026-12-01T11:27:38.962Z",
+        "at": "2026-12-28T10:42:19.088Z",
         "status": 200,
-        "url": "http://trade.local/ui/admin/password-reset/request",
-        "bytes": 8432,
-        "sha256": "d357ed7ee4cb81bd65af1b64881fec47b0c3147a7b67b6730aaf559da5f3a29f"
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 30730,
+        "sha256": "6c1398a8122ee3ddd181efd0e328e321f5e5a3f744feb57af75d2085345559de"
       }
     },
     {
       "name": "dashboard",
       "path": "/ui/admin",
+      "caption": "Dashboard del pannello UI",
       "auth": true,
-      "fullPage": false,
-      "settleMs": 2500,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
       "captured": {
-        "at": "2026-12-01T11:27:46.667Z",
+        "at": "2026-12-28T10:42:24.150Z",
         "status": 200,
-        "url": "http://trade.local/ui/admin",
-        "bytes": 33228,
-        "sha256": "f29ab308b27ee68a91b7c7c7641b4a1a6908cde0e2f5bb450bab7d8288258784"
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 45660,
+        "sha256": "7b0358a4d04be3fab2ec926ea1e1bb52e87a5873162d690bd514d0b2e6f48e4a"
       }
     },
     {
       "name": "setting",
       "path": "/ui/admin/setting",
+      "caption": "Impostazioni del modulo UI",
       "auth": true,
-      "fullPage": false,
-      "settleMs": 1500,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
       "captured": {
-        "at": "2026-12-01T11:27:50.513Z",
+        "at": "2026-12-28T10:42:26.881Z",
         "status": 200,
-        "url": "http://trade.local/ui/admin/setting",
-        "bytes": 16318,
-        "sha256": "6ee5729127998c2f18a68f0f356b3d07df8dd30714fa6b38d31f106f53dfb15c"
-      }
-    },
-    {
-      "name": "test-cluster",
-      "path": "/ui/admin/test",
-      "auth": true,
-      "fullPage": false,
-      "settleMs": 1500,
-      "captured": {
-        "at": "2026-12-01T11:27:55.108Z",
-        "status": 200,
-        "url": "http://trade.local/ui/admin/test",
-        "bytes": 9368,
-        "sha256": "5779d5bb8c394e2d6a2f9c45f66aebab61730e0efd225e2f8ca3cbfe33b348fa"
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 48814,
+        "sha256": "059d6a4b2a865a237b1addab938ddbf8aa32b8e1b1c104bfe92a48e9275f2ec0"
       }
     }
   ]

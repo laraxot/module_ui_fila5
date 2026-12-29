@@ -17,7 +17,10 @@ class Image
     {
         return Block::make($name)
             ->schema([
-                FileUpload::make('image'),
+                // Solo immagini raster: il file finisce su un disco servito dal web, dove HTML e SVG eseguono script.
+                FileUpload::make('image')
+                    ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                    ->maxSize(5120),
                 TextInput::make('url'),
                 Select::make('ratio')
                     ->options(static::getRatios())
@@ -59,9 +62,10 @@ class Image
     public static function getFormSchema(): array
     {
         return [
+            // Solo raster come nel blocco sopra: ->image() accetta anche SVG.
             FileUpload::make('image')
                 ->required()
-                ->image()
+                ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
                 ->maxSize(5120),
             TextInput::make('url')->url()->maxLength(255),
         ];

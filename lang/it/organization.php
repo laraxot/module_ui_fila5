@@ -8,19 +8,19 @@ return [
             'label' => 'x',
         ],
         'name' => [
-            'label' => 'name',
+            'label' => 'Nome',
         ],
         'legal_name' => [
-            'label' => 'legal_name',
+            'label' => 'Ragione sociale',
         ],
         'url' => [
-            'label' => 'url',
+            'label' => 'URL',
         ],
         'email' => [
-            'label' => 'email',
+            'label' => 'Email',
         ],
         'telephone' => [
-            'label' => 'telephone',
+            'label' => 'Telefono',
         ],
         'logo' => [
             'label' => 'logo',

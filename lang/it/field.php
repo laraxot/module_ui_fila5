@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'actions' => [
         'create' => [
-            'label' => 'Crea Campo',
+            'label' => 'Crea campo',
             'tooltip' => 'Crea un nuovo campo',
             'success' => 'Campo creato con successo',
         ],
@@ -42,7 +42,7 @@ return [
             'description' => '',
         ],
         'openFilters' => [
-            'label' => 'Apri Filtri',
+            'label' => 'Apri filtri',
             'tooltip' => 'Apri il pannello dei filtri',
             'helper_text' => '',
             'description' => '',

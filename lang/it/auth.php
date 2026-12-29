@@ -22,11 +22,11 @@ return [
     'profile' => [
         'title' => 'Profilo',
         'settings' => 'Impostazioni',
-        'information' => 'Informazioni Profilo',
-        'update_password' => 'Aggiorna Password',
+        'information' => 'Informazioni profilo',
+        'update_password' => 'Aggiorna password',
         'current_password' => 'Password Attuale',
-        'new_password' => 'Nuova Password',
-        'confirm_password' => 'Conferma Password',
+        'new_password' => 'Nuova password',
+        'confirm_password' => 'Conferma password',
         'save' => 'Salva',
         'update' => 'Aggiorna',
         'services' => 'I miei servizi',
@@ -42,7 +42,7 @@ return [
         ],
     ],
     'user_dropdown' => [
-        'manage_account' => 'Gestione Account',
+        'manage_account' => 'Gestione account',
         'profile' => 'Profilo',
         'settings' => 'Impostazioni',
         'panels' => 'Pannelli',
@@ -54,7 +54,7 @@ return [
     'logout' => [
         'title' => 'Logout',
         'confirm_message' => 'Sei sicuro di voler effettuare il logout?',
-        'confirm_button' => 'Conferma Logout',
+        'confirm_button' => 'Conferma logout',
         'cancel_button' => 'Annulla',
         'success_title' => 'Logout effettuato',
         'success_message' => 'Sei stato disconnesso con successo.',
@@ -85,13 +85,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -99,13 +99,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Auth',
+            'label' => 'Crea auth',
         ],
         'edit' => [
-            'label' => 'Modifica Auth',
+            'label' => 'Modifica auth',
         ],
         'delete' => [
-            'label' => 'Elimina Auth',
+            'label' => 'Elimina auth',
         ],
     ],
 ];

@@ -27,7 +27,8 @@ declare(strict_types=1);
 
         {{-- OBBLIGATORIO in <head> --}}
         @filamentStyles
-        @vite('resources/css/app.css')
+        {{-- Una sola @vite css+js (round7 #1296): niente app.css doppio. --}}
+        @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
 
     <body class="antialiased">
@@ -37,6 +38,5 @@ declare(strict_types=1);
 
         {{-- OBBLIGATORIO a fine <body> --}}
         @filamentScripts
-        @vite('resources/js/app.js')
     </body>
 </html>

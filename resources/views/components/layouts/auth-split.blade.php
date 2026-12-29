@@ -2,7 +2,8 @@
 
 declare(strict_types=1);
 ?>
-<x-layouts.main>
+{{-- titolo, descrizione e canonical della pagina arrivano all'<head> di main (#1315, story 6215) --}}
+<x-layouts.main :title="$title ?? null" :description="$description ?? null" :canonical="$canonical ?? null">
     <div class="min-h-screen flex text-slate-800 dark:text-gray-200 font-sans">
         <!-- Left Side: Branding / Content (Enhanced) -->
         <div class="hidden lg:flex w-5/12 bg-gradient-to-br from-indigo-600 via-purple-600 to-blue-600 flex-col justify-between p-12 relative overflow-hidden text-white">

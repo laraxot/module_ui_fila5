@@ -132,7 +132,8 @@ describe('UI highest-miss coverage', function (): void {
         $dashboard = (new ReflectionClass(Dashboard::class))->newInstanceWithoutConstructor();
         $widgets = (new ReflectionClass($dashboard))->getMethod('getHeaderWidgets');
         $widgets->setAccessible(true);
-        Assert::assertNotEmpty($widgets->invoke($dashboard));
+        // #1315: i widget dimostrativi con numeri inventati non tornano nella dashboard.
+        Assert::assertSame([], $widgets->invoke($dashboard));
 
         $calendar = new UserCalendarWidget;
         $calendar->type = 'master_admin';
@@ -173,7 +174,9 @@ describe('UI highest-miss coverage', function (): void {
         {
             use TableLayoutTrait;
 
-            public function dispatch(mixed ...$params): void {}
+            public function dispatch(mixed ...$params): void
+            {
+            }
         };
         $subject->setTableLayout(TableLayoutEnum::LIST);
         Assert::assertSame(TableLayoutEnum::LIST, $subject->getTableLayout());
@@ -221,7 +224,9 @@ describe('UI highest-miss coverage', function (): void {
         {
             use FilamentTableLayoutTrait;
 
-            public function resetTable(): void {}
+            public function resetTable(): void
+            {
+            }
         };
         $subject->saveLayout(TableLayoutEnum::LIST, 'table');
         Assert::assertSame(TableLayoutEnum::LIST, $subject->getCurrentLayout('table'));

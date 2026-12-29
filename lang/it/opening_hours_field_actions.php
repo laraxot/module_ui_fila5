@@ -9,12 +9,12 @@ declare(strict_types=1);
 return [
     'actions' => [
         'copy_schedule' => [
-            'label' => 'Copia Orari',
+            'label' => 'Copia orari',
             'success' => 'Orari copiati con successo',
             'error' => 'Errore durante la copia degli orari',
         ],
         'clear_schedule' => [
-            'label' => 'Cancella Orari',
+            'label' => 'Cancella orari',
             'success' => 'Orari cancellati con successo',
             'confirmation' => 'Sei sicuro di voler cancellare tutti gli orari?',
         ],

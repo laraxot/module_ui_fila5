@@ -3,44 +3,33 @@ title: "UI · Verifiche"
 type: reference
 qmd: "UI Verifiche indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # UI · Verifiche
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [UI quality gate audit 2026-11-05](#quality-gates-c03dccceab) · `audits/quality-gates.md`
+- [UI quality gate audit](#quality-gates-c03dccceab) · `audits/quality-gates.md`
 - [awstest bugfix undefined variable](#awstest-bugfix-undefined-variable-5a2c1f6419) · `awstest-bugfix-undefined-variable.md`
 - [bugfix awstest undefined variable](#bugfix-awstest-undefined-variable-5bbde6ccbe) · `bugfix-awstest-undefined-variable.md`
-- [Code Quality Improvement Report: UI](#code-quality-improvement-report-60ee276c3c) · `code-quality-improvement-report.md`
-- [Code quality: modulo UI](#code-quality-report-8a6fa1e0a7) · `code-quality-report.md`
+- [Code Quality Improvement Report: UI](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#code-quality-improvement-report-60ee276c3c) · `code-quality-improvement-report.md`
+- [Code quality: modulo UI](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#code-quality-report-8a6fa1e0a7) · `code-quality-report.md`
 - [s3test bugfix null errorcode](#s3test-bugfix-null-errorcode-6a7de3758e) · `s3test-bugfix-null-errorcode.md`
 - [s3test critical errors analysis](#s3test-critical-errors-analysis-77db9cccf0) · `s3test-critical-errors-analysis.md`
 - [s3test method duplication bugfix](#s3test-method-duplication-bugfix-7ca9b6017b) · `s3test-method-duplication-bugfix.md`
 - [s3test](#s3test-6b67e6830f) · `s3test.md`
-- [test conflicts resolution](#test-conflicts-resolution-1a7a6e0259) · `test-conflicts-resolution.md`
+- [Test di Risoluzione Conflitti nel Modulo UI](#test-conflicts-resolution-1a7a6e0259) · `test-conflicts-resolution.md` · stato draft
 - [pest testing guide](#pest-testing-guide-6877150b23) · `testing/pest-testing-guide.md`
 - [testing](#testing-c7f6993de0) · `testing.md`
 - [test](#test-214ac6a25b) · `wiki/_integration/test.md`
 
 <a id="quality-gates-c03dccceab"></a>
 
-## UI quality gate audit 2026-11-05
+## UI quality gate audit
 
 Fonte `audits/quality-gates.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "UI quality gate audit 2026-11-05"
-type: audit
-module: UI
-~~~
-
-</details>
-
-# UI quality gate audit
 
 Conditional tenant-default tests use PHPUnit's supported skip API and remain
 explicit about why the fixture cannot be observed in a tenant-configured run.
@@ -51,22 +40,6 @@ explicit about why the fixture cannot be observed in a tenant-configured run.
 ## awstest bugfix undefined variable
 
 Fonte `awstest-bugfix-undefined-variable.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "awstest bugfix undefined variable"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "awstest bugfix undefined variable"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # AwsTest Bugfix: Undefined Variable e Problemi Strutturali
 
@@ -252,22 +225,6 @@ Per tutti i widget che utilizzano AWS SDK:
 
 Fonte `bugfix-awstest-undefined-variable.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "bugfix awstest undefined variable"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bugfix awstest undefined variable"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Bug Fix: Undefined Variable $results in AWS Test Page
 
 ## Problema Identificato
@@ -404,28 +361,6 @@ Ogni metodo di test implementa:
 ## Code Quality Improvement Report: UI
 
 Fonte `code-quality-improvement-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Code Quality Improvement Report: UI"
-type: report
-tags: [code-quality, phpstan, pest, maintainability]
-module: "UI"
-created: 2026-07-17
-updated: 2026-07-27
-qmd: "code quality baseline PHPStan Pest strict types Laraxot UI git remote"
-story: STORY-001
-# GRAVE: issue/discussion del modulo: mai base_techplanner / base_workorder / mono.
-# Resolve: cd laravel/Modules/UI && git remote -v → laraxot/module_ui_fila5
-issues: []
-discussions: []
-related:
-  - "../../../../docs/stories/STORY-001-code-quality-moduli-temi.md"
-  - "../../../../docs/wiki/memories/module-github-remote-discipline.md"
-~~~
-
-</details>
 
 # Code Quality Improvement Report: UI
 
@@ -693,22 +628,6 @@ Ogni `resolveX()` estratto scende sotto soglia 10 e diventa testabile in isolame
 
 Fonte `s3test-bugfix-null-errorcode.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "s3test bugfix null errorcode"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "s3test bugfix null errorcode"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # S3Test Bugfix: Null ErrorCode Handling
 
 ## Problema Risolto
@@ -846,22 +765,6 @@ AI Assistant
 ## s3test critical errors analysis
 
 Fonte `s3test-critical-errors-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "s3test critical errors analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "s3test critical errors analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # S3Test Critical Errors Analysis
 
@@ -1052,22 +955,6 @@ laravel/Modules/UI/
 ## s3test method duplication bugfix
 
 Fonte `s3test-method-duplication-bugfix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "s3test method duplication bugfix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "s3test method duplication bugfix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # S3Test Bugfix: Duplicazione Metodo debugConfig()
 
@@ -1351,22 +1238,6 @@ curl -I http://127.0.0.1:8000/ui/admin/test/s3-test
 
 Fonte `s3test.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "s3test"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "s3test"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # S3Test Component Documentation
 
 ## Overview
@@ -1491,112 +1362,104 @@ The component has been updated to comply with PHPStan level 9 requirements:
 
 <a id="test-conflicts-resolution-1a7a6e0259"></a>
 
-## test conflicts resolution
+## Test di Risoluzione Conflitti nel Modulo UI
 
-Fonte `test-conflicts-resolution.md`
+Fonte `test-conflicts-resolution.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+# Test di Risoluzione Conflitti nel Modulo UI
 
-~~~yaml
-title: "test conflicts resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "test conflicts resolution"
-issues: []
-discussions: []
-status: draft
-~~~
+## Descrizione
+
+Questo documento descrive i test automatici creati per verificare la corretta risoluzione dei conflitti git nei file del modulo UI.
+
+## Test Implementati
+
+### TableLayoutToggleTest
+
+Il test `TableLayoutToggleTest` verifica che il componente `TableLayoutToggleTableAction` sia stato correttamente risolto e funzioni come previsto:
+
+- `test_table_layout_toggle_action_exists()`: Verifica che la classe e l'interfaccia `HasTableLayout` esistano.
+- `test_table_layout_toggle_action_make()`: Verifica che il metodo `make()` costruisca correttamente l'istanza.
+
+### AddressFieldTest
+
+Il test `AddressFieldTest` verifica che il componente `AddressField` sia stato correttamente risolto e funzioni come previsto:
+
+- `test_address_field_exists()`: Verifica che la classe esista.
+- `test_address_field_make()`: Verifica che il metodo `make()` costruisca correttamente l'istanza.
+- `test_address_field_relationship()`: Verifica che il metodo `relationship()` funzioni correttamente.
+
+## Esecuzione dei Test
+
+Per eseguire i test:
+
+```bash
+cd laravel
+./vendor/bin/pest --filter=TableLayoutToggleTest
+./vendor/bin/pest --filter=AddressFieldTest
+```
+
+## Collegamenti alla Documentazione
+
+- [CONFLITTI_MERGE_RISOLTI.md](conflitti_merge_risolti.md): Documentazione dei conflitti risolti nel modulo UI.
+- [actions/table_layout_toggle.md](actions/table_layout_toggle.md): Documentazione dell'azione TableLayoutToggle.
+- [components.md](raccolta-interfaccia-parte-f.md#components-000ec40866): Documentazione dei componenti UI, incluso AddressField.
+
+## Collegamenti Principali
+
+- [Risoluzione Conflitti Git](../../../../../docs/risoluzione_conflitti_git.md): Documentazione principale sulla risoluzione dei conflitti git.
+- [UI Conflict Links](../../../../../docs/ui_conflict_links.md): Collegamenti ai file di risoluzione dei conflitti nel modulo UI.
+# Test di Risoluzione Conflitti nel Modulo UI
+
+## Descrizione
+
+Questo documento descrive i test automatici creati per verificare la corretta risoluzione dei conflitti git nei file del modulo UI.
+
+## Test Implementati
+
+### TableLayoutToggleTest
+
+Il test `TableLayoutToggleTest` verifica che il componente `TableLayoutToggleTableAction` sia stato correttamente risolto e funzioni come previsto:
+
+- `test_table_layout_toggle_action_exists()`: Verifica che la classe e l'interfaccia `HasTableLayout` esistano.
+- `test_table_layout_toggle_action_make()`: Verifica che il metodo `make()` costruisca correttamente l'istanza.
+
+### AddressFieldTest
+
+Il test `AddressFieldTest` verifica che il componente `AddressField` sia stato correttamente risolto e funzioni come previsto:
+
+- `test_address_field_exists()`: Verifica che la classe esista.
+- `test_address_field_make()`: Verifica che il metodo `make()` costruisca correttamente l'istanza.
+- `test_address_field_relationship()`: Verifica che il metodo `relationship()` funzioni correttamente.
+
+## Esecuzione dei Test
+
+Per eseguire i test:
+
+```bash
+cd laravel
+./vendor/bin/pest --filter=TableLayoutToggleTest
+./vendor/bin/pest --filter=AddressFieldTest
+```
+
+## Collegamenti alla Documentazione
+
+- [CONFLITTI_MERGE_RISOLTI.md](conflitti_merge_risolti.md): Documentazione dei conflitti risolti nel modulo UI.
+- [actions/table_layout_toggle.md](actions/table_layout_toggle.md): Documentazione dell'azione TableLayoutToggle.
+- [components.md](raccolta-interfaccia-parte-f.md#components-000ec40866): Documentazione dei componenti UI, incluso AddressField.
+
+## Collegamenti Principali
+
+- [Risoluzione Conflitti Git](../../../../../docs/risoluzione_conflitti_git.md): Documentazione principale sulla risoluzione dei conflitti git.
+- [UI Conflict Links](../../../../../docs/ui_conflict_links.md): Collegamenti ai file di risoluzione dei conflitti nel modulo UI.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+- [actions/table-layout-toggle-2.md](../../actions/table-layout-toggle-2.md): Documentazione dell'azione TableLayoutToggle.
+~~~~~~
 
 </details>
-
-# Test di Risoluzione Conflitti nel Modulo UI
-
-## Descrizione
-
-Questo documento descrive i test automatici creati per verificare la corretta risoluzione dei conflitti git nei file del modulo UI.
-
-## Test Implementati
-
-### TableLayoutToggleTest
-
-Il test `TableLayoutToggleTest` verifica che il componente `TableLayoutToggleTableAction` sia stato correttamente risolto e funzioni come previsto:
-
-- `test_table_layout_toggle_action_exists()`: Verifica che la classe e l'interfaccia `HasTableLayout` esistano.
-- `test_table_layout_toggle_action_make()`: Verifica che il metodo `make()` costruisca correttamente l'istanza.
-
-### AddressFieldTest
-
-Il test `AddressFieldTest` verifica che il componente `AddressField` sia stato correttamente risolto e funzioni come previsto:
-
-- `test_address_field_exists()`: Verifica che la classe esista.
-- `test_address_field_make()`: Verifica che il metodo `make()` costruisca correttamente l'istanza.
-- `test_address_field_relationship()`: Verifica che il metodo `relationship()` funzioni correttamente.
-
-## Esecuzione dei Test
-
-Per eseguire i test:
-
-```bash
-cd laravel
-./vendor/bin/pest --filter=TableLayoutToggleTest
-./vendor/bin/pest --filter=AddressFieldTest
-```
-
-## Collegamenti alla Documentazione
-
-- [CONFLITTI_MERGE_RISOLTI.md](conflitti_merge_risolti.md): Documentazione dei conflitti risolti nel modulo UI.
-- [actions/table_layout_toggle.md](actions/table_layout_toggle.md): Documentazione dell'azione TableLayoutToggle.
-- [components.md](raccolta-interfaccia-parte-b.md#components-000ec40866): Documentazione dei componenti UI, incluso AddressField.
-
-## Collegamenti Principali
-
-- [Risoluzione Conflitti Git](../../../../../docs/risoluzione_conflitti_git.md): Documentazione principale sulla risoluzione dei conflitti git.
-- [UI Conflict Links](../../../../../docs/ui_conflict_links.md): Collegamenti ai file di risoluzione dei conflitti nel modulo UI.
-# Test di Risoluzione Conflitti nel Modulo UI
-
-## Descrizione
-
-Questo documento descrive i test automatici creati per verificare la corretta risoluzione dei conflitti git nei file del modulo UI.
-
-## Test Implementati
-
-### TableLayoutToggleTest
-
-Il test `TableLayoutToggleTest` verifica che il componente `TableLayoutToggleTableAction` sia stato correttamente risolto e funzioni come previsto:
-
-- `test_table_layout_toggle_action_exists()`: Verifica che la classe e l'interfaccia `HasTableLayout` esistano.
-- `test_table_layout_toggle_action_make()`: Verifica che il metodo `make()` costruisca correttamente l'istanza.
-
-### AddressFieldTest
-
-Il test `AddressFieldTest` verifica che il componente `AddressField` sia stato correttamente risolto e funzioni come previsto:
-
-- `test_address_field_exists()`: Verifica che la classe esista.
-- `test_address_field_make()`: Verifica che il metodo `make()` costruisca correttamente l'istanza.
-- `test_address_field_relationship()`: Verifica che il metodo `relationship()` funzioni correttamente.
-
-## Esecuzione dei Test
-
-Per eseguire i test:
-
-```bash
-cd laravel
-./vendor/bin/pest --filter=TableLayoutToggleTest
-./vendor/bin/pest --filter=AddressFieldTest
-```
-
-## Collegamenti alla Documentazione
-
-- [CONFLITTI_MERGE_RISOLTI.md](conflitti_merge_risolti.md): Documentazione dei conflitti risolti nel modulo UI.
-- [actions/table_layout_toggle.md](actions/table_layout_toggle.md): Documentazione dell'azione TableLayoutToggle.
-- [components.md](raccolta-interfaccia-parte-b.md#components-000ec40866): Documentazione dei componenti UI, incluso AddressField.
-
-## Collegamenti Principali
-
-- [Risoluzione Conflitti Git](../../../../../docs/risoluzione_conflitti_git.md): Documentazione principale sulla risoluzione dei conflitti git.
-- [UI Conflict Links](../../../../../docs/ui_conflict_links.md): Collegamenti ai file di risoluzione dei conflitti nel modulo UI.
 
 
 <a id="pest-testing-guide-6877150b23"></a>
@@ -1604,22 +1467,6 @@ cd laravel
 ## pest testing guide
 
 Fonte `testing/pest-testing-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "pest testing guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "pest testing guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Pest Testing Guide - UI Module
 
@@ -1953,7 +1800,7 @@ Based on existing UI module tests:
 
 ### **Module Documentation**
 - [UI Module README](../README.md)
-- [Component Architecture](raccolta-interfaccia-parte-b.md#components-000ec40866)
+- [Component Architecture](raccolta-interfaccia-parte-f.md#components-000ec40866)
 - [Theme System](../themes.md)
 
 ### **Testing Resources**
@@ -1981,22 +1828,6 @@ Based on existing UI module tests:
 ## testing
 
 Fonte `testing.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "testing"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "testing"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Testing Documentation
 
@@ -2263,7 +2094,7 @@ protected function createApplication()
 
 - [Testing Setup Guide](../../../docs/testing-setup.md)
 - [Testing Best Practices](../../../docs/testing-best-practices.md)
-- [Troubleshooting Guide](../../../docs/troubleshooting.md)
+- [Troubleshooting Guide](../argomenti/errori-risolti.md#troubleshooting-9f50835d85)
 
 ## Testing Examples
 
@@ -2366,5 +2197,3 @@ Remember: Good tests are the foundation of reliable software development.
 ## test
 
 Fonte `wiki/_integration/test.md`
-
-

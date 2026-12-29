@@ -59,13 +59,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -73,13 +73,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Datepicker',
+            'label' => 'Crea datepicker',
         ],
         'edit' => [
-            'label' => 'Modifica Datepicker',
+            'label' => 'Modifica datepicker',
         ],
         'delete' => [
-            'label' => 'Elimina Datepicker',
+            'label' => 'Elimina datepicker',
         ],
     ],
     'messages' => [

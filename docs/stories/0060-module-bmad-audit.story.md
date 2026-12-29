@@ -1,4 +1,5 @@
 ---
+created: 2026-11-16
 document_type: story
 title: "Module BMAD audit — UI"
 status: review
@@ -21,7 +22,7 @@ qmd: "story BMAD audit modulo UI inventario gate"
 ## Riferimenti
 
 - audit
-- [piano](../piano-miglioramento.md)
+- [piano](../../piano-miglioramento.md)
 - ECC
 
 ## Esito
@@ -45,7 +46,7 @@ Rendere verificabile lo stato di UI: vocabolario visivo condiviso (componenti, w
 
 - [x] Inventario source-first misurato (2026-11-16).
 - [x] Audit approfondito con finding P0/P1/P2 e path: [audits/ui-audit.md](../wiki/reference/raccolta-funzionalita.md#documenti-condensati-a67bf47cb7).
-- [x] Pack: audit, decision-log, epics, brainstorming, ECC, [piano](../piano-miglioramento.md).
+- [x] Pack: audit, decision-log, epics, brainstorming, ECC, [piano](../../piano-miglioramento.md).
 - [x] PHPStan `Modules/UI`: 0 errori.
 - [ ] Pest modulo eseguito su DB `*_test` raggiungibile (oggi: skip documentato).
 - [ ] Finding P1 chiusi con regressione Pest.

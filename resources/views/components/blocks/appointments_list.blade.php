@@ -80,7 +80,7 @@ declare(strict_types=1);
                         @if($appointment->status === 'confirmed')
                             <button type="button" 
                                     class="text-sm font-medium text-red-600 hover:text-red-800"
-                                    onclick="confirmCancel({{ $appointment->id }})">
+                                    data-confirm-cancel="{{ $appointment->id }}">
                                 {{ __('ui::blocks_appointments.list.cancella.label') }}
                             </button>
                         @endif
@@ -115,7 +115,14 @@ declare(strict_types=1);
 </div>
 
 @push('scripts')
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
+document.addEventListener('click', function (event) {
+    const button = event.target.closest('[data-confirm-cancel]');
+    if (button) {
+        confirmCancel(button.dataset.confirmCancel);
+    }
+});
+
 function confirmCancel(appointmentId) {
     if (confirm('Are you sure you want to cancel this appointment?')) {
         // Implementa la logica di cancellazione

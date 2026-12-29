@@ -18,6 +18,7 @@ return [
             'description' => '',
         ],
         'view' => [
+            'label' => 'Vorlage',
             'tooltip' => '',
         ],
     ],

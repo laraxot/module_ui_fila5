@@ -23,7 +23,7 @@ class OrderColumn extends XotBaseTextColumn
             ->color('gray')
             ->sortable()
             ->toggleable(isToggledHiddenByDefault: true)
-            ->tooltip('Position in list — drag to reorder')
+            ->tooltip(__('ui::hardcoded_ui.position_drag_reorder'))
             ->alignment('center');
     }
 }

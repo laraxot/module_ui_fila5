@@ -60,7 +60,7 @@ return [
             'tooltip' => 'Azioni per la gestione form',
         ],
         'sendEmail' => [
-            'label' => 'Invia Email',
+            'label' => 'Invia email',
             'tooltip' => 'Invia email di test',
         ],
         'runAllTests' => [

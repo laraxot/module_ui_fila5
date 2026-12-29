@@ -52,8 +52,8 @@ senza logica di dominio. Il branding e i temi restano nell'app ospite.
 
 - [Indice della documentazione](docs/index.md)
 - [Manuale utente](docs/manuals/manuale-utente.md)
-- [ADR — decisioni architetturali](docs/adr)
-- [Contratti delle Action](docs/contracts)
+- [ADR — decisioni architetturali](../../../docs/architettura/adr)
+- [Contratti delle Action](../../../docs/architettura/contracts)
 - [Profilo GitHub del repository](.github/README.md)
 - [Changelog](CHANGELOG.md)
 

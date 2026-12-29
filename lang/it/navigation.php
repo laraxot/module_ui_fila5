@@ -6,7 +6,7 @@ return [
     'navigation' => [
         'label' => 'Navigazione',
         'plural_label' => 'Navigazioni',
-        'group' => 'Gestione Contenuti',
+        'group' => 'Gestione contenuti',
         'icon' => 'heroicon-o-rectangle-stack',
         'sort' => 1,
     ],
@@ -37,17 +37,17 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Navigazione',
+            'label' => 'Crea navigazione',
             'success' => 'Navigazione creata con successo',
             'failure' => 'Errore nella creazione della navigazione',
         ],
         'edit' => [
-            'label' => 'Modifica Navigazione',
+            'label' => 'Modifica navigazione',
             'success' => 'Navigazione aggiornata con successo',
             'failure' => 'Errore nell\'aggiornamento della navigazione',
         ],
         'delete' => [
-            'label' => 'Elimina Navigazione',
+            'label' => 'Elimina navigazione',
             'success' => 'Navigazione eliminata con successo',
             'failure' => 'Errore nell\'eliminazione della navigazione',
             'confirm' => 'Sei sicuro di voler eliminare questa navigazione?',

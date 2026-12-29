@@ -10,7 +10,7 @@ return [
     ],
     'fields' => [
         'attachment' => [
-            'label' => 'File di Test',
+            'label' => 'File di test',
             'placeholder' => 'Carica un file per testare S3',
             'helper_text' => 'Il file verrà caricato su S3 per testare la configurazione',
             'tooltip' => '',
@@ -82,12 +82,12 @@ return [
     ],
     'notifications' => [
         's3_connection_tested' => 'Connessione S3 Testata',
-        's3_permissions_tested' => 'Permessi S3 Testati',
+        's3_permissions_tested' => 'Permessi S3 testati',
         'cloudfront_tested' => 'CloudFront Testato',
         'credentials_tested' => 'Credenziali AWS Testate',
         'bucket_policy_tested' => 'Policy Bucket Testata',
         'file_operations_tested' => 'Operazioni File Testate',
-        'config_debugged' => 'Configurazione Debuggata',
+        'config_debugged' => 'Configurazione debuggata',
         'results_cleared' => 'Risultati Cancellati',
         'all_tests_completed' => 'Tutti i Test Completati',
         'email_sent_successfully' => 'Email Inviata con Successo',

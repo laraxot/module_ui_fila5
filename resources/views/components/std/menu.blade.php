@@ -10,7 +10,7 @@ declare(strict_types=1);
             <li>
                 <a
                     href="{{ $item['url'] }}"
-                    @if ($item['type'] === 'external') target="_blank" @endif
+                    @if ($item['type'] === 'external') target="_blank" rel="noopener noreferrer" @endif
                 >
                     {{ $item['title'] }}
                 </a>

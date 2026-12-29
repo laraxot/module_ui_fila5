@@ -19,7 +19,7 @@ return [
         ],
         'view' => [
             'tooltip' => '',
-            'label' => 'view',
+            'label' => 'Modello',
         ],
     ],
     'label' => 'Title',
@@ -37,13 +37,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Title',
+            'label' => 'Crea title',
         ],
         'edit' => [
-            'label' => 'Modifica Title',
+            'label' => 'Modifica title',
         ],
         'delete' => [
-            'label' => 'Elimina Title',
+            'label' => 'Elimina title',
         ],
     ],
 ];

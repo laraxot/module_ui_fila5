@@ -60,13 +60,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Group',
+            'label' => 'Crea group',
         ],
         'edit' => [
-            'label' => 'Modifica Group',
+            'label' => 'Modifica group',
         ],
         'delete' => [
-            'label' => 'Elimina Group',
+            'label' => 'Elimina group',
         ],
         'save' => [
             'label' => 'Salva',

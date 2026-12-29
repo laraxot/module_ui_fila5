@@ -53,7 +53,7 @@ declare(strict_types=1);
                         'ring-1 ring-gray-200 dark:ring-gray-700 hover:ring-gray-300 dark:hover:ring-gray-600': selectedStudioId != {{ $studio->id }}
                     }"
                     class="bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-6 cursor-pointer transition-all duration-200 hover:shadow-md"
-                    @click="selectStudio({{ $studio->id }}, '{{ addslashes($studio->name) }}')"
+                    role="radio" tabindex="0" :aria-checked="selectedStudioId == {{ $studio->id }}" @click="selectStudio({{ $studio->id }}, '{{ addslashes($studio->name) }}')" @keydown.enter.prevent="selectStudio({{ $studio->id }}, \'{{ addslashes($studio->name) }}\')" @keydown.space.prevent="selectStudio({{ $studio->id }}, \'{{ addslashes($studio->name) }}\')"
                 >
                     {{-- Header studio --}}
                     <div class="flex items-start justify-between mb-4">

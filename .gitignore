@@ -362,3 +362,6 @@ docs/graphify/
 /public/img/screenshots/
 
 docs/graphify/graphify-out/
+
+# Lock del modulo: build riproducibile da pulito (story 6224)
+!package-lock.json

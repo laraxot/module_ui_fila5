@@ -6,7 +6,7 @@ return [
     'fields' => [
         'img_uuid' => [
             'tooltip' => '',
-            'label' => 'img_uuid',
+            'label' => 'UUID dell\'immagine',
         ],
         'video' => [
             'tooltip' => '',
@@ -14,7 +14,7 @@ return [
         ],
         'caption' => [
             'tooltip' => '',
-            'label' => 'caption',
+            'label' => 'Didascalia',
         ],
     ],
     'label' => 'Video Spatie',
@@ -32,13 +32,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Video Spatie',
+            'label' => 'Crea video Spatie',
         ],
         'edit' => [
-            'label' => 'Modifica Video Spatie',
+            'label' => 'Modifica video Spatie',
         ],
         'delete' => [
-            'label' => 'Elimina Video Spatie',
+            'label' => 'Elimina video Spatie',
         ],
     ],
 ];

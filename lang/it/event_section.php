@@ -5,37 +5,37 @@ declare(strict_types=1);
 return [
     'fields' => [
         'name' => [
-            'label' => 'name',
+            'label' => 'Nome',
         ],
         'description' => [
-            'label' => 'description',
+            'label' => 'Descrizione',
         ],
         'start_date' => [
-            'label' => 'start_date',
+            'label' => 'Data di inizio',
         ],
         'end_date' => [
-            'label' => 'end_date',
+            'label' => 'Data di fine',
         ],
         'event_status' => [
-            'label' => 'event_status',
+            'label' => 'Stato dell\'evento',
         ],
         'event_attendance_mode' => [
-            'label' => 'event_attendance_mode',
+            'label' => 'Modalità di partecipazione',
         ],
         'location' => [
-            'label' => 'location',
+            'label' => 'Luogo',
         ],
         'organizer' => [
-            'label' => 'organizer',
+            'label' => 'Organizzatore',
         ],
         'performer' => [
-            'label' => 'performer',
+            'label' => 'Artista',
         ],
         'image' => [
-            'label' => 'image',
+            'label' => 'Immagine',
         ],
         'url' => [
-            'label' => 'url',
+            'label' => 'URL',
         ],
     ],
 ];

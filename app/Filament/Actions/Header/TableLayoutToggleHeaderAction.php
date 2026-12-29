@@ -20,7 +20,7 @@ class TableLayoutToggleHeaderAction extends XotBaseAction
     {
         parent::setUp();
         $this->translateLabel()
-            ->color('secondary')
+            ->color('gray')
             // ->label(trans('ui::'.static::getDefaultName().'.label'))
             // ->tooltip(trans('setting::database_connection.actions.database-backup.tooltip'))
             // ->icon(trans('setting::database_connection.actions.database-backup.icon'))

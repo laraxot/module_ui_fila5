@@ -58,7 +58,7 @@ declare(strict_types=1);
     </div>
 </div>
 
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
     // Auto-hide after scroll (optional)
     let lastScrollTop = 0;
     window.addEventListener('scroll', function() {

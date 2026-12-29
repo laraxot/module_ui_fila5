@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\UI\Providers;
 
+use Illuminate\View\Compilers\BladeCompiler;
 use Modules\Xot\Actions\Module\GetModulePathByGeneratorAction;
 use Modules\Xot\Providers\XotBaseServiceProvider;
 
@@ -25,6 +26,26 @@ class UIServiceProvider extends XotBaseServiceProvider
     protected string $module_dir = __DIR__;
 
     protected string $module_ns = __NAMESPACE__;
+
+    #[\Override]
+    public function register(): void
+    {
+        parent::register();
+
+        /*
+         * Ogni modulo registra le sue viste in components/ come componenti anonimi senza prefisso, al boot e
+         * in ordine alfabetico: per un nome presente in piu' moduli vince il primo. Cosi' il layouts/app di
+         * Chart (lo scheletro d'esempio di Filament) oscurava quello di UI, e privacy, cookie policy e reset
+         * password uscivano senza header, titolo, descrizione e canonical (#1315, story 6215). UI e' il design system: il suo percorso si registra qui, prima di ogni boot.
+         * Niente cancellazioni negli altri moduli: sono superfici condivise (ADR Quaeris 0249).
+         */
+        $this->callAfterResolving('blade.compiler', static function (BladeCompiler $blade): void {
+            $path = \dirname(__DIR__, 2).'/resources/views/components';
+            if (is_dir($path)) {
+                $blade->anonymousComponentPath($path);
+            }
+        });
+    }
 
     public function getComponentViewPath(): string
     {

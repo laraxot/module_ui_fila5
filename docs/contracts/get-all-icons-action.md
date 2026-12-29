@@ -12,7 +12,7 @@ qmd: "GetAllIconsAction icone blade-icons set svg reflection sets IconPicker Svg
 
 # GetAllIconsAction
 
-Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`. Sorgente: `app/Actions/Icon/GetAllIconsAction.php`.
+Regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`. Sorgente: `app/Actions/Icon/GetAllIconsAction.php`.
 Elenca tutte le icone SVG dei set registrati in `blade-ui-kit/blade-icons`, leggendo il filesystem. Chiamanti: `Filament/Forms/Components/IconPicker.php:23` (menu dei set e delle icone)
 e `Modules/Media/app/Actions/Image/SvgExistsAction.php:36` (esiste un SVG con questo nome?). Solo lettura.
 

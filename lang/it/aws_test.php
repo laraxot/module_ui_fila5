@@ -25,13 +25,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -39,13 +39,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Aws Test',
+            'label' => 'Crea AWS test',
         ],
         'edit' => [
-            'label' => 'Modifica Aws Test',
+            'label' => 'Modifica AWS test',
         ],
         'delete' => [
-            'label' => 'Elimina Aws Test',
+            'label' => 'Elimina AWS test',
         ],
     ],
 ];

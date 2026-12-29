@@ -3,2211 +3,81 @@ title: "UI · Storie e requisiti parte a"
 type: reference
 qmd: "UI Storie e requisiti parte a indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # UI · Storie e requisiti parte a
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [Architecture: UI widget](#livewire-widget-architecture-e6c9bc4da1) · `bmad/livewire-widget-architecture.md`
-- [Brainstorming: dark mode HTTP](#livewire-widget-brainstorming-c8b308bfea) · `bmad/livewire-widget-brainstorming.md`
-- [Conversione Livewire → widget: UI](#livewire-widget-conversion-0245a07aa2) · `bmad/livewire-widget-conversion.md`
-- [Decision log: UI Livewire](#livewire-widget-decision-log-ffde0d1b90) · `bmad/livewire-widget-decision-log.md`
-- [Epics: UI Livewire](#livewire-widget-epics-84ca95e082) · `bmad/livewire-widget-epics.md`
-- [PRD: Livewire UI → widget](#livewire-widget-prd-33d155a459) · `bmad/livewire-widget-prd.md`
-- [Product brief: ritiro Livewire UI](#livewire-widget-product-brief-c720f95d37) · `bmad/livewire-widget-product-brief.md`
-- [Project context: widget UI](#livewire-widget-project-context-17f32edc3e) · `bmad/livewire-widget-project-context.md`
-- [Tech spec: UI ritiro HTTP](#livewire-widget-tech-spec-ad798516f2) · `bmad/livewire-widget-tech-spec.md`
-- [UX: dark mode](#livewire-widget-ux-66994ff207) · `bmad/livewire-widget-ux.md`
-- [UI Module: Philosophy, Purpose, and Design Principles](#philosophy-6a565ca156) · `bmad/philosophy.md`
-- [Piano di completamento — UI](#completion-plan-9f2d1a600b) · `bmad/plans/completion-plan.md`
-- [Project context: UI](#project-context-ea3f0ed968) · `bmad/project-context.md`
-- [UI: scopo del modulo e come raggiungerlo meglio](#purpose-700e645eb4) · `bmad/purpose.md`
-- [UI: BMAD Quick Reference](#quick-reference-82a7904bc7) · `bmad/quick-reference.md`
-- [UI: English presentation](#readme-en-c8f47ad8ea) · `bmad/readme-en.md`
-- [Documentation](#readme-e634f2eee1) · `bmad/readme.md`
-- [UI: BMAD Setup Guide](#setup-guide-44acebc671) · `bmad/setup-guide.md`
-- [status](#status-bce3bf3dd4) · `bmad/status.md`
-- [Fix PHPStan Level 10 Errors in UI Module](#1-4-phpstan-ui-fixes-story-56bf594f2b) · `bmad/stories/1.4-phpstan-ui-fixes.story.md`
-- [UI: swarm cluster3 PHPStan 2026-10-06](#cluster3-phpstan-swarm-story-f82f6de784) · `bmad/stories/cluster3-phpstan-swarm.story.md`
-- [Continuazione domani](#continuazione-domani-story-a15f0d5614) · `bmad/stories/continuazione-domani.story.md`
-- [Story: trait.unused EnsuresUiDatabaseSchema (delete)](#ensures-ui-database-schema-trait-unused-story-32780ea1ff) · `bmad/stories/ensures-ui-database-schema-trait-unused.story.md`
-- [Story: bonifica marker merge residui modulo UI](#git-status-fleet-merge-markers-ui-story-cae60eea7f) · `bmad/stories/git-status-fleet-merge-markers-ui.story.md`
+- [UI — baseline BMAD e analisi completa](#0037-module-bmad-audit-2-story-2b3ba26235) · `stories/0037-module-bmad-audit-2.story.md`
+- [Fix PHPStan Level 10 Errors in UI Module](#0038-phpstan-ui-fixes-story-a06c20085e) · `stories/0038-phpstan-ui-fixes.story.md`
+- [UI: risoluzione dei marker del merge HEAD vs laraxot/dev (commit e7e667b11)](#19-ui-merge-conflict-resolution-story-a7c080ac3f) · `stories/19.UI-merge-conflict-resolution.story.md`
+- [Niente testi fissi nelle Blade del modulo UI (multilingua it/en/de/es)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#blade-i18n-no-hardcoded-text-story-b5a327b667) · `stories/blade-i18n-no-hardcoded-text.story.md`
+- [Cookiebar visual audit and accessibility compliance](#cookiebar-visual-audit-story-087f2f3ec4) · `stories/cookiebar-visual-audit.story.md`
+- [Riordino della docs del modulo UI](#docs-organization-ui-story-0d093498ca) · `stories/docs-organization-ui.story.md`
+- [UI: studio del modulo e riordino degli ingressi docs](#docs-ui-studio-e-ingressi-story-9d1056730c) · `stories/docs-ui-studio-e-ingressi.story.md`
+- [Componenti riusabili per card contenuti](#inbound-content-cards-story-9dcc25a253) · `stories/inbound-content-cards.story.md`
+- [STORY  PHPStan zero errori: modulo UI](#phpstan-zero-errors-ui-story-085825b5c4) · `stories/phpstan-zero-errors-ui.story.md`
+- [Via le traduzioni segnaposto dai file di lingua](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#placeholder-translations-cleanup-story-b8b56ad661) · `stories/placeholder-translations-cleanup.story.md`
+- [Fix PSR-4 namespace, duplicate fixture and dead test enum in UI](#psr-4-naming-and-dead-code-story-bac30a8140) · `stories/psr-4-naming-and-dead-code.story.md`
+- [STORY  Services -  Actions nel modulo UI (residui riapparsi)](#services-to-actions-ui-story-06e4a1e8bb) · `stories/services-to-actions-ui.story.md`
+- [UI: contratto Filament, ritiro del Toast Livewire e copie risorte](#ui-filament-contract-and-livewire-retire-story-50e0ceb728) · `stories/ui-filament-contract-and-livewire-retire.story.md`
+- [UI Module BMAD Setup](#ui-module-bmad-setup-story-57ebaa11f3) · `stories/ui-module-bmad-setup.story.md`
 
-<a id="livewire-widget-architecture-e6c9bc4da1"></a>
+<a id="0037-module-bmad-audit-2-story-2b3ba26235"></a>
 
-## Architecture: UI widget
+## UI — baseline BMAD e analisi completa
 
-Fonte `bmad/livewire-widget-architecture.md`
+Fonte `stories/0037-module-bmad-audit-2.story.md`
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Architecture: UI widget"
-type: architecture
+document_type: story
+id: UI/module-bmad-audit-20260928
+title: "UI — baseline BMAD e analisi completa"
+status: ready-for-dev
 module: UI
-related:
-  - ./livewire-inventory.md
-  - ./livewire-widget-prd.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "architecture ui ui"
+epic: module-governance
+priority: P1
+created: 2026-09-28
+updated: 2026-12-16
+references:
+  - ../architecture/module-boundary.md
+  - ../brainstorming/module-opportunities.md
+  - ../epics/module-roadmap.md
+qmd: "bmad audit story baseline analisi completa"
 ~~~
 
 </details>
 
-# Architecture UI
+# Story — UI: baseline BMAD
 
-```
-Tema Blade DarkModeSwitcher → DarkModeSwitcherWidget
-Http/Livewire/DarkModeSwitcher → delete
-Toast HTTP → resta: montato in components/layouts/main.blade.php:28 (+ User main.blade.php:49), non è orfano
-Livewire/Components/Map/InteractiveMap → orfano: fuori Http/Livewire (non auto-registrato), zero montaggi, deps Geo\Services assenti
-filament/widgets/group|row → già FQCN
-```
+Come manutentore del modulo UI, voglio una baseline BMAD verificabile, così da poter pianificare lavoro senza confondere ipotesi, WIP e comportamento osservato.
 
-ADR: gemello esistente batte classe nuova (stesso di User SocialLogin).
+## Acceptance criteria
 
-**Correzione 2026-09-21:** la riga "Toast HTTP → delete (orfano)" era sbagliata. `Toast` è montato con `<livewire:toast />` in `Modules/UI/resources/views/components/layouts/main.blade.php:28`, layout radice ereditato da tutti i layout front-office del modulo e da pagine fuori modulo. Dettaglio e citazioni complete: [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195).
+- [ ] Confermare API pubblica e confini con riferimenti a codice reale.
+- [ ] Inventariare i flussi critici e collegarli a test Pest.
+- [ ] Misurare PHPStan/Pest nel contesto stabile del modulo.
+- [ ] Registrare dipendenze, rischi e decisioni nel modulo.
+- [ ] Aggiornare lo stato reale in `docs/sprint-status.yaml`.
 
+## Task
 
-<a id="livewire-widget-brainstorming-c8b308bfea"></a>
+- [ ] Revisione architettura.
+- [ ] Brainstorming con stakeholder.
+- [ ] Decomposizione epic in story più piccole.
+- [ ] Quality gate e second-brain write-back.
 
-## Brainstorming: dark mode HTTP
 
-Fonte `bmad/livewire-widget-brainstorming.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Brainstorming: dark mode HTTP"
-type: brainstorming
-module: UI
-related:
-  - ./livewire-inventory.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "brainstorming ui"
-~~~
-
-</details>
-
-# Brainstorming
-
-Scartato: terzo switcher; convertire Toast in widget dashboard (non è KPI); convertire `InteractiveMap` in widget panel (è contenuto FO, non chrome: e oggi non è nemmeno registrato/montato, vedi [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195)).
-
-
-<a id="livewire-widget-conversion-0245a07aa2"></a>
-
-## Conversione Livewire → widget: UI
-
-Fonte `bmad/livewire-widget-conversion.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Conversione Livewire → widget: UI"
-type: pointer
-module: UI
-status: superseded-stale
-related:
-  - ./livewire-inventory.md
-  - ./livewire-widget-prd.md
-  - ../../Xot/docs/bmad/livewire-widget-project-context.md
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "ui   canone (non l’analisi 2026-08-25) ui"
-~~~
-
-</details>
-
-# UI: canone (non l’analisi 2026-08-25)
-
-SSoT: [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195).
-
-**Scartato** (file maiuscolo precedente):
-
-- creare `ThemeToggleWidget`: esiste già `DarkModeSwitcherWidget`
-- creare `ToastNotificationWidget`: toast panel = Filament Notifications / `@livewire('notifications')`
-- “UI non ha widget Filament”: falso: 14 widget sotto `Filament/Widgets`
-- Epic 10 / story 10.1–10.2 UI: numerazione User; UI è **12.1 ritiro HTTP**
-
-Verdetto: ritiro gemelli HTTP, non nuovi widget. `Toast` resta (montato nel layout radice). `InteractiveMap` (sotto `app/Livewire`, non `Http/Livewire`) è orfano e fuori scope widget: vedi inventario.
-
-
-<a id="livewire-widget-decision-log-ffde0d1b90"></a>
-
-## Decision log: UI Livewire
-
-Fonte `bmad/livewire-widget-decision-log.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Decision log: UI Livewire"
-type: decision-log
-module: UI
-related:
-  - ./livewire-inventory.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "decision log ui"
-~~~
-
-</details>
-
-# Decision log
-
-## [2026-09-21] Ritiro, non rewrite
-
-DarkModeSwitcherWidget è SSoT. HTTP `DarkModeSwitcher` esce. Docs only.
-
-## [2026-09-21] Toast non è orfano: rimosso dallo scope del ritiro
-
-Diversi documenti satelliti (architecture, tech-spec, epics, product-brief) e la storia 12.1 includevano `Toast` fra le classi da ritirare, basandosi su un grep che verificava solo il nome della vista (`ui::livewire.toast`) e non il tag di montaggio. Verifica ripetuta con `grep -rn "<livewire:toast" --include="*.blade.php" .`: `Toast` è montato in `Modules/UI/resources/views/components/layouts/main.blade.php:28`, layout radice del front-office del modulo, ereditato da `guest`/`marketing`/`auth-split`/`app` e da pagine Folio/altri moduli: più un secondo mount in `Modules/User/resources/views/components/layouts/main.blade.php:49`. Non è candidabile a widget (non è chrome di un panel Filament) e non va ritirato (romperebbe le notifiche toast del front-office). Tutti i documenti citati sono stati corretti per riflettere questo; la SSoT resta [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195).
-
-## [2026-09-21] InteractiveMap classificata: orfano, Cluster C, fuori campagna
-
-`Modules/UI/app/Livewire/Components/Map/InteractiveMap.php` non era coperta dall'inventario perché sta sotto `app/Livewire`, non `Http/Livewire`: quindi non viene auto-registrata da `RegisterLivewireComponentsAction`. Verifica repo-wide: zero montaggi, nessun `Livewire::component`, dipendenze `Modules\Geo\Services\{MapService,GeocodingService}` inesistenti (story 7.15). Esclusa dalla campagna widget; eventuale rimozione è pulizia dead-code separata.
-
-
-<a id="livewire-widget-epics-84ca95e082"></a>
-
-## Epics: UI Livewire
-
-Fonte `bmad/livewire-widget-epics.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Epics: UI Livewire"
-type: epics
-module: UI
-related:
-  - ../stories/12.1.retire-ui-http-livewire.story.md
-  - ./livewire-inventory.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "epic 12: http/livewire ui vuoto ui"
-~~~
-
-</details>
-
-# Epic 12: Http/Livewire UI vuoto
-
-| ID | Intent | Status |
-|----|--------|--------|
-| 12.1 | Ritiro DarkModeSwitcher HTTP (Toast verificato non orfano, escluso: vedi [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195)) | done |
-
-Fuori epic: `Livewire/Components/Map/InteractiveMap`: orfano/non registrato, escluso dalla campagna widget (inventario, Cluster C).
-
-
-<a id="livewire-widget-prd-33d155a459"></a>
-
-## PRD: Livewire UI → widget
-
-Fonte `bmad/livewire-widget-prd.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PRD: Livewire UI → widget"
-type: prd
-module: UI
-related:
-  - ./livewire-inventory.md
-  - ./livewire-widget-architecture.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "prd ui ui"
-~~~
-
-</details>
-
-# PRD UI
-
-### FR-UI-001 [MUST] HTTP DarkMode assente; widget + Blade wrapper restano.
-### FR-UI-002 [MUST] HTTP Toast assente se nessun chiamante.: condizione verificata **falsa**: chiamanti reali in `UI layouts/main.blade.php:28` e `User layouts/main.blade.php:49`; il requisito non si applica, Toast resta.
-### FR-UI-003 [MUST] Nessun widget nuovo. Nessun `->widgets()` per dark mode chrome se `$isDiscovered` già gestito.
-### FR-UI-004 [MUST] `InteractiveMap` non diventa widget: contenuto non-chrome, non registrato/montato, deps Geo assenti ([livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195)).
-
-Out: implementare in questa sessione; toccare Filament native dark mode panel.
-
-
-<a id="livewire-widget-product-brief-c720f95d37"></a>
-
-## Product brief: ritiro Livewire UI
-
-Fonte `bmad/livewire-widget-product-brief.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Product brief: ritiro Livewire UI"
-type: product-brief
-module: UI
-related:
-  - ./livewire-inventory.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "brief ui"
-~~~
-
-</details>
-
-# Brief
-
-Un solo switcher tema: `DarkModeSwitcherWidget`. HTTP `DarkModeSwitcher` esce. `Toast` **non** è orfano (montato in `components/layouts/main.blade.php:28` + `User layouts/main.blade.php:49`, chrome del front-office) e resta fuori da questa campagna. `InteractiveMap` (`app/Livewire/Components/Map`) è orfano e fuori scope: nessun widget mappa. Vedi [livewire-inventory.md](raccolta-storie-e-requisiti.md#livewire-inventory-2296922195). Metrica corretta: `app/Http/Livewire` contiene solo `Toast.php` dopo il ritiro, non è vuoto.
-
-
-<a id="livewire-widget-project-context-17f32edc3e"></a>
-
-## Project context: widget UI
-
-Fonte `bmad/livewire-widget-project-context.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Project context: widget UI"
-type: constitution
-module: UI
-related:
-  - ./livewire-inventory.md
-  - ../../Xot/docs/bmad/livewire-widget-project-context.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "context ui ui"
-~~~
-
-</details>
-
-# Context UI
-
-UI è design system. Il chrome (dark mode) nel panel/tema passa dal **widget**, non da un secondo Livewire HTTP. Toast HTTP non è il canale notifiche Filament ma è infrastruttura di layout FO (resta). `InteractiveMap` è un componente di contenuto sperimentale fuori `Http/Livewire`: non registrato, non montato, dipendenze Geo assenti: fuori dalla campagna widget.
-
-
-<a id="livewire-widget-tech-spec-ad798516f2"></a>
-
-## Tech spec: UI ritiro HTTP
-
-Fonte `bmad/livewire-widget-tech-spec.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Tech spec: UI ritiro HTTP"
-type: tech-spec
-module: UI
-related:
-  - ./livewire-inventory.md
-  - ./livewire-widget-prd.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "tech spec ui ui"
-~~~
-
-</details>
-
-# Tech spec UI
-
-Grep prima del delete: `DarkModeSwitcher` HTTP vs Widget vs View Component. Tenere Widget + View\Components. Delete `app/Http/Livewire/DarkModeSwitcher.php` e vista `livewire/dark-mode/switcher`. Aggiornare `UiGapCloser100Test` al widget.
-
-Toast: la condizione originale era "grep `ui::livewire.toast`; se solo self, delete classe+vista". Quel grep cercava solo il nome della vista, non il tag di montaggio. Ripetuto correttamente con `grep -rn "<livewire:toast" --include="*.blade.php" .`, il risultato non è "solo self": `Modules/UI/resources/views/components/layouts/main.blade.php:28` e `Modules/User/resources/views/components/layouts/main.blade.php:49` montano `<livewire:toast />`. La condizione di cancellazione non si verifica: **non cancellare** `Toast`, resta in scope.
-
-`InteractiveMap`: fuori da `Http/Livewire` → non auto-registrato (`XotBaseServiceProvider.php:143-144` scansiona solo `Http/Livewire`); grep `InteractiveMap|interactive-map` → zero hit fuori da self/vista/meta; `Modules/Geo/app/Services` non esiste (deps `MapService`/`GeocodingService` mancanti). Escluso; non creare widget mappa.
-
-Non toccare `phpstan.neon`.
-
-
-<a id="livewire-widget-ux-66994ff207"></a>
-
-## UX: dark mode
-
-Fonte `bmad/livewire-widget-ux.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "UX: dark mode"
-type: ux-design
-module: UI
-related:
-  - ./livewire-inventory.md
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "ux ui"
-~~~
-
-</details>
-
-# UX
-
-Nessun cambio visivo: il wrapper Blade tema resta. L’utente non deve vedere due toggle. `InteractiveMap` non è presente in nessuna interfaccia viva (zero montaggi): nessun impatto UX.
-
-
-<a id="philosophy-6a565ca156"></a>
-
-## UI Module: Philosophy, Purpose, and Design Principles
-
-Fonte `bmad/philosophy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "UI Module: Philosophy, Purpose, and Design Principles"
-description: "Filosofia, regole e principi di design del modulo UI"
-updated: 2026-09-24
-type: note
-status: draft
-tags: [docs, ui, bmad]
-qmd: "ui module: philosophy, purpose, and design principles ui"
-~~~
-
-</details>
-
-# UI Module: Philosophy, Purpose, and Design Principles
-
-**Date:** December 23, 2025
-
-## 🎯 Purpose and Core Responsibilities
-
-The `UI` module is the dedicated component responsible for managing and standardizing the application's User Interface (UI) elements, components, and overall presentation logic. Its core purpose is to provide a consistent, reusable, and efficient foundation for frontend development across all other modules. Given the minimalist nature of its `ServiceProvider`, the module is designed to:
-
-1.  **Modular UI Component Discovery:** Serve as the central mechanism for discovering and registering modular Blade components, Livewire components, and other UI-related assets that can be reused throughout the application. The `getComponentViewPath()` method, leveraging `GetModulePathByGeneratorAction`, is key to this.
-2.  **Encapsulation of UI Logic:** Act as the dedicated container for all common UI patterns, styles, scripts, and interactive elements, enforcing a clear separation of concerns for the presentation layer.
-3.  **Module Registration:** Register itself with the application, allowing its UI resources (views, components, assets) to be discovered and integrated into the overall system.
-4.  **Leverage `Xot` Base Functionality:** By extending `XotBaseServiceProvider`, it implicitly inherits and utilizes the foundational bootstrapping, configuration, and architectural patterns provided by the `Xot` module, ensuring consistency and adherence to the project's modular structure.
-
-## 💡 Philosophy & Zen (Guiding Principles)
-
-The `UI` module, while concise in its service provider, embodies several key design principles:
-
-*   **Component-Driven UI Development:** The module's philosophy strongly advocates for a component-driven approach to UI development. It aims to make individual UI elements (like buttons, forms, navigation items) reusable, easily discoverable, and independently manageable, fostering consistency and accelerating frontend development.
-*   **Separation of Concerns for the Presentation Layer:** It strictly enforces the principle of separating UI-related concerns from business logic. This makes the UI layer more independent, easier to manage, test, and evolve without impacting the application's core functionalities.
-*   **Architectural Conformity and Consistency (`Xot` Alignment):** The module's adherence to `XotBaseServiceProvider` signifies its commitment to the project's overarching modular architecture. It operates in harmony with other modules, benefiting from `Xot`'s established patterns without needing to redefine them.
-*   **"Politics" (UI Standardization and Governance):** The "politics" of this module revolve around establishing and enforcing UI standardization across the entire application. It dictates the patterns for creating, organizing, and consuming reusable UI components, thereby ensuring a consistent and predictable user experience and streamlining frontend governance.
-*   **"Religion" (User Experience as the Ultimate Priority):** The "religion" here is a fundamental belief in the paramount importance of a consistent, intuitive, and aesthetically pleasing user experience. The module is built on the principle that a well-structured and thoughtfully designed UI is key to user satisfaction, adoption, and long-term retention.
-*   **"Zen" (Harmonious and Predictable User Interface):** The "zen" of the `UI` module is to provide a harmonious, predictable, and delightful user interface. It aims for a state where users can effortlessly interact with the application, finding familiarity and ease of use in every interaction. For developers, it fosters a calm environment where new features can be built confidently using a consistent set of UI components, creating an intuitive and visually appealing digital environment.
-
-## 🤝 Business Logic (Supporting Role - User Experience & Branding)
-
-The `UI` module's business logic is primarily supportive, focusing on **enhancing the application's user experience and presentation**. It significantly aids the core business by:
-
-*   **Brand Consistency:** Ensuring a unified and consistent look and feel across the entire application, which is crucial for reinforcing brand identity and recognition.
-*   **Development Efficiency and Speed:** Providing a library of reusable UI components and established patterns that accelerate frontend development, reduce duplication, and decrease time-to-market for new features and updates.
-*   **Improved User Adoption and Retention:** A well-designed, intuitive, and consistent UI contributes significantly to user satisfaction, leading to higher adoption rates, increased engagement, and better user retention.
-*   **Accessibility Foundation:** By standardizing UI components and design patterns, it provides a solid foundation for building accessible interfaces that cater to a wider range of users.
-
-Thus, the `UI` module is a fundamental enabler of a high-quality user experience, translating the application's functionalities into an engaging and effective visual form.
-
-## 🤖 Integration with Model Context Protocol (MCP)
-
-The `UI` module, as the guardian of the application's user interface, can significantly benefit from integration with Model Context Protocol (MCP) servers. MCPs offer enhanced capabilities for inspecting, managing, and debugging UI components and assets, aligning perfectly with `UI`'s philosophy of component-driven development and harmonious user interfaces.
-
-### Alignment with `UI`'s Philosophy:
-
-*   **Component-Driven UI Development:** MCPs provide tools to inspect and validate UI component registrations, view paths, and associated assets. Filesystem MCP is crucial for verifying the physical presence and structure of Blade components and their styles/scripts.
-*   **Separation of Concerns for the Presentation Layer:** By providing intelligent access to UI resources, MCPs can help ensure that UI logic remains distinct from business logic, promoting cleaner code and easier maintenance.
-*   **Developer Experience (DX) Enhancement:** For frontend developers, quickly inspecting loaded UI components, debugging Livewire interactions, or validating asset loading via Laravel Boost or Filesystem MCP can significantly accelerate development and debugging cycles. Playwright/Puppeteer MCPs are invaluable for visual regression testing and UI automation.
-*   **"Zen" (Harmonious and Predictable User Interface):** MCPs contribute to this zen by making UI component management more transparent, verifiable, and manageable, leading to a calmer and more confident development and operational environment for the user interface.
-
-### Key MCPs for `UI`'s Operations:
-
-1.  **Laravel Boost (MCP)**: Invaluable for inspecting loaded Blade components, Livewire components, and their associated data. It can help debug interactive UI elements and ensure correct data binding.
-2.  **Filesystem (MCP)**: Essential for navigating UI component directories, inspecting Blade files, CSS, JavaScript assets, and verifying path resolution.
-3.  **Memory (MCP)**: Can store and retrieve best practices for UI component design, common frontend pitfalls, and architectural decisions related to UI frameworks, enhancing knowledge transfer and consistency.
-4.  **Git (MCP)**: Aids in reviewing changes to UI components, styles, scripts, or layout files, ensuring visual consistency and adherence to design systems.
-5.  **Playwright/Puppeteer (MCP)**: Crucial for end-to-end testing of UI components, visual regression testing, and verifying responsiveness across different devices and browsers, directly supporting a high-quality user experience.
-
-By leveraging these MCPs, the `UI` module can ensure its critical role in delivering an engaging and effective user interface is more efficient, verifiable, and transparent, ultimately contributing to a superior user experience.
-# UI Module: Design System & Components
-
-> **Reusable Form/Table Components**: Filament-integrated, consistent styling, multi-module usage.
-
----
-
-## Zen
-
-**"Component library is DRY. No copy-paste UI logic."**
-
-UI is not a domain; it's a toolkit for all modules.
-
----
-
-## Quick
-
-### Models (4)
-- **Category**: Component/asset taxonomy
-- **Collection**: Grouped components
-- **FieldOption**: Enum-like picker (for form/table dropdowns)
-
-### Components (26 total)
-
-**Forms (15)**
-- AddressField, Children, EnumSelect, RangeInput, SectionCollapsible, TagsInput, etc.
-
-**Tables (11)**
-- AddressColumn, DummyActionsColumn, GroupColumn, KeyValueColumn, SlugColumn, etc.
-
-### Pattern
-```
-Module needs form field for address
-  ↓
-Import UI.AddressField
-  ↓
-Use in Filament::form()
-  ↓
-Automatic i18n, validation, styling
-```
-
-### Traits (1)
-- **TableLayoutTrait**: Grid/list layout switching
-
----
-
-## Integration
-
-- **Every module** uses UI components
-- **Filament** abstraction layer
-- **Styling** centralized (Tailwind, dark mode)
-
----
-
-## Best/Bad
-
-✓ Component reusability (no duplication)
-✓ Consistent UX across modules
-✓ Type-safe prop passing
-❌ Custom form fields (use UI components)
-
----
-
-## Parity: Forms ↔ Tables
-
-**Rule**: For each form component, there exists a table column counterpart.
-- `AddressField` ↔ `AddressColumn`
-- `EnumSelect` ↔ `EnumColumn`
-
-Tracked in: `docs/form-column-parity.md`
-
----
-
-## Roadmap
-
-- Component documentation (Storybook-like)
-- Dark mode variants
-- Accessibility audit (WCAG AA)
-- Responsive breakpoint testing
-
----
-
-```
-┌──────────────────────────┐
-│ UI (Design System)       │
-├──────────────────────────┤
-│ Purpose: Component lib   │
-│ Models: 4                │
-│ Forms: 15                │
-│ Tables: 11               │
-│ Status: Stable           │
-│ Reverse Deps: All        │
-└──────────────────────────┘
-```
-
----
-
-- **Generated**: 2026-09-06
-
-
----
-
-## Regole operative (migrate da `PHILOSOPHY.md` in root, 2026-09-24)
-
-> Questo blocco stava nella root del modulo, dove sono ammessi solo README,
-> CHANGELOG, LICENSE, AGENTS e CLAUDE. Il contenuto non era duplicato qui
-> dentro, quindi è stato accodato invece che cancellato: va integrato nelle
-> sezioni sopra. Titoli declassati di un livello.
-
-
-Reusable components, design system, and patterns for Filament, Folio, and Volt across all 47 modules.
-
-### First Principle
-
-> **One component library, infinite uses. Filament for admin, Folio+Volt for public, DRY everywhere.**
-
-UI components are shared, not reinvented per module. Patterns are consistent. Base classes from Xot are extended, not bypassed.
-
-### The Rules
-
-#### 1. Xot-First Components, Never Filament Direct
-
-All UI components extend Xot base classes:
-```php
-// Resources
-class MyResource extends XotBaseResource { }
-
-// Widgets
-class MyWidget extends XotBaseChartWidget { }
-
-// Pages
-class MyPage extends XotBasePage { }
-```
-
-**Never** import Filament classes directly into resources.
-
-**Why:** Filament upgrades change in one place (Xot). Direct Filament usage locks module to Filament version.
-
-#### 2. Folio + Volt for Public Sites, Filament for Admin
-
-- **Public pages**: `resources/views/pages/` (Folio routes), Volt components for interactivity
-- **Admin**: Filament resources, pages, widgets in `Modules/{Mod}/app/Filament/`
-
-No controllers in public routes. No direct `routes/web.php` entries for Folio pages.
-
-**Why:** Folio is file-based and scales with page count. Filament is declarative and scales with resource count. Clean separation.
-
-#### 3. Theme-Aware Styling, Not Hard-Coded Colors
-
-Components read from `config()` or theme files:
-```blade
-<div class="bg-{{ config('app.theme.primary') }}">
-```
-
-**Never** hardcode Tailwind color classes.
-
-**Why:** Multi-tenant apps have different brands. Light/dark mode switching requires theme abstraction.
-
-#### 4. Reusable Components Over Repetition
-
-Before writing a component:
-1. Check `Modules/UI/app/Filament/Components/`
-2. Check sibling modules for similar patterns
-3. Extract to UI if it's used in 2+ places
-
-**Why:** Three similar components = unmaintainable. Extract early.
-
-#### 5. i18n for Every Label
-
-All labels come from translation files:
-```php
-->label(trans('ui::button.save'))
-->options(trans('ui::enum.status.*'))
-```
-
-**Never** hardcode English text in components.
-
-**Why:** Folio sites serve global audiences. Label extraction is expensive if embedded.
-
-#### 6. Blade Components as Fragments, Volt as Stateful
-
-- **Blade**: Simple markup (buttons, badges, cards): no state
-- **Volt**: Complex interactivity (forms, searches, filters): stateful
-
-```blade
-<!-- Simple: Blade component -->
-<x-ui::button>Save</x-ui::button>
-
-<!-- Complex: Volt component -->
-<livewire:search-products />
-```
-
-**Why:** Volt adds request overhead. Blade components are fast. Use the right tool.
-
-#### 7. PHPStan L10 + Strict TypeScript
-
-All components are type-checked:
-- PHP: no `any`, no mixed types
-- Blade: no undefined variables
-- Volt: no loose property definitions
-
-**Why:** Typos in component props = silent failures. Type safety catches them.
-
-### The Zen of UI
-
-> **See once, reuse forever. Update once, everywhere changes.**
-
-- One button style = everywhere uses it
-- One input pattern = all forms consistent
-- One widget design = dashboard stays coherent
-- Filament version updates = one file changes (Xot)
-- Theme changes = config swap, no code changes
-
-### Breaking the Rules
-
-If you think a rule is wrong:
-1. **Document the exception** in your module's README
-2. **Extract if repeated**: don't duplicate components
-3. **Never hardcode colors or text**: always use config/i18n
-4. **Never use Filament directly**: extend Xot base
-5. **Notify UI maintainers** if a pattern should be core
-
-### See Also
-
-- [architecture.md](raccolta-storie-e-requisiti.md#architecture-93fb08bfac): component organization and Filament patterns
-- [testing.md](./testing.md): component testing strategies
-- `filament-patterns.md` (non ancora scritto): Filament resource best practices
-- `folio-volt-integration.md` (non ancora scritto): Folio+Volt workflow
-- `theme-system.md` (non ancora scritto): multi-tenant theming
-- `i18n-in-components.md` (non ancora scritto): translation integration
-
-
-<a id="completion-plan-9f2d1a600b"></a>
-
-## Piano di completamento — UI
-
-Fonte `bmad/plans/completion-plan.md`
-
-# Piano di completamento — UI
-
-## Scopo
-Fornire componenti, layout e primitive condivise per interfacce Filament e frontoffice coerenti e accessibili.
-
-## Piano BMAD
-
-1. Mappare componenti, contratti di rendering, icone, form, tabelle, layout e temi consumatori.
-2. Uniformare API Filament supportate, stati vuoti, accessibilità e traduzioni senza creare wrapper inutili.
-3. Verificare `live()`/reattività, rendering icone e compatibilità con i pannelli.
-4. Verificare `SettingPage` e configurazione UI solo dove esiste una decisione reale.
-5. Chiudere PHPStan, test Livewire/Filament, lint e audit visuale mirato.
-
-## Criteri di accettazione
-I componenti sono riusabili, tipizzati, accessibili e non impongono assunzioni di dominio ai moduli consumatori.
-
-
-<a id="project-context-ea3f0ed968"></a>
-
-## Project context: UI
-
-Fonte `bmad/project-context.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Project context: UI"
-type: constitution
-module: UI
-track: quick-flow
-status: active
-created: 2026-10-16
-updated: 2026-10-16
-tags: [bmad, constitution, ui]
-qmd: "project context ui costituzione"
-related:
-  - ../bmad-planning.md
-  - ../bmad-brainstorming.md
-  - ./filament-blueprint.md
-~~~
-
-</details>
-
-# Costituzione: UI
-
-Fornire un vocabolario UI accessibile condiviso invece di fork per-modulo.
-
-## Utenti
-
-theme author, module developer
-
-## Vincoli
-
-1. Docs solo in questo owner (`docs/`), mai `bmad-output/`.
-2. Actions + XotBase Filament; mai Controllers.
-3. Non assorbire scope degli owner collegati (vedi Out nel planning).
-
-## Artefatti
-
-- [bmad-planning.md](../bmad-planning.md)
-- [bmad-brainstorming.md](raccolta-storie-e-requisiti-parte-b.md#bmad-brainstorming-e796c49dcf)
-- [filament-blueprint.md](../../bmad/filament-blueprint.md)
-
-
-<a id="purpose-700e645eb4"></a>
-
-## UI: scopo del modulo e come raggiungerlo meglio
-
-Fonte `bmad/purpose.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "UI: scopo del modulo e come raggiungerlo meglio"
-type: concept
-status: active
-created: 2026-09-02
-tags: [ui, purpose, design-system, componenti, accessibilita, blade]
-qmd: "ui scopo modulo design system componenti blade widget accessibilita agid coerenza visiva"
-updated: 2026-09-02
-issues:
-  # DA CREARE: `gh` non autenticato: mai numeri inventati.
-  # gh issue create --repo provtv/module_ui_fila5 --title "<argomento del file>"
-  - "https://github.com/provtv/module_ui_fila5/issues/"
-discussions:
-  # DA CREARE: vedi sopra.
-  - "https://github.com/provtv/module_ui_fila5/discussions/"
-~~~
-
-</details>
-
-# UI: perche' esiste
-
-## Lo scopo in una frase
-
-**UI e' il vocabolario visivo condiviso: fa si' che la stessa cosa abbia lo stesso
-aspetto e lo stesso comportamento in tutti i moduli, senza che nessuno debba
-ricordarselo.**
-
-## L'evidenza
-
-- **Zero Resource, 11 Widget, 107 file PHP.** Non ha dominio: e' composto di pezzi che
-  altri usano.
-- 779 documenti in `docs/`: e' il quarto modulo per volume documentale. Sproporzionato
-  rispetto al codice, e il segnale che qui si e' discusso molto.
-
-## Perche' un modulo separato, e non "componenti nel tema"
-
-Il tema decide **come appare** questo progetto. UI decide **cosa esiste** come mattone.
-La distinzione conta:
-
-- Un componente in UI e' riusabile in un altro progetto dell'ecosistema.
-- Un componente nel tema e' legato a questo progetto.
-
-Se un pezzo generico finisce nel tema, il progetto successivo lo riscrive. Se un pezzo
-specifico finisce in UI, lo importa chi non lo vuole. **Il confine e' la riusabilita',
-non la comodita' del momento.**
-
-## Il criterio per estrarre un componente
-
-Regola gia' fissata nel progetto e da tenere ferma: **si estrae solo dopo aver misurato
-la duplicazione** (`grep -rl`), mai in previsione. Un componente creato per un solo
-consumatore e' un'astrazione senza evidenza, e va mantenuta comunque.
-
-Corollario verificato: una `Section` estratta senza heading di default **perde il
-titolo** rispetto all'inline: regressione muta, nessun errore.
-
-## Come raggiungerlo **meglio**
-
-### 1. L'accessibilita' e' un requisito di legge, non una rifinitura
-
-Un portale di pubblica amministrazione italiana e' soggetto agli obblighi di
-accessibilita'. Se l'accessibilita' non e' nei componenti, va rifatta in ogni pagina -
-cioe' non si fa.
-
-**Azione:** ogni componente dichiara nel proprio doc il comportamento con tastiera, i
-ruoli ARIA e il contrasto. E un test automatico di contrasto sui token di colore. E'
-il contributo piu' alto che questo modulo puo' dare al progetto.
-
-### 2. Serve una vetrina, non solo la documentazione
-
-779 documenti e nessun posto dove **vedere** i componenti. Chi deve scegliere apre il
-codice, non trova, e ne scrive uno nuovo: e' cosi' che nasce la duplicazione che il
-modulo dovrebbe evitare.
-
-**Azione:** una pagina catalogo (anche una Folio protetta) che renda ogni componente
-nei suoi stati: normale, con errore, disabilitato, vuoto, in caricamento.
-
-### 3. Gli stati "brutti" vanno progettati una volta per tutte
-
-Vuoto, errore, caricamento, permesso negato: sono gli stati che ogni modulo reinventa
-peggio.
-
-**Azione:** un componente per ciascuno, e la regola che nessuna schermata li scriva a
-mano. La qualita' percepita di un gestionale si misura li', non sul caso felice.
-
-### 4. La parita' Forms ↔ Tables vale anche qui
-
-La regola nata in Ptv: a ogni componente di form corrisponde una colonna che mostra lo
-stesso concetto: e' una regola di **vocabolario**, e il vocabolario e' questo modulo.
-
-**Azione:** dove UI offre un componente di input per un concetto ricorrente, offrire
-anche la colonna corrispondente.
-
-### 5. La documentazione va ridotta per essere usata
-
-Come Xot, Notify e Activity: un `index.md` a una schermata, un canonico per argomento.
-
-## Confini: cosa **non** appartiene a UI
-
-- Il **tema** e le scelte cromatiche di questo progetto: `Themes/`.
-- Qualunque **regola di dominio**. Un componente che sa cos'e' una scheda non e' un
-  componente di UI: e' un componente di Ptv.
-- Le **classi base Filament**: Xot.
-
-## Collegamenti
-
-- `laravel/Modules/Ptv/docs/form-column-parity.md`: la parita' come regola
-- `docs/wiki/rules/filament-form-components-vocabulary.md`: quando estrarre
-- `./architecture.md`: architettura tecnica del modulo (componenti, Filament, Blocks)
-
-
-<a id="quick-reference-82a7904bc7"></a>
-
-## UI: BMAD Quick Reference
-
-Fonte `bmad/quick-reference.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "UI: BMAD Quick Reference"
-description: "Comandi rapidi BMAD per il modulo UI"
-module: "UI"
-alias: "ui"
-documentation_date: "2026-05-27"
-bmad_version: "6.2.0"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "ui   bmad quick reference ui"
-~~~
-
-</details>
-
-# UI: BMAD Quick Reference
-
-## Comandi Rapidi
-
-### Workflow UI
-
-```bash
-# Phase 1
-bmad-domain-research      # Studio design system
-bmad-technical-research   # Valutazione stack
-
-# Phase 2
-bmad-create-prd           # PRD design system
-bmad-create-ux-design    # UX componenti
-
-# Phase 3
-bmad-create-architecture  # Architettura design system
-bmad-create-epics-and-stories  # Epic componenti
-
-# Phase 4
-bmad-sprint-planning     # Sprint planning
-bmad-dev-story           # Implementazione
-bmad-code-review         # Review
-```
-
-### Agenti per UI
-
-| Agente | Skill | Scopo |
-|--------|-------|-------|
-| Sally (ux) | `skill: "bmad-agent-ux-designer"` | design system |
-| Amelia (dev) | `skill: "bmad-agent-dev"` | implementazione |
-| Quinn (qa) | `skill: "bmad-agent-qa"` | test accessibilità |
-
-## Vedi Anche
-
-- [setup-guide](raccolta-storie-e-requisiti-parte-a.md#setup-guide-44acebc671)
-
----
-
-*UI · BMAD Quick Reference · data 2026-05-27*
-
-
-<a id="readme-en-c8f47ad8ea"></a>
-
-## UI: English presentation
-
-Fonte `bmad/readme-en.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-bmad_status: active
-scope: ui-docs
-updated: 2026-10-06
-title: "UI: English presentation"
-type: note
-status: draft
-tags: [docs, ui, bmad]
-qmd: "ui   english presentation ui"
-~~~
-
-</details>
-
-# 🎨 UI: English presentation
-
-[![Domain-UI](https://img.shields.io/badge/Domain-UI%20Kit-7B1FA2.svg)](#)
-[![Laravel 12](https://img.shields.io/badge/Laravel-12-red.svg)](https://laravel.com/)
-[![Laravel 13](https://img.shields.io/badge/Laravel-12-red.svg)](https://laravel.com/)
-[![Filament 5](https://img.shields.io/badge/Filament-5-ffab00.svg)](https://filamentphp.com/)
-[![PHP 8.4+](https://img.shields.io/badge/PHP-8.4+-777BB4.svg)](https://php.net/)
-[![PHPStan Level 10](https://img.shields.io/badge/PHPStan-Level%2010-brightgreen.svg)](https://phpstan.org/)
-[![PSR-12](https://img.shields.io/badge/Code-PSR--12-blue.svg)](https://www.php-fig.org/psr/psr-12/)
-[![Strict Types](https://img.shields.io/badge/PHP-strict__types-1-informational.svg)](#)
-[![Laraxot Modules](https://img.shields.io/badge/Architecture-Modular-purple.svg)](#)
-[![FixCity Platform](https://img.shields.io/badge/Platform-FixCity-008758.svg)](#)
-[![<nome progetto> Platform](https://img.shields.io/badge/Platform-<nome progetto>-008758.svg)](#)
-[![Current Platform](https://img.shields.io/badge/Platform-progetto corrente-008758.svg)](#)
-
-> **Components that don't reinvent the wheel.** Shared design system across modules and theme.
-
----
-
-## Why it exists
-
-Visual consistency and DRY across Blade/Livewire/Filament.
-
-## Superpowers
-
-- Reusable component library
-- Documented tokens and patterns
-- Tailwind/DaisyUI integration
-- Filament custom components
-
-## Certifications
-
-| Certification | Status |
-|---------------|--------|
-| PHPStan level 10 | Project target |
-| `declare(strict_types=1)` | On new PHP code |
-| Filament 5 + XotBase | Enterprise admin |
-| PHPUnit / Pest tests | Module suite |
-| Wiki documentation | `docs/` folder |
-
-## Join the team
-
-**Consistent UI** = strong public-sector brand.
-
-Frontoffice stack: **Tailwind · Alpine · Lit · DaisyUI · Flowbite · Filament v5**: see [STORY-133](../../../../../docs/stories/STORY-133-frontend-stack-religion-tailwind-alpine-lit.md).
-
----
-
-## Documentation
-
-| Language | Link |
-|----------|------|
-| 🇮🇹 Presentation | [../README.md](../../README.md) |
-| 🇬🇧 Business card | This file |
-| 📚 Technical wiki | [./](../../bmad) |
-
----
-
-**Module** `ui` · **Laraxot** · **FixCity Platform** · PHPStan 10 · Filament 5
-**Module** `ui` · **Laraxot** · **<nome progetto> Platform** · PHPStan 10 · Filament 5
-**Module** `ui` · **Laraxot** · **Current Platform** · PHPStan 10 · Filament 5
-
-
-<a id="readme-e634f2eee1"></a>
-
-## Documentation
-
-Fonte `bmad/readme.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-bmad_status: active
-scope: ui-docs
-updated: 2026-10-06
-~~~
-
-</details>
-
-# Documentation
-
-This directory contains documentation for the module.
-
-## Structure
-
-- **architecture.md** - Module architecture and design patterns
-- **README.md** - This file
-
-## Guidelines
-
-Documentation should be:
-- Clear and concise
-- Example-driven
-- Updated with code changes
-- Use Markdown format (.md)
----
-title: "UI Module Documentation"
-type: documentation
-tags: [module, documentation]
-created: 2026-06-05
-updated: 2026-06-05
----
-
-# Modulo UI - Componenti Condivisi
-
-## Overview
-
-Il modulo **UI** fornisce componenti Blade, widget Filament e asset condivisi per tutti i moduli e temi.
-
-## Struttura Componenti
-This directory contains documentation for the module.
-
-## Structure
-
-- **architecture.md** - Module architecture and design patterns
-- **README.md** - This file
-
-## Guidelines
-
-```
-resources/views/components/ui/
-├── buttons/
-│   ├── primary.blade.php
-│   └── secondary.blade.php
-├── cards/
-│   ├── base.blade.php
-│   └── collapsible.blade.php
-├── forms/
-│   ├── input.blade.php
-│   └── select.blade.php
-└── layout/
-    ├── container.blade.php
-    └── divider.blade.php
-```
-
-## Utilizzo
-
-```blade
-<x-ui::ui.button type="primary">
-    Salva
-</x-ui::ui.button>
-
-<x-ui::ui.card>
-    Contenuto
-</x-ui::ui.card>
-```
-
-## Widget Filament
-
-- `CalendarWidget`: FullCalendar integration
-- `StatsOverviewWidget`: Statistiche dashboard
-- `ChartWidget`: Grafici integrati
-
-## Collegamenti
-
-- [Regole Posizionamento](../../.cursor/rules/ui-components-rules.mdc)
-- [Filament Widgets](./widgets/)
-
-## Regole Fondamentali
-
-1. **MAI posizionare componenti in root** - Usare solo `Modules/UI/resources/views/components/ui/`
-2. **Prefisso obbligatorio** - Usare `<x-ui::ui.componente />`
-3. **PHPDoc completo** per ogni componente
-
-## Backlinks
-
-- [Xot Base](../Xot/docs/)
-- [User Module](../User/docs/)
-
-## AI Workflows
-- [AI Methodologies](raccolta-storie-e-requisiti.md#ai-methodologies-106f54876d)
-    case LIST = 'list';
-    case GRID = 'grid';
-
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class, $this->value . '.label');
-    }
-}
-```
-
-## ✅ Stato Qualità
-
-- **PHPStan Level 10**: ✅ Compliant
-- **Translation Standards**: ✅ 100%
-- **Componenti**: 50+ Blade components
-- **Widget**: 20+ Filament widgets
-
-## 📚 Documentazione
-
-- [Components Guide](components.md)
-- [TableLayoutEnum Guide](table-layout-enum-complete-guide.md)
-- [Filament Components](filament-components.md)
-
-## 🔗 Moduli Collegati
-
-- [Xot Module](../xot/docs/readme.md) - Framework core
-- [User Module](../user/docs/readme.md) - Gestione utenti
-- [Lang Module](../lang/docs/readme.md) - Traduzioni
-
----
-
-**🔄
-**📦 Versione**: 4.1.0
-
-## 🔁 CI & Semantic Versioning
-Workflow: `.github/workflows/semantic-versioning.yml`
-
-## 📄 License
-MIT
-
-## Standard Rules & Workflow
-
-- [[BMAD Method](../../../../docs/wiki/concepts/bmad-method.md)]
-- [[Context Engineering](../../../../docs/wiki/concepts/context-engineering.md)]
-- [[LLM Wiki Governance](../../../../docs/wiki/concepts/llm-wiki-governance.md)]
-
-## Documentation
-
-- [On-Demand Pattern](./on-demand-pattern.md): Pattern per caricamento efficiente
-- [QMD Setup](./qmd-setup.md): Configurazione ricerca locale
-- [Performance](./performance-optimization.md): Metriche e best practice
-- [Project Structure](./project-structure.md): Directory layout
-
-    public function getTableContentGrid(): array
-    {
-        return match($this) {
-            self::LIST => ['md' => 1],
-            self::GRID => ['md' => 2, 'lg' => 3],
-        };
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class, $this->value . '.color');
-    }
-}
-```
-
-## 🎯 **Stato Qualità - Gennaio 2025**
-
-### ✅ **PHPStan level 10 Compliance**
-- **File Core Certificati**: 12/12 file core raggiungono level 10
-### ✅ **PHPStan Level 9 Compliance**
-- **File Core Certificati**: 12/12 file core raggiungono Level 9
-### ✅ **PHPStan Level 9 Compliance**
-- **File Core Certificati**: 12/12 file core raggiungono Level 9
-### ✅ **PHPStan Level 9 Compliance**
-- **File Core Certificati**: 12/12 file core raggiungono Level 9
-- **Type Safety**: 100% sui componenti principali
-- **Runtime Safety**: 100% con error handling robusto
-- **Template Types**: Risolti tutti i problemi Collection generics
-- **Bugfix Recenti**: [S3Test Null ErrorCode Handling](s3test-bugfix-null-errorcode.md), [AwsTest Undefined Variable Fix](awstest-bugfix-undefined-variable.md), [S3Test Method Duplication Fix](s3test-method-duplication-bugfix.md), [PHPStan Level 10 Comprehensive Fixes](phpstan-level10-bugfixes-comprehensive.md)
-
-### ✅ **Translation Standards Compliance**
-- **Helper Text**: 100% corretti (vuoti quando uguali alla chiave)
-- **Localizzazione**: 100% valori tradotti appropriatamente
-- **Sintassi**: 100% sintassi moderna `[]` e `declare(strict_types=1)`
-- **Struttura**: 100% struttura espansa completa
-
-### 📊 **Metriche Performance**
-- **Component Rendering**: < 50ms per componente
-- **Bundle Size**: < 200KB per tutti i componenti
-- **Accessibility Score**: 98/100
-- **Mobile Responsive**: 100% componenti responsive
-
-## 🚀 **Quick Start**
-
-### 📦 **Installazione**
-```bash
-# Abilitare il modulo
-php artisan module:enable UI
-
-# Pubblicare le configurazioni
-php artisan vendor:publish --tag=ui-config
-
-# Compilare assets
-npm run build
-
-# Pubblicare componenti
-php artisan ui:publish-components
-```
-
-### ⚙️ **Configurazione**
-```php
-// config/ui.php
-return [
-    'components' => [
-        'prefix' => 'ui',
-        'auto_discovery' => true,
-        'cache' => true,
-    ],
-
-    'themes' => [
-        'default' => 'light',
-        'dark_mode' => true,
-    ],
-
-    'table_layouts' => [
-        'default' => TableLayoutEnum::LIST,
-        'responsive' => true,
-    ],
-];
-```
-
-### 🧪 **Testing**
-```bash
-# Test del modulo
-php artisan test --testsuite=UI
-
-# Test PHPStan compliance
-./vendor/bin/phpstan analyze Modules/UI --level=9
-
-# Test componenti
-php artisan ui:test-components
-```
-
-## 📚 **Documentazione Completa**
-
-### 🏗️ **Architettura**
-- [Components Guide](components.md) - Guida completa componenti
-- [Design System](design-system.md) - Sistema design modulare
-- [Architecture Rules](architecture_rules.md) - Regole architetturali
-- [Best Practices](best-practices.md) - Linee guida sviluppo
-
-### 🔗 **Collegamenti Moduli**
-- **[Xot Module](../Xot/docs/README.md)** - Framework core e convenzioni
-- **[User Module](../User/docs/README.md)** - Gestione utenti e autenticazione
-- **[Performance Module](../Performance/docs/README.md)** - Sistema valutazione
-- **[Lang Module](../Lang/docs/README.md)** - Gestione traduzioni
-- **[Progressioni Module](../Progressioni/docs/README.md)** - Sistema progressioni
-
-### 🧩 **Componenti**
-- [Blade Components](blade-components.md) - Componenti Blade riutilizzabili
-- [Form Components](form-components.md) - Componenti form avanzati
-- [Table Components](table-components.md) - Componenti tabella
-- [Navigation Components](navigation-components.md) - Componenti navigazione
-
-### 🎨 **Filament Integration**
-- [Filament Components](filament-components.md) - Componenti Filament
-- [Widget System](widgets.md) - Sistema widget personalizzati
-- [TableLayoutEnum](table-layout-enum-complete-guide.md) - Guida completa enum layout
-- [File Upload Components](filament-fileupload.md) - Componenti upload file
-
-### 🔧 **Development**
-- [PHPStan Fixes](phpstan/README.md) - Log completo correzioni PHPStan
-- [Translation Fixes](theme-translation-sync.md) - Correzioni traduzioni
-- [Clean Code](clean-code/README.md) - Principi clean code
-
-## 🎨 **Componenti Principali**
-
-### 📊 **Data Display**
-```php
-// Tabella dati con layout dinamico
-<x-ui.data-table
-    :data="$users"
-    :columns="[
-        'name' => 'Nome',
-        'email' => 'Email',
-        'status' => 'Stato',
-    ]"
-    layout="grid"
-    :pagination="true"
-    :search="true"
-    :sortable="true"
-/>
-```
-
-### 📝 **Form Components**
-```php
-// Form con validazione automatica
-<x-ui.form :action="route('users.store')" method="POST">
-    <x-ui.input
-        name="name"
-        label="Nome"
-        placeholder="Inserisci il nome"
-        required
-    />
-
-    <x-ui.select
-        name="role"
-        label="Ruolo"
-        :options="$roles"
-        required
-    />
-
-    <x-ui.button type="submit" variant="primary">
-        Salva
-    </x-ui.button>
-</x-ui.form>
-```
-
-### 🎯 **Interactive Components**
-```php
-// Calendario interattivo
-<x-ui.calendar
-    :events="$events"
-    :editable="true"
-    :selectable="true"
-    @event-click="handleEventClick"
-/>
-
-// Modal con conferma
-<x-ui.modal
-    id="confirm-delete"
-    title="Conferma Eliminazione"
-    :show="false"
->
-    <p>Sei sicuro di voler eliminare questo elemento?</p>
-
-    <x-slot:footer>
-        <x-ui.button variant="danger" @click="confirmDelete">
-            Elimina
-        </x-ui.button>
-        <x-ui.button variant="secondary" @click="closeModal">
-            Annulla
-        </x-ui.button>
-    </x-slot>
-</x-ui.modal>
-```
-
-## 🔧 **Best Practices**
-
-### 1️⃣ **Traduzioni Automatiche**
-```php
-// ✅ CORRETTO - Sistema traduzioni automatico
-TextColumn::make('name')  // Traduzione automatica da lang/
-Action::make('save')      // Traduzione automatica da lang/
-
-// ❌ ERRATO - Mai usare ->label() direttamente
-TextColumn::make('name')->label('Nome')
-Action::make('save')->label('Salva')
-```
-
-### 2️⃣ **Enum con TransTrait**
-```php
-// ✅ CORRETTO - Enum con traduzioni automatiche
-enum StatusEnum: string implements HasColor, HasIcon, HasLabel
-{
-    use TransTrait;
-
-    case ACTIVE = 'active';
-    case INACTIVE = 'inactive';
-
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class, $this->value . '.label');
-    }
-}
-```
-
-### 3️⃣ **Componenti Modulari**
-```php
-// ✅ CORRETTO - Componente riutilizzabile
-class DataTableComponent extends Component
-{
-    public function __construct(
-        public readonly Collection $data,
-        public readonly array $columns,
-        public readonly TableLayoutEnum $layout = TableLayoutEnum::LIST,
-    ) {}
-
-    public function render(): View
-    {
-        return view('ui::components.data-table', [
-            'data' => $this->data,
-            'columns' => $this->columns,
-            'layout' => $this->layout,
-        ]);
-### ❌ MAI usa match() per traduzioni negli Enum
-```
-
-```php
-// ❌ ERRORE - Non fare mai questo
-public function getLabel(): string
-{
-    return match ($this) {
-        self::LIST => __('ui::table-layout.list.label'),
-        self::GRID => __('ui::table-layout.grid.label'),
-    };
-}
-```
-
-### Sistema Traduzioni Automatico
-- Il LangServiceProvider gestisce automaticamente le traduzioni
-- Le chiavi vengono generate automaticamente dal nome del campo
-- Struttura: `modulo::risorsa.fields.campo.label`
-- **SEMPRE** implementare traduzioni nei file lang/ prima di usare i componenti
-
-### Sincronizzazione Lingue
-- **TUTTI** i file `lang/en/` devono avere le stesse voci di `lang/it/`
-- **SEMPRE** confrontare file IT e EN prima di modifiche
-- **SEMPRE** aggiungere nuove voci in entrambe le lingue
-- **NUOVO**: Aggiungere sempre anche traduzioni tedesche (DE)
-
-### Struttura Traduzioni
-- Struttura espansa obbligatoria per tutti i campi
-- Sintassi moderna `[]` invece di `array()`
-- `declare(strict_types=1);` sempre presente
-- `tooltip` e `helper_text` per ogni campo
-
-## Componenti UI
-
-### Posizionamento
-- **SEMPRE** in `Modules/UI/resources/views/components/ui/`
-- **MAI** nella root `resources/views/components/`
-
-### Convenzioni
-- Nomi file in minuscolo
-- PHPDoc completo per ogni componente
-- Organizzazione in sottocartelle logiche
-
-## Enums e Utilities
-
-### TableLayoutEnum
-- **Scopo**: Gestione layout tabelle Filament (lista/griglia)
-- **Funzionalità**: Toggle responsive, traduzioni, colori, icone
-- **Interfacce**: HasColor, HasIcon, HasLabel
-- **Pattern**: Strategy Pattern per colonne dinamiche
-- **Implementazione**: TransTrait con transClass()
-
-### Utilizzo TableLayoutEnum
-```php
-use Modules\UI\Enums\TableLayoutEnum;
-
-class ListUsers extends ListRecords
-{
-    protected TableLayoutEnum $layout = TableLayoutEnum::LIST;
-
-    public function table(Table $table): Table
-    {
-        return $table
-            ->columns($this->getColumnsForLayout())
-            ->contentGrid($this->layout->getTableContentGrid());
-    }
-}
-```
-
-## 🐛 **Troubleshooting**
-
-### **Problemi Comuni**
-
-#### 🎨 **Componenti non trovati**
-```bash
-# Verificare registrazione componenti
-php artisan ui:list-components
-
-# Pubblicare componenti
-php artisan ui:publish-components
-```
-**Soluzione**: Consulta [Components Guide](components.md)
-
-#### 🌐 **Traduzioni mancanti**
-```php
-// Verificare file traduzioni
-// lang/it/ui.php, lang/en/ui.php, lang/de/ui.php
-```
-**Soluzione**: Consulta [Translation Fixes](theme-translation-sync.md)
-
-#### 📱 **Layout non responsive**
-```php
-// Verificare TableLayoutEnum
-protected TableLayoutEnum $layout = TableLayoutEnum::GRID;
-```
-**Soluzione**: Consulta [TableLayoutEnum Guide](table-layout-enum-complete-guide.md)
-
-## 🤝 **Contributing**
-
-### 📋 **Checklist Contribuzione**
-- [ ] Codice passa PHPStan level 10
-- [ ] Codice passa PHPStan Level 9
-- [ ] Test unitari aggiunti
-- [ ] Documentazione aggiornata
-- [ ] Traduzioni complete (IT/EN/DE)
-- [ ] Componenti testati
-- [ ] Responsive design verificato
-
-### 🎯 **Convenzioni**
-- **Component Naming**: Sempre in minuscolo con trattini
-- **Translation Keys**: Struttura `modulo::component.field.label`
-- **Props Typing**: Sempre tipizzare props dei componenti
-- **Accessibility**: Sempre implementare ARIA labels
-
-## 📊 **Roadmap**
-
-### 🎯 **Q1 2025**
-- [ ] **Advanced Components** - Componenti interattivi avanzati
-- [ ] **Theme System** - Sistema temi personalizzabili
-- [ ] **Animation Library** - Libreria animazioni CSS
-
-### 🎯 **Q2 2025**
-- [ ] **Component Builder** - Builder visuale componenti
-- [ ] **Accessibility Tools** - Strumenti accessibilità
-- [ ] **Performance Monitoring** - Monitoraggio performance componenti
-
-### 🎯 **Q3 2025**
-- [ ] **AI Component Generation** - Generazione automatica componenti
-- [ ] **Advanced Layouts** - Layout avanzati e dinamici
-- [ ] **Real-time Collaboration** - Collaborazione in tempo reale
-
-## 📞 **Support & Maintainers**
-
-- **🏢 Team**: Laraxot Development Team
-- **📧 Email**: ui@laraxot.com
-- **🐛 Issues**: [GitHub Issues](https://github.com/laraxot/ui-module/issues)
-- **📚 Docs**: [Documentazione Completa](https://docs.laraxot.com/ui)
-- **💬 Discord**: [Laraxot Community](https://discord.gg/laraxot)
-
----
-
-### 🏆 **Achievements**
-
-- **🏅 PHPStan level 10**: File core certificati ✅
-- **🏅 PHPStan Level 9**: File core certificati ✅
-- **🏅 Translation Standards**: File traduzione certificati ✅
-- **🏅 Blade Components**: 50+ componenti riutilizzabili ✅
-- **🏅 Filament Widgets**: 20+ widget personalizzati ✅
-- **🏅 Design System**: Sistema design coerente ✅
-- **🏅 Responsive Layout**: 100% componenti responsive ✅
-
-### 📈 **Statistics**
-
-- **🧩 Blade Components**: 50+ componenti riutilizzabili
-- **🎨 Filament Widgets**: 20+ widget personalizzati
-- **📱 Layout Options**: 5 layout predefiniti
-- **🌐 Languages**: 3 (IT, EN, DE)
-- **🧪 Test Coverage**: 95%
-- **⚡ Performance Score**: 97/100
-
----
-
-**🔄 Ultimo aggiornamento**: 27 Gennaio 2025
-**📦 Versione**: 4.1.0
-**🐛 PHPStan level 10**: File core certificati ✅
-**🐛 PHPStan Level 9**: File core certificati ✅
-**🌐 Translation Standards**: File traduzione certificati ✅
-**🚀 Performance**: 97/100 score
-## Collegamenti
-
-- [Documentazione Root](../../../docs/translation_standards_links.md)
-- [Regole Traduzioni](translation_rules.md)
-- [Best Practices Filament](filament_best_practices.md)
-- [Componenti UI](components.md)
-- [TableLayoutEnum Analysis](table_layout_enum_analysis.md)
-- [TableLayoutEnum Usage](table-layout-enum-usage.md)
-- **[REGOLA CRITICA: MAI usare ->label()](never_use_label_rule.md)**
-- **[REGOLA CRITICA: SEMPRE usa transClass()](transclass_rule.md)**
-
-*Ultimo aggiornamento: gennaio 2025*
-
----
-
-<!-- Merged from readme.md, which collided with this file on case-insensitive filesystems. -->
-
-# 🎨 **UI Module** - Sistema Avanzato Componenti Interfaccia
-
-[![Laravel 12.x](https://img.shields.io/badge/Laravel-12.x-red.svg)](https://laravel.com/)
-[![Laravel 13.x](https://img.shields.io/badge/Laravel-12.x-red.svg)](https://laravel.com/)
-[![Filament 3.x](https://img.shields.io/badge/Filament-3.x-blue.svg)](https://filamentphp.com/)
-[![PHPStan level 10](https://img.shields.io/badge/PHPStan-Level%209-brightgreen.svg)](https://phpstan.org/)
-# 🎨 **UI Module** - Sistema Avanzato Componenti Interfaccia
-
-[![Laravel 12.x](https://img.shields.io/badge/Laravel-12.x-red.svg)](https://laravel.com/)
-[![Laravel 13.x](https://img.shields.io/badge/Laravel-12.x-red.svg)](https://laravel.com/)
-[![Filament 4.x](https://img.shields.io/badge/Filament-3.x-blue.svg)](https://filamentphp.com/)
-[![PHPStan Level 9](https://img.shields.io/badge/PHPStan-Level%209-brightgreen.svg)](https://phpstan.org/)
-[![PHPStan Level 9](https://img.shields.io/badge/PHPStan-Level%209-brightgreen.svg)](https://phpstan.org/)
-[![PHPStan Level 9](https://img.shields.io/badge/PHPStan-Level%209-brightgreen.svg)](https://phpstan.org/)
-[![Translation Ready](https://img.shields.io/badge/Translation-IT%20%7C%20EN%20%7C%20DE-green.svg)](https://laravel.com/docs/localization)
-[![Blade Components](https://img.shields.io/badge/Blade-Components%20Ready-orange.svg)](https://laravel.com/docs/blade)
-[![Design System](https://img.shields.io/badge/Design-System%20Ready-purple.svg)](https://designsystem.digital.gov/)
-[![Quality Score](https://img.shields.io/badge/Quality%20Score-97%25-brightgreen.svg)](https://github.com/laraxot/ui-module)
-
-> **🚀 Modulo UI**: Sistema completo di componenti Blade, widget Filament e design system con traduzioni automatiche e layout responsive.
-
-## 📋 **Panoramica**
-
-Il modulo **UI** è il cuore dell'interfaccia utente dell'applicazione, fornendo:
-
-- 🧩 **Componenti Blade** - Componenti riutilizzabili e modulari
-- 🎨 **Widget Filament** - Widget personalizzati per admin panel
-- 📱 **Layout Responsive** - Sistema layout adattivo
-- 🌐 **Traduzioni Automatiche** - Sistema traduzioni integrato
-- 🎯 **Design System** - Sistema design coerente
-- ⚡ **Performance Ottimizzata** - Componenti ottimizzati per velocità
-
-## ⚡ **Funzionalità Core**
-
-### 🧩 **Blade Components**
-```php
-// Componente riutilizzabile
-<x-ui.card>
-    <x-slot:header>
-        <h2>Dashboard</h2>
-    </x-slot>
-
-    <x-ui.button variant="primary">
-        Crea Nuovo
-    </x-ui.button>
-</x-ui.card>
-
-// Componente con props tipizzate
-<x-ui.data-table
-    :data="$users"
-    :columns="$columns"
-    layout="grid"
-    responsive="true"
-/>
-```
-
-### 🎨 **Filament Widgets**
-```php
-// Widget calendario personalizzato
-class UserCalendarWidget extends XotBaseWidget
-{
-    protected static string $view = 'ui::filament.widgets.user-calendar';
-
-    public function getViewData(): array
-    {
-        return [
-            'events' => $this->getUserEvents(),
-            'layout' => TableLayoutEnum::GRID,
-        ];
-    }
-}
-```
-
-### 📱 **TableLayoutEnum System**
-```php
-// Sistema layout tabelle responsive
-# Modulo UI - Documentazione
-
-## Panoramica
-Il modulo UI fornisce componenti, widget e funzionalità di interfaccia utente condivise per l'ecosistema Laraxot.
-
-## Funzionalità Principali
-- Componenti Blade riutilizzabili
-- Widget Filament personalizzati
-- Gestione orari di apertura
-- Componenti calendario
-- Utility di interfaccia
-- **TableLayoutEnum**: Sistema di layout per tabelle Filament (lista/griglia)
-- **TableLayoutEnum**: Sistema di layout per tabelle Filament (lista/griglia)
-- **TableLayoutEnum**: Sistema di layout per tabelle Filament (lista/griglia)
-
-## File di Traduzione
-
-### Traduzioni Principali
-- `opening_hours.php` - Traduzioni per la gestione orari di apertura
-- `opening_hours_field.php` - **FIX COMPLETATO**: Traduzioni per i campi orari con sincronizzazione lingue
-- `user_calendar.php` - Traduzioni per il calendario utente
-- `components.php` - Traduzioni per i componenti UI
-- `table-layout.php` - **NUOVO**: Traduzioni per TableLayoutEnum (IT/EN/DE)
-- `table-layout.php` - **NUOVO**: Traduzioni per TableLayoutEnum (IT/EN/DE)
-- `table-layout.php` - **NUOVO**: Traduzioni per TableLayoutEnum (IT/EN/DE)
-
-### Fix Implementati
-- [Fix Traduzioni Opening Hours Field](opening_hours_translation_fix.md) - **REGOLA CRITICA**: Sincronizzazione obbligatoria tra lingue IT/EN
-- [Fix Traduzioni Opening Hours](opening_hours_translation_improvement.md) - Miglioramento traduzioni orari
-- [Analisi TableLayoutEnum](table_layout_enum_analysis.md) - **NUOVO**: Documentazione completa enum layout tabelle
-
-## Regole Critiche
-
-### ❌ MAI usare ->label()
-```
-
-```php
-// ERRORE - Non fare mai questo
-TextColumn::make('name')->label('Nome')
-Action::make('save')->label('Salva')
-
-// ✅ CORRETTO - Usa il sistema di traduzioni automatico
-TextColumn::make('name')
-Action::make('save')
-```
-
-### ✅ SEMPRE usa transClass() negli Enum
-```php
-// ✅ CORRETTO - Implementazione Enum con TransTrait
-use Modules\Xot\Filament\Traits\TransTrait;
-
-enum TableLayoutEnum: string implements HasColor, HasIcon, HasLabel
-{
-    use TransTrait;
-
-    case LIST = 'list';
-    case GRID = 'grid';
-
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class, $this->value . '.label');
-    }
-
-    public function getTableContentGrid(): array
-    {
-        return match($this) {
-            self::LIST => ['md' => 1],
-            self::GRID => ['md' => 2, 'lg' => 3],
-        };
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class, $this->value . '.color');
-    }
-}
-```
-
-## 🎯 **Stato Qualità - Gennaio 2025**
-
-### ✅ **PHPStan level 10 Compliance**
-- **File Core Certificati**: 12/12 file core raggiungono level 10
-### ✅ **PHPStan Level 9 Compliance**
-- **File Core Certificati**: 12/12 file core raggiungono Level 9
-### ✅ **PHPStan Level 9 Compliance**
-- **File Core Certificati**: 12/12 file core raggiungono Level 9
-### ✅ **PHPStan Level 9 Compliance**
-- **File Core Certificati**: 12/12 file core raggiungono Level 9
-- **Type Safety**: 100% sui componenti principali
-- **Runtime Safety**: 100% con error handling robusto
-- **Template Types**: Risolti tutti i problemi Collection generics
-- **Bugfix Recenti**: [S3Test Null ErrorCode Handling](s3test-bugfix-null-errorcode.md), [AwsTest Undefined Variable Fix](awstest-bugfix-undefined-variable.md), [S3Test Method Duplication Fix](s3test-method-duplication-bugfix.md), [PHPStan Level 10 Comprehensive Fixes](phpstan-level10-bugfixes-comprehensive.md)
-
-### ✅ **Translation Standards Compliance**
-- **Helper Text**: 100% corretti (vuoti quando uguali alla chiave)
-- **Localizzazione**: 100% valori tradotti appropriatamente
-- **Sintassi**: 100% sintassi moderna `[]` e `declare(strict_types=1)`
-- **Struttura**: 100% struttura espansa completa
-
-### 📊 **Metriche Performance**
-- **Component Rendering**: < 50ms per componente
-- **Bundle Size**: < 200KB per tutti i componenti
-- **Accessibility Score**: 98/100
-- **Mobile Responsive**: 100% componenti responsive
-
-## 🚀 **Quick Start**
-
-### 📦 **Installazione**
-```bash
-# Abilitare il modulo
-php artisan module:enable UI
-
-# Pubblicare le configurazioni
-php artisan vendor:publish --tag=ui-config
-
-# Compilare assets
-npm run build
-
-# Pubblicare componenti
-php artisan ui:publish-components
-```
-
-### ⚙️ **Configurazione**
-```php
-// config/ui.php
-return [
-    'components' => [
-        'prefix' => 'ui',
-        'auto_discovery' => true,
-        'cache' => true,
-    ],
-
-    'themes' => [
-        'default' => 'light',
-        'dark_mode' => true,
-    ],
-
-    'table_layouts' => [
-        'default' => TableLayoutEnum::LIST,
-        'responsive' => true,
-    ],
-];
-```
-
-### 🧪 **Testing**
-```bash
-# Test del modulo
-php artisan test --testsuite=UI
-
-# Test PHPStan compliance
-./vendor/bin/phpstan analyze Modules/UI --level=9
-
-# Test componenti
-php artisan ui:test-components
-```
-
-## 📚 **Documentazione Completa**
-
-### 🏗️ **Architettura**
-
-### 🔗 **Collegamenti Moduli**
-- **[Xot Module](../Xot/docs/README.md)** - Framework core e convenzioni
-- **[User Module](../User/docs/README.md)** - Gestione utenti e autenticazione
-- **[Performance Module](../Performance/docs/README.md)** - Sistema valutazione
-- **[Lang Module](../Lang/docs/README.md)** - Gestione traduzioni
-- **[Progressioni Module](../Progressioni/docs/README.md)** - Sistema progressioni
-
-### 🧩 **Componenti**
-
-### 🎨 **Filament Integration**
-
-### 🔧 **Development**
-
-## 🎨 **Componenti Principali**
-
-### 📊 **Data Display**
-```php
-// Tabella dati con layout dinamico
-<x-ui.data-table
-    :data="$users"
-    :columns="[
-        'name' => 'Nome',
-        'email' => 'Email',
-        'status' => 'Stato',
-    ]"
-    layout="grid"
-    :pagination="true"
-    :search="true"
-    :sortable="true"
-/>
-```
-
-### 📝 **Form Components**
-```php
-// Form con validazione automatica
-<x-ui.form :action="route('users.store')" method="POST">
-    <x-ui.input
-        name="name"
-        label="Nome"
-        placeholder="Inserisci il nome"
-        required
-    />
-
-    <x-ui.select
-        name="role"
-        label="Ruolo"
-        :options="$roles"
-        required
-    />
-
-    <x-ui.button type="submit" variant="primary">
-        Salva
-    </x-ui.button>
-</x-ui.form>
-```
-
-### 🎯 **Interactive Components**
-```php
-// Calendario interattivo
-<x-ui.calendar
-    :events="$events"
-    :editable="true"
-    :selectable="true"
-    @event-click="handleEventClick"
-/>
-
-// Modal con conferma
-<x-ui.modal
-    id="confirm-delete"
-    title="Conferma Eliminazione"
-    :show="false"
->
-    <p>Sei sicuro di voler eliminare questo elemento?</p>
-
-    <x-slot:footer>
-        <x-ui.button variant="danger" @click="confirmDelete">
-            Elimina
-        </x-ui.button>
-        <x-ui.button variant="secondary" @click="closeModal">
-            Annulla
-        </x-ui.button>
-    </x-slot>
-</x-ui.modal>
-```
-
-## 🔧 **Best Practices**
-
-### 1️⃣ **Traduzioni Automatiche**
-```php
-// ✅ CORRETTO - Sistema traduzioni automatico
-TextColumn::make('name')  // Traduzione automatica da lang/
-Action::make('save')      // Traduzione automatica da lang/
-
-// ❌ ERRATO - Mai usare ->label() direttamente
-TextColumn::make('name')->label('Nome')
-Action::make('save')->label('Salva')
-```
-
-### 2️⃣ **Enum con TransTrait**
-```php
-// ✅ CORRETTO - Enum con traduzioni automatiche
-enum StatusEnum: string implements HasColor, HasIcon, HasLabel
-{
-    use TransTrait;
-
-    case ACTIVE = 'active';
-    case INACTIVE = 'inactive';
-
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class, $this->value . '.label');
-    }
-}
-```
-
-### 3️⃣ **Componenti Modulari**
-```php
-// ✅ CORRETTO - Componente riutilizzabile
-class DataTableComponent extends Component
-{
-    public function __construct(
-        public readonly Collection $data,
-        public readonly array $columns,
-        public readonly TableLayoutEnum $layout = TableLayoutEnum::LIST,
-    ) {}
-
-    public function render(): View
-    {
-        return view('ui::components.data-table', [
-            'data' => $this->data,
-            'columns' => $this->columns,
-            'layout' => $this->layout,
-        ]);
-### ❌ MAI usa match() per traduzioni negli Enum
-```
-
-```php
-// ❌ ERRORE - Non fare mai questo
-public function getLabel(): string
-{
-    return match ($this) {
-        self::LIST => __('ui::table-layout.list.label'),
-        self::GRID => __('ui::table-layout.grid.label'),
-    };
-}
-```
-
-### Sistema Traduzioni Automatico
-- Il LangServiceProvider gestisce automaticamente le traduzioni
-- Le chiavi vengono generate automaticamente dal nome del campo
-- Struttura: `modulo::risorsa.fields.campo.label`
-- **SEMPRE** implementare traduzioni nei file lang/ prima di usare i componenti
-
-### Sincronizzazione Lingue
-- **TUTTI** i file `lang/en/` devono avere le stesse voci di `lang/it/`
-- **SEMPRE** confrontare file IT e EN prima di modifiche
-- **SEMPRE** aggiungere nuove voci in entrambe le lingue
-- **NUOVO**: Aggiungere sempre anche traduzioni tedesche (DE)
-
-### Struttura Traduzioni
-- Struttura espansa obbligatoria per tutti i campi
-- Sintassi moderna `[]` invece di `array()`
-- `declare(strict_types=1);` sempre presente
-- `tooltip` e `helper_text` per ogni campo
-
-## Componenti UI
-
-### Posizionamento
-- **SEMPRE** in `Modules/UI/resources/views/components/ui/`
-- **MAI** nella root `resources/views/components/`
-
-### Convenzioni
-- Nomi file in minuscolo
-- PHPDoc completo per ogni componente
-- Organizzazione in sottocartelle logiche
-
-## Enums e Utilities
-
-### TableLayoutEnum
-- **Scopo**: Gestione layout tabelle Filament (lista/griglia)
-- **Funzionalità**: Toggle responsive, traduzioni, colori, icone
-- **Interfacce**: HasColor, HasIcon, HasLabel
-- **Pattern**: Strategy Pattern per colonne dinamiche
-- **Implementazione**: TransTrait con transClass()
-
-### Utilizzo TableLayoutEnum
-```php
-use Modules\UI\Enums\TableLayoutEnum;
-
-class ListUsers extends ListRecords
-{
-    protected TableLayoutEnum $layout = TableLayoutEnum::LIST;
-
-    public function table(Table $table): Table
-    {
-        return $table
-            ->columns($this->getColumnsForLayout())
-            ->contentGrid($this->layout->getTableContentGrid());
-    }
-}
-```
-
-## 🐛 **Troubleshooting**
-
-### **Problemi Comuni**
-
-#### 🎨 **Componenti non trovati**
-```bash
-# Verificare registrazione componenti
-php artisan ui:list-components
-
-# Pubblicare componenti
-php artisan ui:publish-components
-```
-**Soluzione**: Consulta [Components Guide](components.md)
-
-#### 🌐 **Traduzioni mancanti**
-```php
-// Verificare file traduzioni
-// lang/it/ui.php, lang/en/ui.php, lang/de/ui.php
-```
-**Soluzione**: Consulta [Translation Fixes](theme-translation-sync.md)
-
-#### 📱 **Layout non responsive**
-```php
-// Verificare TableLayoutEnum
-protected TableLayoutEnum $layout = TableLayoutEnum::GRID;
-```
-**Soluzione**: Consulta [TableLayoutEnum Guide](table-layout-enum-complete-guide.md)
-
-## 🤝 **Contributing**
-
-### 📋 **Checklist Contribuzione**
-
-### 🎯 **Convenzioni**
-- **Component Naming**: Sempre in minuscolo con trattini
-- **Translation Keys**: Struttura `modulo::component.field.label`
-- **Props Typing**: Sempre tipizzare props dei componenti
-- **Accessibility**: Sempre implementare ARIA labels
-
-## 📊 **Roadmap**
-
-### 🎯 **Q1 2025**
-
-### 🎯 **Q2 2025**
-
-### 🎯 **Q3 2025**
-
-## 📞 **Support & Maintainers**
-
-- **🏢 Team**: Laraxot Development Team
-- **📧 Email**: ui@laraxot.com
-- **🐛 Issues**: [GitHub Issues](https://github.com/laraxot/ui-module/issues)
-- **📚 Docs**: [Documentazione Completa](https://docs.laraxot.com/ui)
-- **💬 Discord**: [Laraxot Community](https://discord.gg/laraxot)
-
----
-
-### 🏆 **Achievements**
-
-- **🏅 PHPStan level 10**: File core certificati ✅
-- **🏅 PHPStan Level 9**: File core certificati ✅
-- **🏅 PHPStan Level 9**: File core certificati ✅
-- **🏅 PHPStan Level 9**: File core certificati ✅
-- **🏅 Translation Standards**: File traduzione certificati ✅
-- **🏅 Blade Components**: 50+ componenti riutilizzabili ✅
-- **🏅 Filament Widgets**: 20+ widget personalizzati ✅
-- **🏅 Design System**: Sistema design coerente ✅
-- **🏅 Responsive Layout**: 100% componenti responsive ✅
-
-### 📈 **Statistics**
-
-- **🧩 Blade Components**: 50+ componenti riutilizzabili
-- **🎨 Filament Widgets**: 20+ widget personalizzati
-- **📱 Layout Options**: 5 layout predefiniti
-- **🌐 Languages**: 3 (IT, EN, DE)
-- **🧪 Test Coverage**: 95%
-- **⚡ Performance Score**: 97/100
-
----
-
-**🔄 Ultimo aggiornamento**: 27 Gennaio 2025
-**📦 Versione**: 4.1.0
-**🐛 PHPStan level 10**: File core certificati ✅
-**🐛 PHPStan Level 9**: File core certificati ✅
-**🐛 PHPStan Level 9**: File core certificati ✅
-**🐛 PHPStan Level 9**: File core certificati ✅
-**🌐 Translation Standards**: File traduzione certificati ✅
-**🚀 Performance**: 97/100 score
-## Collegamenti
-
-- **[REGOLA CRITICA: MAI usare ->label()](never_use_label_rule.md)**
-- **[REGOLA CRITICA: SEMPRE usa transClass()](transclass_rule.md)**
-
-*Ultimo aggiornamento: gennaio 2025*
-*Ultimo aggiornamento: gennaio 2025*
-*Ultimo aggiornamento: gennaio 2025*
-
-
-<a id="setup-guide-44acebc671"></a>
-
-## UI: BMAD Setup Guide
-
-Fonte `bmad/setup-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "UI: BMAD Setup Guide"
-description: "Setup e configurazione BMAD per il modulo UI"
-module: "UI"
-alias: "ui"
-documentation_date: "2026-05-27"
-bmad_version: "6.2.0"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "ui   bmad setup guide ui"
-~~~
-
-</details>
-
-# UI: BMAD Setup Guide
-
-## Scopo
-
-Rendere ripetibile e verificabile l'uso del BMAD Method per il modulo UI.
-
-## Struttura Directory (Canonical)
-
-- **`_bmad/`**: moduli/agent/skills + configurazione
-- **`_bmad-output/`**: artefatti generati
-- **`docs/bmad/`**: questa documentazione
-
-## Verifica Minima ("Funziona")
-
-- **skills disponibili**: cartella `_bmad/` presente e popolata
-- **output**: la cartella `_bmad-output/` contiene almeno `project-context.md`
-- **tailwind.config.js**: configurazione design tokens
-- **accessibilità WCAG 2.1 AA**: ogni componente rispetta lo standard
-
-## Vedi Anche
-
-- [quick-reference](raccolta-storie-e-requisiti-parte-a.md#quick-reference-82a7904bc7)
-
----
-
-*UI · BMAD Setup Guide · data 2026-05-27*
-
-
-<a id="status-bce3bf3dd4"></a>
-
-## status
-
-Fonte `bmad/status.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-bmad_status: active
-scope: ui-docs
-updated: 2026-10-06
-title: "status"
-type: note
-status: draft
-tags: [docs, ui, bmad]
-qmd: "status ui"
-~~~
-
-</details>
-
-BMAD STATUS: UI
-- Inventario docs: docs/, docs/wiki/, docs/prd.json, docs/Config.bak/
-- PHPStan: 0 errori (OK)
-- Wiki aggiornata: docs/wiki/scope.md (scopo: componenti visivi riusabili, contratti blocchi/temi)
-
-
-<a id="1-4-phpstan-ui-fixes-story-56bf594f2b"></a>
+<a id="0038-phpstan-ui-fixes-story-a06c20085e"></a>
 
 ## Fix PHPStan Level 10 Errors in UI Module
 
-Fonte `bmad/stories/1.4-phpstan-ui-fixes.story.md`
+Fonte `stories/0038-phpstan-ui-fixes.story.md`
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2222,7 +92,7 @@ created: 2026-10-01
 updated: 2026-10-01
 owner: kilo
 tags: [phpstan, level-10, type-safety, test]
-qmd: "story: fix phpstan level 10 errors in ui module ui"
+qmd: "1 4 phpstan ui fixes story"
 ~~~
 
 </details>
@@ -2257,386 +127,785 @@ UI module has test file errors referencing non-existent Ptv module.
 - Story marked complete in BMAD
 
 
-<a id="cluster3-phpstan-swarm-story-f82f6de784"></a>
+<a id="19-ui-merge-conflict-resolution-story-a7c080ac3f"></a>
 
-## UI: swarm cluster3 PHPStan 2026-10-06
+## UI: risoluzione dei marker del merge HEAD vs laraxot/dev (commit e7e667b11)
 
-Fonte `bmad/stories/cluster3-phpstan-swarm.story.md`
+Fonte `stories/19.UI-merge-conflict-resolution.story.md` · stato done
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "UI: swarm cluster3 PHPStan 2026-10-06"
 type: story
+tags: [documentation, merge, bmad, ui]
+created: 2026-10-07
+updated: 2026-10-07
+qmd: "19.UI merge conflict resolution story laraxot/dev HEAD marker e7e667b11"
+issues: []
+discussions: []
+id: '19'
+story_id: "19.UI-merge-conflict-resolution"
+title: "UI: risoluzione dei marker del merge HEAD vs laraxot/dev (commit e7e667b11)"
+slug: ui-merge-conflict-resolution
 module: UI
 status: done
-created: 2026-10-06
-scope:
-  - laravel/Modules/UI/
-swarm:
-  cluster: 3
-  order:
-    - Incentivi
-    - Lang
-    - UI
-  story: laravel/Modules/Xot/docs/bmad/stories/phpstan-modules-swarm-random-20261006.story.md
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "ui   swarm cluster3 phpstan 2026-10-06 ui"
-~~~
-
-</details>
-
-# UI: swarm cluster3 PHPStan 2026-10-06
-
-## Scopo modulo
-
-UI = componenti Blade, View Component, Action di rendering, layout e asset
-condivisi dei pannelli Filament. Nessuna logica di dominio: solo presentazione.
-
-## Errori rilevati
-
-0 errori introdotti da questo agente. Nessun fix applicato (vedi skip).
-
-## Verifiche eseguite
-
-- `php -l` su tutti i file PHP del modulo: verde.
-- Story `1.4-phpstan-ui-fixes` (kilo, 2026-10-01): premessa superata.
-  `Modules\Ptv\Enums\WorkerType` esiste, ma il modulo UI non lo referenzia
-  piu: 0 occorrenze di `Modules\Ptv` in `app/` e `tests/`, sostituito dalla
-  fixture locale `tests/Fixtures/UiGroupColumnTypeEnum.php`.
-- `UiPhpstanTraitProbes.php` cancellato da peer (cleanup probe, unstaged):
-  legittimo, non ripristinato.
-
-## Skip documentati (lock / lavoro peer attivo)
-
-- `app/View/Components/Render/Blocks.php` modificato da peer (unstaged):
-  fallback `view()->exists()` prima di `GetViewAction`. Scopo-coerente.
-  Punto aperto per il proprietario: `$this->view` e `string`, il
-  `@phpstan-var view-string` sul ramo true e un narrowing non dimostrato -
-  da confermare con PHPStan a load rientrato. Non toccato per lock implicito.
-- `docs/bmad/` con duplicati case-differenti (`00-INDEX.md`/`00-index.md`,
-  `advanced-form-components.md`/`advanced_form_components.md`,
-  `readme.md`/`readme-en.md`/`README.md`): merge differito, stesso motivo
-  dello story Sigma `web-service-docs-reorg-20260930` (link a rischio).
-- PHPStan full-module non eseguito: 3 job killati dal load (avg >100,
-  40+ processi concorrenti), output fermi alla riga di bootstrap.
-  Rieseguire `phpstan analyse Modules/UI` a load rientrato.
-
-## Gate
-
-- `php -l`: verde.
-- PHPStan modulo: residuo (load), nessuna evidenza di errori.
-- Pest: skip (host/modulo sotto editing concorrente).
-
-
-<a id="continuazione-domani-story-a15f0d5614"></a>
-
-## Continuazione domani
-
-Fonte `bmad/stories/continuazione-domani.story.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-status: backlog
-title: "Continuazione domani"
-type: story
-updated: 2026-10-07
-tags: [docs, ui, bmad]
-qmd: "continuazione domani ui"
-~~~
-
-</details>
-
-# Continuazione domani
-
-TODO: story description
-
-
-<a id="ensures-ui-database-schema-trait-unused-story-32780ea1ff"></a>
-
-## Story: trait.unused EnsuresUiDatabaseSchema (delete)
-
-Fonte `bmad/stories/ensures-ui-database-schema-trait-unused.story.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Story: trait.unused EnsuresUiDatabaseSchema (delete)"
-type: story
-module: UI
-epic: phpstan-modules-2026-09-24
-status: done
+scope: module:UI
 related:
-  - ../../../../Xot/docs/stories/17.1.phpstan-modules-202-errors-fix.story.md
-  - ../../wiki/concepts/testing.md
-  - ../../../../../../docs/wiki/memories/ensures-ui-database-schema-trait-deleted.md
-updated: 2026-10-15
-tags: [docs, ui, bmad]
-qmd: "ensures-ui-database-schema-trait-unused ui"
+  - ./5.8.merge-conflict-markers-cleanup.story.md
+  - ./5.12.merge-markers-regressione-c89696dc.story.md
+  - ./01.UI-phpstan-fix.story.md
+  - ./12.1.retire-ui-http-livewire.story.md
+  - ../bmad/stories/ensures-ui-database-schema-trait-unused.story.md
+  - ../bmad/stories/git-status-fleet-merge-markers-ui.story.md
 ~~~
 
 </details>
 
-# ensures-ui-database-schema-trait-unused
+Testo uguale o quasi a [19.UI: risoluzione dei marker del merge HEAD vs laraxot/dev](../argomenti/storie-concluse.md#0048-ui-merge-conflict-resolution-d9a535e6b2). Originale: `git show f6c6bfbc93:laravel/Modules/UI/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
 
-## Obiettivo
+Righe presenti solo qui:
 
-Azzerare l'errore PHPStan `trait.unused` su
-`Modules/UI/tests/Support/EnsuresUiDatabaseSchema.php`.
 
-## Decisione: **delete** (già applicata in history)
+**19.UI: risoluzione dei marker del merge HEAD vs laraxot/dev**
 
-Non **wire**. Motivazioni:
 
-1. Il file **non esiste** nel working tree né in `HEAD` (`tests/Support/` assente).
-2. `rg EnsuresUiDatabaseSchema Modules/UI` → zero match di codice.
-3. `git log -S EnsuresUiDatabaseSchema`: trait creato e usato da `TestCase`
-   (`use EnsuresUiDatabaseSchema` + `ensureUiSchema()`), poi rimosso in
-   `e4d16be2d` (2026-08-19) insieme all'uso in `TestCase`.
-4. Pattern attuale: skip offline via `TestCase::uiDbUnavailable()` /
-   gruppi Pest `ui-db` / `no-ui-db`: **non** bootstrap DDL in-test
-   (allineato a dati sacri / sqlite condiviso).
-5. `tests/Pest.php` vieta `tests/Support/` (ADR-002).
+**Docs: marker `.md` risolti (7 file)**
 
-Wire avrebbe ricreato DDL runtime in test e violato ADR-002: fuori scope.
+| `docs/archive/mcp_integration.md` | stesso testo con `base_predict_fila3_mono` o `base_<nome progetto>_fila5_mono` | scelta la versione agnostica; aggiunta nota di collegamento ai duplicati |
+
+**Residui diff3 trovati oltre l'elenco noto (6 file)**
+
+| `docs/filament_components.md` | coda base con un link duplicato | rimossa la coda; tolti 5 link a path inesistenti (`docs/rules`, `project_docs`) |
+| `docs/convenzioni_naming_campi.md` | due code base duplicate | rimosse; tolti link a `docs/api` e `docs/database/best-practices.md` (inesistenti); link alla versione corretto in `./convenzioni-naming-campi.md` |
+
+**Indice e duplicati**
+
+- `docs/archive/bugfix-icons-missing.md` e `docs/archive/mcp_integration.md` collegati ai duplicati in `docs/` e `docs/legacy/`; nessun file cancellato o rinominato.
+
+
+<a id="blade-i18n-no-hardcoded-text-story-b5a327b667"></a>
+
+## Niente testi fissi nelle Blade del modulo UI (multilingua it/en/de/es)
+
+Fonte `stories/blade-i18n-no-hardcoded-text.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Niente testi fissi nelle Blade del modulo UI (multilingua it/en/de/es)"
+type: story
+status: implemented
+module: UI
+updated: 2026-10-30
+tags: [i18n, blade, multilingua]
+~~~
+
+</details>
+
+# Niente testi fissi nelle Blade del modulo UI
+
+## Scopo
+
+Il sito risponde in italiano, inglese, tedesco e spagnolo: un testo scritto dentro una Blade esce uguale in ogni lingua. Il `fallback_locale` e' `it`, quindi una chiave mancante in `en`/`de`/`es` non da' errore e mostra l'italiano.
+
+## Regola operativa
+
+- Ogni testo visibile passa da `{{ __('ui::contesto.collezione.chiave.tipo') }}`: cinque elementi, dove `contesto` e' il nome del file lingua e `tipo` il genere di testo (`label`, `title`, `description`, `placeholder`, `tooltip`, `helper_text`, `message`, `aria_label`, `alt`; [regola 008](../../../../../docs/wiki/rules/008-translation-5-level-protocol.md)). Mai la frase come chiave: nessun file la traduce, e il traduttore ignora `['default' => ...]`.
+- La stringa va in `Modules/UI/lang/{it,en,de,es}/<contesto>.php`, con le stesse chiavi e gli stessi `:parametri` nelle quattro lingue. `it` e' l'originale; `en`, `de`, `es` sono traduzioni vere. Se l'originale era inglese, `en` lo conserva e `it` e' la traduzione.
+- Vale anche per `aria-label`, `placeholder`, `title`, `alt`, per i default testuali di `@props` e, in PHP, per `->label()`, `->placeholder()`, `->tooltip()`, `->helperText()`.
+- Frasi con variabili: segnaposto `:param` e `trans_choice` per i plurali; il markup resta nella Blade e la frase si spezza solo dove serve.
+- Link a pagine CMS: niente `href="/it/..."`, niente `url('/...')`, niente nomi di rotta inventati per pagina. Si usa la rotta generica della shell Folio, `route('container0.view', ['container0' => 'area-personale', 'slug0' => 'notifiche'])`: il prefisso lingua lo aggiunge Folio. L'indice ha un nome diverso per tema (`container0` in Two e Meetup, `container0.index` in Sixteen e TwentyOne): una vista di modulo condivisa tra temi usa `view` oppure riceve l'URL dal chiamante. I nomi Folio veri (`home`, `login`, `logout`) restano validi.
+- Non sono errori: marchi e nomi propri, sigle, numeri, valori che arrivano dal modello o dal CMS, `alt=""` decorativo.
+
+## Cosa e' stato fatto
+
+- Rilevatore `bashscripts/tools/i18n/find-hardcoded-blade-text.py` sul modulo: da 2.685 occorrenze in 192 file a 135 in 50 file (stesso strumento, commit di partenza contro stato attuale).
+- Oltre 180 Blade convertite: blocchi CMS (hero, CTA, blog, sezioni di funzioni, header, galleria, newsletter, listini, statistiche, testimonianze, appuntamenti, documenti, materiali, idoneita', dashboard paziente, notifiche, profilo), componenti `ui/`, `filament/` e `livewire/`. Portati a `__()` anche i default testuali di `@props` e i `?? 'Testo'`.
+- Creati 24 file lingua per ognuna delle quattro lingue, circa 860 chiavi per lingua: 21 di blocchi (`blocks_hero`, `blocks_cta`, `blocks_blog`, `blocks_feature_sections`, `blocks_header`, `blocks_gallery`, `blocks_newsletter`, `blocks_newsletter_archivied`, `blocks_appointments`, `blocks_documents_list`, `blocks_educational_materials`, `blocks_eligibility_checker`, `blocks_notifications_list`, `blocks_patient_dashboard`, `blocks_pricing`, `blocks_pricing_plans`, `blocks_slider`, `blocks_stats`, `blocks_testimonials`, `blocks_user_profile`, `blocks_demo_shared`) e 3 di componenti (`components_ui`, `components_shell`, `components_common`).
+- Completati de/es nei file condivisi per le chiavi usate dalle Blade: `auth`, `components`, `datepicker`, `interactive_map`, `navigation`, `redirect`, `services`, `stepper`, `studio-selector`, `widgets`.
+- Scelte: gli originali italiani restano identici in `it`; gli originali inglesi (demo Tailwind) sono identici in `en`; il riempitivo latino e' uguale in tutte le lingue; le date demo seguono il formato di ogni lingua; le frasi spezzate dal markup sono scritte perche' la coda resti valida; i parametri sono `:plan`, `:price`, `:count`, `:company`, `:number`.
+
+## Residui dichiarati (135 occorrenze)
+
+| Categoria | N |
+|---|---:|
+| Direttive Blade e frammenti Alpine (`@error`, `@csrf`, `@svg`, `@teleport`, ...): falsi positivi | 40 |
+| Nomi di persona nei blocchi demo (autori, testimonianze) | 37 |
+| Riempitivo latino (lorem ipsum), senza lingua | 31 |
+| Marchi (social, loghi di clienti demo) | 10 |
+| Segnaposto e scaffold di sviluppo | 6 |
+| Codice valuta `USD` | 4 |
+| Nomi di file in pannelli di codice demo | 4 |
+| Luogo (nome proprio) in un annuncio demo | 3 |
+
+Testi in PHP (`->label()` e simili): non cercati in questa campagna sul modulo, quindi non toccati.
+
+## Limiti
+
+- Nessuna verifica a video: chiavi e compilazione sono controllate in modo statico.
+- In `blocks_pricing_plans`, `blocks_stats` e `blocks_testimonials` i valori `it` erano l'originale inglese dei demo Tailwind. Sono stati tradotti (148 valori: 100, 44 e 4) con `:parametri` ed entita' `&nbsp;` invariati; restano uguali il lorem ipsum, che e' segnaposto in tutte le lingue, e i nomi di piano che sono nomi di prodotto (Enterprise, Hobby, Premium, Scale, Starter, Startup, Team).
+- Alcuni file `de` preesistenti contengono ancora voci in italiano, non sovrascritte; alcune chiavi preesistenti hanno quattro elementi invece di cinque e non sono state rinominate.
+- Verifica del 2026-10-30: PHPStan sui moduli senza errori, compilazione Blade dei file convertiti senza errori, nessuna chiave usata dalla campagna manca in `it`, `en`, `de`, `es`.
+
+## Riferimenti
+
+Metodo e regola completa: [story del tema Two](../../../../Themes/Two/docs/stories/blade-i18n-no-hardcoded-text.story.md); protocollo a cinque elementi: [regola 008](../../../../../docs/wiki/rules/008-translation-5-level-protocol.md). Il dettaglio per file e' nel repo privato di audit.
+
+## Seguito: forma delle chiavi
+
+Le chiavi a 2-3 segmenti create da questa campagna sono state in parte portate a `ns::file.collezione.chiave.tipo`: **62 chiavi spostate** in questo proprietario (stesso testo, tutte le lingue, usi riscritti, nessun uso della vecchia chiave rimasto). La frase sui «tre o quattro elementi» qui sopra descrive lo stato precedente: le chiavi rimaste a 3-4 elementi non sono state verificate una per una; la misura assoluta, lo strumento e i residui sono in [la story di Lang](../../../../Lang/docs/bmad/stories/translation-key-shape-rekey.story.md).
+
+## Chiavi mancanti colmate
+
+Il controllo statico `bashscripts/tools/i18n/check-blade-keys.php` (solo `Modules/UI`, 300 Blade, 2.909 usi) segnalava 36 chiavi distinte usate dalle Blade e assenti dai file lingua, tutte anteriori alla campagna. Una chiave assente mostra la chiave grezza (o l'italiano, se manca solo in `en`/`de`/`es`).
+
+| Lingua | Prima | Dopo |
+|---|---:|---:|
+| `it` | 14 | 0 |
+| `en` | 17 | 2 |
+| `de` | 23 | 2 |
+| `es` | 36 | 2 |
+
+Aggiunti i valori alle chiavi cosi' come le usano le Blade (nessuna rinominata, nessuna Blade toccata). Le chiavi a 3-4 elementi di `studio_selector`, `widgets.user-calendar`, `aws_test` e `pages.s3test` restano nella forma gia' in uso.
+
+| Chiave (famiglia) | Blade | File lingua toccati |
+|---|---|---|
+| `ui::studio_selector.*` (11) | `ui/studio-selector` | `studio_selector.php` nuovo in `it`, `en`, `de`, `es` |
+| `ui::widgets.user-calendar.*` (3) | `filament/widgets/user-calendar` | `widgets.php` in `it`, `en`, `de`, `es` |
+| `ui::auth.profile.*`, `ui::auth.logout.cancel_button` (10) | `components/blocks/change_password` | `auth.php` in `de` (requisiti password) e `es` |
+| `ui::components.state_icons.no_transitions` | `components/ui/state-icons-split` | `components.php` in `de`, `es` |
+| `ui::aws_test.no_results` | `awstest`, `test-results` | `aws_test.php` nuovo in `en`, `de`, `es` (in `it` c'era gia') |
+| `ui::pages.s3test.*` (2) | `filament/clusters/test/pages/s3test` | `pages.php` nuovo in `es` |
+| `ui::opening_hours.*` (6) | `filament/forms/components/opening-hours-field` | `opening_hours.php` nuovo in `es` |
+
+Note sui valori: `it` e' l'italiano naturale (nessuna Blade aveva un testo di riserva); `en`, `de`, `es` sono traduzioni, con `:studio_name` e `:count` invariati. `doctors_count` e' letto con `trans_choice` e usa il formato `{1} ...|[2,*] ...`. Per `studio_selector` in `es` la parola e' «clinica» e in `de` «Praxis», come nel `studio-selector.php` esistente.
+
+Restano 2 chiavi, fuori dal perimetro di questa passata (non sono in `Modules/UI/lang`): `user::login.page.title` e `user::login.page.subtitle`, usate da `components/layouts/auth-split` e assenti in `en`, `de`, `es` del modulo User.
+
+Da sapere, non toccato: `de/auth.php` ha ancora in italiano `register.*`, la maggior parte di `profile.*` (anche `update_password`, usata da `change_password`), `user_dropdown.*` e `logout.*` (il controllo le conta come presenti perche' la chiave esiste); `en/studio-selector.php` e `de/studio-selector.php` hanno ancora in italiano le voci `actions`, `empty`, `fields`, `accessibility`. Il controllo e' euristico e non cerca chiavi costruite a runtime; nessuna pagina e' stata guardata in un browser.
+
+### Passata 2026-10-30 (sessione 97f16a39, i18n-geo-ui: UI)
+
+Scanner `Modules/UI`: prima 162 occorrenze in 57 file (126 text, 9 attr, 3 route-page-name, 24 route-unknown), dopo 162 in 57 file: nessuna Blade toccata, ogni voce valutata.
+
+- Falsi positivi dello scanner (nessun testo da tradurre): direttive Blade e frammenti Alpine (`@error`, `@csrf`, `@method`, `@svg`, `@teleport`, `@break @case`, `, 'disabled': currentStep` in `stepper`, `aria-label` con `getDayAriaLabel(day)` e con `@js(__('ui::auth.navigation.*'))`).
+- Demo Tailwind lasciate: nomi di persona e di luogo («San Francisco, CA»), lorem ipsum, `USD`, marchi (Facebook, Twitter, WhatsApp, loghi `alt` Tuple/Mirage/StaticKit/Transistor/Workcation), nomi di file nei pannelli di codice.
+- Scaffold: `index` («Hello World»), `layouts/master` («Module UI»), `components/nav-link` («nav-link»), `filament/table/collapsible-row-content` («AAAAAAA»), `filament/widgets/stat-with-icon` («BBB», la Blade non compila gia' prima: la corregge un altro agente).
+- Non toccate per decisione dell'utente: 24 `route-unknown` e 3 `route-page-name` (`profile.edit` in `patient_dashboard`, `user_profile`, `ui/app/header`).
+- Controlli: `check-blade-keys` su `Modules/UI`: restano 2 chiavi mancanti, entrambe `user::login.page.*` (modulo User); le altre erano gia' state colmate dalla sezione «Chiavi mancanti colmate» qui sopra (task `ui-missing-lang-keys`), non da questa passata.
+- Non verificato: il confronto `en == it` sulle 944 chiavi usate dalle Blade trova 173 (en), 169 (de) e 157 (es) valori uguali all'italiano; la gran parte e' lorem ipsum, nomi di prodotto o termini uguali (Blog, Video, Logo); le voci italiane vere in `de/auth.php` sono gia' elencate sopra e non sono state toccate.
+
+
+<a id="cookiebar-visual-audit-story-087f2f3ec4"></a>
+
+## Cookiebar visual audit and accessibility compliance
+
+Fonte `stories/cookiebar-visual-audit.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: ui-audit-story
+title: Cookiebar visual audit and accessibility compliance
+status: todo
+links:
+  github_issue: 0
+  module: UI
+  related_stories:
+    - ui-module-bmad-setup.story.md
+    - phpstan-cleanup-ui.story.md
+created: 2026-10-14T13:36:00Z
+updated: 2026-10-14T13:36:00Z
+~~~
+
+</details>
+
+# Cookiebar Visual Audit
+
+## Objective
+
+Audit the `ui/cookiebar.blade.php` component for visual quality, accessibility, and compliance with cookie consent regulations (GDPR/LDMA).
+
+## Current State
+
+File: `laravel/Modules/UI/resources/views/components/ui/cookiebar.blade.php`
+
+Issues identified:
+- Inline `<script>` and `<style>` tags violate Livewire/Blade component isolation
+- No `prefers-reduced-motion` media query support
+- Auto-hide on scroll is jarring and may confuse users with motor impairments
+- No focus management for keyboard navigation
+- The `acceptText`, `rejectText`, `customizeText` props use `__()` but the default strings are hardcoded Italian
+- Missing `role="dialog"` and `aria-live` for screen readers
+- Cookie preference state not persisted in a testable way (`$wire.acceptAllCookies()` called but the Livewire method may not exist)
+- No test coverage for the component (see `ComponentFilesExistTest` only checks existence)
+
+## Actors Affected
+
+- **All visitors**: First thing seen on the front-of-house web properties (customer QR menu, waiter portal, public pages)
+- **Privacy officers**: Must verify GDPR/LDMA compliance before go-live
+
+## Acceptance Criteria
+
+- [ ] Remove inline `<script>`: move to a dedicated JS module or Livewire `wire:ignore`
+- [ ] Remove inline `<style>`: use Tailwind classes (already mostly done) with `@layer components`
+- [ ] Add `prefers-reduced-motion: reduce` to the scroll hide/show animation
+- [ ] Add `role="dialog" aria-live="polite"` and `aria-label` for screen readers
+- [ ] Ensure all buttons are reachable via Tab and have visible focus rings (`focus:ring-2`)
+- [ ] Verify `$wire.acceptAllCookies()`, `$wire.rejectAllCookies()`, `$wire.showCookiePreferences()` methods exist on the parent Livewire component
+- [ ] Add a Pest feature test that renders the cookiebar and asserts the presence of accept/reject buttons
+- [ ] Default strings should use translation keys consistently, not hardcoded Italian
+
+## Implementation Notes
+
+- The cookiebar is rendered on FO web pages (Folio routes). No Filament admin usage.
+- Related: the cookie policy URL should be configurable from `CompanyConfig` or the Cms module's settings.
+- Consider using the `a11y-accessibility` MCP server for automated accessibility checking.
+
+## Related Links
+
+- Component: `Modules/UI/resources/views/components/ui/cookiebar.blade.php`
+- Test: `Modules/UI/tests/Feature/ComponentFilesExistTest.php`
+- Convention: `bashscripts/docs/prompts/55-md-conventions.md`
+
+
+<a id="docs-organization-ui-story-0d093498ca"></a>
+
+## Riordino della docs del modulo UI
+
+Fonte `stories/docs-organization-ui.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Riordino della docs del modulo UI"
+type: story
+status: partial
+created: 2026-10-20
+updated: 2026-10-20
+module: UI
+tags: [docs, ui, bmad, riordino, gitignore, maiuscole, frontmatter]
+qmd: "ui docs riordino coppie maiuscole superseded gitignore story phpstan radice docs versionate frontmatter minimo indice canonico 00-INDEX vuoti"
+related:
+  - ../00-INDEX.md
+  - ./docs-ui-studio-e-ingressi.story.md
+  - ./phpstan-test-wave-ui.story.md
+  - ../../../Lang/docs/stories/docs-organization-lang.story.md
+  - ../../../../../bashscripts/docs/modular-bmad-story-policy.md
+  - ../../../../../bashscripts/docs/prompts/44-module-docs-continuous.md
+~~~
+
+</details>
+
+# Riordino della docs del modulo UI
+
+## Richiesta
+Fase BMAD documentazione (lane DOCS, UI, ultimo dei tre moduli). Ordine permanente dell'utente: riordinare di continuo le docs di moduli e temi. Perimetro: solo file `.md`, la loro organizzazione e `docs/.gitignore`. Nessun codice, nessun commit.
+
+## Analisi
+- `docs/.gitignore` aveva `phpstan*` (riga 214) con la negazione `!stories/phpstan-*.story.md` (riga 216): le story in `stories/` erano visibili, quelle fuori da `stories/` no. Il `.gitignore` radice del modulo non e' stato toccato.
+- Un'altra sessione lavora sulla radice della docs di UI: ha cancellato `readme.md` e `bmad/readme.md`, creato `readme-legacy-snapshot.md` e un `INDEX.md` non tracciato che si dichiara canonico. Questi file non sono stati toccati e spiegano parte della differenza nei numeri sotto (le coppie `readme.md`/`README.md` sono sparite da sole).
+- 305 dei 483 `.md` hanno 0 byte.
+
+## Modifiche
+- **`docs/.gitignore`**: aggiunta `!phpstan-*.story.md` subito dopo la regola esistente. Prova con `git check-ignore -v -n` e con l'exit code:
+  - prima: `docs/phpstan-test-wave-ui.story.md` e il path ipotetico `docs/phpstan-ipotetica-lcu.story.md` coperti da `docs/.gitignore:214:phpstan*` (exit 0, ignorati); `docs/stories/phpstan-ipotetica-lcu.story.md` gia' riabilitato da `:216`.
+  - dopo: gli stessi due path risolvono su `docs/.gitignore:218:!phpstan-*.story.md` (exit 1, visibili). `docs/phpstan-ipotetica-lcu.md` (non story) e `docs/phpstan/x.md` restano ignorati, come voluto.
+- **Gemelli per maiuscole**: canonico = nome minuscolo (eccezioni `README.md`, `AGENTS.md`, `00-INDEX.md`; per `INDEX.md`/`index.md` nelle sottocartelle, chi ha piu' riferimenti entranti). 7 gemelli marcati `status: superseded` con `superseded_by` (corpo invariato), tra cui la story `bmad/stories/STORY-UI-TABLE-LAYOUT-ENUM-TRANSLATIONS.md` (identica per sha256 al gemello minuscolo; due riferimenti entranti, quindi non cancellata, e le story non si cancellano mai). 1 gia' superseded (`00-index.md`). Nessuna cancellazione: nessun gemello aveva zero riferimenti con corpo equivalente.
+- **Frontmatter minimo** (title, type, status: draft, created, updated, module, tags) a 38 file senza, corpo invariato. Escluso `index.md` (famiglia degli indici in lavorazione altrove).
+- **Indice**: `00-INDEX.md` aggiornato con i conteggi reali e la sezione "Riordino della docs"; corretta la frase "non esiste `index.md`" (esiste, 2 righe).
+
+## Verifica
+Stesso script di misura di Lang e Cms (Python proprio, salta code fence e code span, controprova su cartella di prova), stessi criteri prima e dopo.
+
+| Misura | Prima | Dopo |
+|---|---|---|
+| File `.md` | 484 | 484 (con questa story; l'altra sessione ha tolto `readme.md` e `bmad/readme.md` e aggiunto `readme-legacy-snapshot.md`) |
+| `.md` nella radice di `docs/` | 223 | 223 |
+| Coppie di path solo per maiuscole (gruppi) | 15 | 13 |
+| Nomi con data o suffisso numerico | 0 | 0 |
+| Non vuoti senza frontmatter | 40 | 1 (`index.md`, escluso) |
+| `.md` di 0 byte | 305 | 305 |
+| Link relativi rotti | 313 | 275 |
+| File con marker di conflitto | 0 | 0 |
+| `.md` ignorati e non tracciati | 0 | 0 |
+
+Dei 15 gruppi iniziali, 2 sono spariti per la cancellazione di `readme.md` e `bmad/readme.md` fatta dall'altra sessione (verificato: `git ls-files` ha entrambe le coppie `README.md`/`readme.md`), 0 per la mia lane; i 7 gemelli marcati restano come path. Il calo dei link rotti (313 a 275) e' in parte dell'altra sessione: il mio lavoro non ha toccato link. Controprova degli zeri: marker con `rg -P` e `/bin/grep -E`; nomi datati con una regex indipendente (`find | grep -E`); 0 byte con `find -size 0` (305 nei due metodi).
+
+## Decisioni
+- Stessa regola di Lang e Cms: canonico minuscolo, gemello superseded, cancellazione solo con zero riferimenti.
+- Non ho toccato `INDEX.md`, `index.md`, `readme-legacy-snapshot.md` e le cancellazioni dell'altra sessione.
+
+## Aperto
+- **Due indici che si dichiarano canonici**: `00-INDEX.md` (contratto docs e ordine dell'utente) e `INDEX.md` non tracciato con `status: canonical`. Va deciso quale resta; l'altro deve rimandare.
+- **Coppie divergenti** (decisione dell'owner): `bmad/00-index.md` (9.9 KB) contro `bmad/00-INDEX.md` (3.5 KB); `wiki/00-index.md` contro `wiki/00-INDEX.md`; `wiki/agents.md` contro `wiki/AGENTS.md`; `wiki/INDEX.md` contro `wiki/index.md`.
+- **305 `.md` di 0 byte**: un file vuoto non e' documentazione ma e' tracciato e a volte referenziato (`filament/ListRecords.md` e `filament/listrecords.md` sono entrambi vuoti). Serve la decisione sul destino prima di cancellarli (regola: zero riferimenti, due metodi).
+- **Radice di `docs/`**: restano 223 `.md`. Nessuno strumento del repo sposta file tra cartelle riscrivendo i riferimenti.
+- **Link rotti**: la riparazione e' dello strumento in lavorazione in un'altra sessione; qui nessun `--fix`.
+
+
+<a id="docs-ui-studio-e-ingressi-story-9d1056730c"></a>
+
+## UI: studio del modulo e riordino degli ingressi docs
+
+Fonte `stories/docs-ui-studio-e-ingressi.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "UI: studio del modulo e riordino degli ingressi docs"
+type: story
+status: done
+created: 2026-10-14
+updated: 2026-10-14
+module: UI
+tags: [docs, organizzazione, ui, bmad, link]
+related: [bmad-output/stories/docs-organization/README.md, bmad-output/docs-architecture/module-theme-docs-contract.md, laravel/Modules/Fixcity/docs/stories/dcp-56-organizzazione-docs-moduli-e-temi.story.md]
+qmd: "ui docs studio ingressi readme 00-INDEX architecture verifica link rotti pest phpstan"
+~~~
+
+</details>
+
+# UI: studio del modulo e riordino degli ingressi docs
+
+Fase BMAD: documentazione e qualita' (DOC-010 e DOC-002 del piano `bmad-output/stories/docs-organization/`).
+
+## Richiesta
+
+Studiare il codice di `laravel/Modules/UI`, confrontarlo con `docs/` e correggere gli ingressi con soli fatti verificati. Misure di
+partenza dell'audit: 294 file `.md`, 96% dei link rotti, nessun `index.md`.
+
+## Analisi
+
+- Il contratto vuole `00-INDEX.md` come indice canonico: UI lo aveva, ma linkava `schema/` (cartella inesistente alla radice di
+  `docs/`). Il `README.md` era un elenco di tre link. Non va creato un `index.md`.
+- Il modulo e' un kit di primitive: 17 colonne, 19 campi form, 14 blocchi, 12 widget, 6 Actions, 3 modelli piu' `BaseModel`, nessuna
+  Resource CRUD, rotte vuote. Consumato da Activity, Blog, Cms, Media, User, Xot.
+- La mappa del codice `bmad/architecture.md` e' la migliore descrizione disponibile ma aveva 7 punti superati (cartella `app/Services`
+  inesistente, `resources/lang` inesistente, 15 colonne invece di 17, 11 widget invece di 12, PHPStan e Pest "non eseguiti").
+- Link: misurati con `--busy-minutes 0` (con il filtro di default il tool salta i file toccati da meno di 10 minuti e sottostima: 4 eventi
+  contro 1522). Cause dei 1522 eventi in 159 file: 1255 file del modulo che non esistono (di cui 891 in `_archive/INDEX.md`, un elenco
+  generato che punta a sottocartelle sparite), 122 verso docs di altri moduli o temi (soprattutto `Themes/docs/shared-components/`, che
+  non esiste), 84 verso `docs/` della radice del repo, 47 fuori dal modulo, 14 verso directory inesistenti.
+- Altri difetti: `bmad/purpose.md` e `wiki/purpose.md` hanno lo stesso corpo; `wiki/log.md` era citato da 3 file e non esisteva;
+  `investigation/ui-investigation.md` aveva YAML non valido (`#XXX` non quotato); `bmad/architecture.md` ha la chiave `title` doppia;
+  `bmad/stories/schema-org-reusable-components.story.md` contiene marker di merge; `laravel/Modules/UI/README.md` (fuori da `docs/`) ha
+  marker di merge non risolti e `ARCHITECTURE.md` e `GETTING_STARTED.md` hanno segnaposto `$MOD`.
+
+## Modifiche (solo in `laravel/Modules/UI/docs/`)
+
+| File | Modifica |
+|---|---|
+| `00-INDEX.md` | tolto `schema/`; directory classificate (canoniche, evidence, legacy); ingressi duplicati dichiarati; stato misurato |
+| `README.md` | da elenco di link a identita', ownership, contenuto con conteggi, quick start, limiti |
+| `decision-log.md` | voce 2026-10-14 in testa |
+| `wiki/log.md` | nuovo, con la voce del giorno |
+| `wiki/purpose.md`, `bmad/architecture.md` | in coda sezione "Verifica del 2026-10-14", testo originale intatto |
+| `investigation/ui-investigation.md` | YAML valido e `status: stale` con motivo |
+
+Non toccati: `stories/` altrui, `bmad/` (resto), `wiki/` (resto), `_archive/`, nessun file di codice, nessun `--fix` ne' `--annotate` del tool
+(`--annotate` agisce su tutta la cartella e non ha filtro per file: 1522 link in 159 file).
 
 ## Verifica
 
-```bash
-rg EnsuresUiDatabaseSchema Modules/UI   # vuoto
-cd laravel && php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/UI --no-progress
-# [OK] No errors
+```
+phpstan analyse Modules/UI                      exit 0
+pest Modules/UI/tests (sqlite :memory:)         Tests: 16 failed, 1 risky, 109 skipped, 218 passed (713 assertions), 99.24s
+   falliti: GroupColumnTest (3), OpeningHoursColumnTest (1), GetUserDataActionTest (7), UiBasePolicyBehaviorTest (1),
+            UiFilamentComponentsCoverageTest (1), UiGapCloser100Test (1), UiRemainingCoverage100Test (2); cause non indagate
+   saltati: 84 per "DB ui (themes/categories) non disponibile"
+php artisan module:list                          [Enabled] UI
 ```
 
-Nessun edit codice (dead code già cancellato). Nessun `@phpstan-ignore`,
-nessun edit `phpstan.neon`, nessun PhpstanProbe.
+Link non risolti sui file toccati (dry-run, `--by-name`, `--busy-minutes 0`, eventi `unresolved`, prima -> dopo): `00-INDEX.md` 1 -> 0 e
+`README.md` 1 -> 0 (entrambi il link a `schema/`); `decision-log.md`, `wiki/log.md`, `wiki/purpose.md`, `bmad/architecture.md`,
+`investigation/ui-investigation.md` e questa story 0 -> 0. Totale del perimetro 1522 -> 1518 (2 in meno sono i miei, gli altri 2 vengono da altre
+passate nello stesso periodo). I rimanenti 1518 sono in file che non ho toccato.
 
-## Pest gate
+## Decisioni
 
-Skip documentato: host di lavoro con vincolo no-Pest su produzione
-(`10.100.200.15`); AC di questa story è solo PHPStan + assenza trait.
-PHPUnit/Pest non applicabile a file già assente.
+- Un solo ingresso: `00-INDEX.md`; gli indici di `wiki/` e `bmad/` restano, dichiarati legacy.
+- Le verifiche si aggiungono in coda ai documenti altrui, non si riscrivono le loro righe.
+- Nessuna annotazione in massa: serve un filtro per file nel tool prima di usare `--annotate` su 159 file.
 
-## Status
+## Aperto
 
-**done**: 2026-09-24, agent `cursor-swarm-ui`.
+1. Cause dei 16 test falliti e dei 109 saltati: serve un database `ui` di scratch.
+2. Marker di merge in `laravel/Modules/UI/README.md` e in `docs/bmad/stories/schema-org-reusable-components.story.md`.
+3. Riordino dei 4 indici di `wiki/` e dei 4 di `bmad/` (DOC-004).
+4. `_archive/INDEX.md`: 891 link a sottocartelle inesistenti, da rigenerare o marcare superseded.
+5. Il tool dovrebbe accettare `--file` per `links --annotate`.
 
 
-<a id="git-status-fleet-merge-markers-ui-story-cae60eea7f"></a>
+<a id="inbound-content-cards-story-9dcc25a253"></a>
 
-## Story: bonifica marker merge residui modulo UI
+## Componenti riusabili per card contenuti
 
-Fonte `bmad/stories/git-status-fleet-merge-markers-ui.story.md`
+Fonte `stories/inbound-content-cards.story.md`
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Story: bonifica marker merge residui modulo UI"
+id: IM-UI-001
+title: "Componenti riusabili per card contenuti"
 type: story
 module: UI
-epic: quality
-status: done
-related:
-  - ../../../../Xot/docs/bmad/stories/merge-marker-fleet-residue.story.md
-updated: 2026-10-23
-tags: [docs, ui, bmad]
-qmd: "git-status-fleet-merge-markers-ui ui"
+epic: "II Contenuti pilota"
+status: backlog
+priority: P1
+owner: module:UI
+scope: "laravel/Modules/UI/docs/"
+created: 2026-10-15
+updated: 2026-10-15
+tags: [bmad, ui, card, wcag]
+qmd: "card articolo evento CTA accessibile riuso UI"
+related: [IM-BLOG-004, IM-CMS-001, IM-SIXTEEN-001]
+issues: []
+discussions: []
 ~~~
 
 </details>
 
-# git-status-fleet-merge-markers-ui
+# Componenti riusabili per card contenuti
 
-Bonifica dei marker di merge conflict committati da "laraxot" nel modulo `laravel/Modules/UI`
-(`<<<<<<<`, `=======`, `>>>>>>>`, varianti diff3 `||||||||`), secondo la strategia canonica
-della story Xot/merge-marker-fleet-residue:
+## Richiesta / scopo
+Come lettore voglio distinguere rapidamente articolo, evento, data, stato e azione primaria in una card accessibile.
 
-- HEAD pulito → `git checkout HEAD -- file`
-- HEAD sporco → restore blob dell'ultimo commit pulito in history
-- nessuna versione pulita → MANUAL
+## Acceptance Criteria
+- [ ] La card riusa dati Article e non contiene query o regole dominio.
+- [ ] Il link ha nome accessibile, focus visibile e target prevedibile.
+- [ ] La resa non dipende da font pesanti, colore solo o animazioni.
+- [ ] Il componente funziona nei temi owner senza duplicare markup inutilmente.
 
-Tool: `bashscripts/tools/resolve-merge-markers.sh` (detection: marker fuori dai code fence ```` ``` ````).
+## Tasks / Subtasks
+- [ ] Verificare componenti UI esistenti prima di aggiungere codice.
+- [ ] Documentare contratto dati minimo.
+- [ ] Coprire mobile, zoom e prefers-reduced-motion.
 
-## Stato iniziale
+## Owned File / Module Scope
+UI docs/componenti riusabili; nessun dominio Blog.
 
-- Branch: `dev`, up to date con `laraxot/dev`, worktree pulito (0 dirty, 0 unmerged).
-- `.gitattributes`: già pulito, nessun marker (nessuna copia template necessaria).
-- Lock: `bashscripts/lock/git-status-fleet-UI.lock` (preso dal fleet orchestrator).
+## Testing / Verifica
+Blade/view cache, audit WCAG manuale e snapshot solo se già convenzionale.
 
-## Risultati
+## Dipendenze
+IM-BLOG-002.
 
-| Metrica | Valore |
-|---|---|
-| File candidati (grep marker) | 453 |
-| restored_head | 0 |
-| restored_hist | 438 |
-| manual | 0 (2 fallback manuali, vedi sotto) |
-| skipped (marker solo dentro fence / file assenti) | 15 |
-| File modificati finali (`git status --porcelain`) | 438 |
-| Marker residui fuori fence dopo apply | **0** |
 
-## Fallback manuali (pathspec mancante nel commit "pulito")
+<a id="phpstan-zero-errors-ui-story-085825b5c4"></a>
 
-Lo script ha individuato come "ultimo commit pulito" `7a96868c`, ma in quel commit il path
-non esiste (`git show` falliva → blob considerato pulito per errore → `git checkout` con
-`error: pathspec did not match`). Risolti a mano cercando il commit pulito più recente in cui
-il path esiste davvero:
+## STORY  PHPStan zero errori: modulo UI
 
-| File | Commit restore | Nota |
-|---|---|---|
-| `docs/phpstan-corrections.md` | `3ac71f6d` | Contenuto "Gennaio 2025" del lato theirs già presente in `phpstan-corrections-gennaio.md` / `phpstan-corrections-january.md` → nessuna perdita |
-| `docs/components/legacy/full-calendar.md` | `5d04da30` | Blob pulito completo (259 righe) |
+Fonte `stories/phpstan-zero-errors-ui.story.md`
 
-Nessun file MANUAL/MANUAL_UNTRACKED irrisolto.
+<details><summary>Metadati della fonte</summary>
 
-## Verifica campionaria (commits_reverted più alti)
+~~~yaml
+title: "[STORY] PHPStan zero errori: modulo UI"
+type: story
+status: done
+priority: low
+created: 2026-10-28
+updated: 2026-10-28
+tags: [phpstan, ui, typecoverage, pest, bmad, swarm]
+related:
+  - "./phpstan-zero-errors-ui.dev.md"
+  - "../../../../../docs/stories/all-modules-phpstan-zero-errors.story.md"
+~~~
 
-Max `commits_reverted` = 5 (`docs/architecture-patterns.md`); nessun file >5.
+</details>
 
-- `docs/architecture-patterns.md` (5): unica perdita = 19 righe di link duplicati
-  `- **Architecture Overview**` / `- **Index**` (spazzatura di merge). OK.
-- `docs/README.md` (4): persa solo riga footer duplicata "Documento generato…". OK.
-- `docs/filament/file-upload-component.md` (4): perse righe frontmatter duplicate con
-  placeholder `<nome repository>` (lato scartato). OK.
+# Story: PHPStan zero errori: modulo UI
 
-## Esito verifica finale
+## User Request
 
-- Zero marker fuori code fence in tutto il modulo (awk detection identica allo script).
-- 438 file modificati nel worktree, **nessun commit eseguito** (da committare a valle del fleet).
+Swarm PHPStan (2026-10-28): zero errori in `UI` (2 di baseline).
 
-## Nota Pest / test
+## Analysis
 
-Solo file `docs/*.md` toccati: nessun comportamento di codice modificato → test Pest skippati
-per scelta (non pertinenti a bonifica documentale).
+Una sola causa: `typeCoverage.paramTypeCoverage`, soglia 99 % **di progetto** (non di modulo). Il parametro non tipizzato era `$column` nella closure di `array_map` in `EventColumnTest` e `OrganizationColumnTest`, che verifica la proiezione `fields([...])` delle colonne schema.org. `GroupColumn::getFields()` dichiara `array<Column>` → il parametro e' `Filament\Tables\Columns\Column`.
 
-## Note operative
+## Result (verificato 2026-10-28)
 
-- Lo script è terminato con un falso `syntax error` a EOF (file riletto/shifted durante
-  l'esecuzione): tutti i 438 apply erano già completati; verificato a posteriori.
-- Bug minore del tool segnalato: `blob_has_markers` tratta "path assente nel commit" come
-  "pulito" → `git checkout` fallisce con pathspec error. Workaround applicato manualmente.
+- `phpstan analyse Modules/User Modules/Gdpr Modules/UI` → UI **2 → 0**; full-tree: 0 errori in UI e nessun `paramTypeCoverage` nell'albero.
+- `php -l` pulito. **Pest non eseguito** (`.env.testing` = MySQL); la modifica e' solo un tipo nativo su una closure.
 
-## Review blocchi divergenti
+## Acceptance Criteria
 
-Seconda passata sul pack `/tmp/review-UI.md` (58 blocchi, 40 file) dopo il merge
-`--allow-unrelated-histories` da `laraxot/dev`. Scelta provvisoria "ours" già nel worktree;
-valutato caso per caso con le regole canoniche (stub→canonico, kebab/lowercase, contenuto
-più curato, union deduplicata, zero marker). Molti file contenevano **entrambe le versioni
-concatenate o interleaved** (2-9 copie dello stesso doc): in quei casi tenuta una copia sola.
+- [x] 0 errori PHPStan in `Modules/UI`
+- [x] Nessun `@phpstan-ignore`, baseline o modifica a `phpstan.neon`; nessun file cancellato
+- [ ] Pest `EventColumnTest` / `OrganizationColumnTest` in sqlite
+- [ ] Commit (il modulo e' in un rebase interattivo dell'utente: nessun commit fatto)
 
-| File | Blocco | Decisione | Motivo |
-|---|---|---|---|
-| docs/ARCHITECTURE.md | 1 | ours | theirs = solo marker garbage |
-| docs/INDEX.md | 6 | ours | theirs vuoto/markers |
-| docs/_archive/readme.md | 1 | union | badge `Laravel 13.x` (repo è Laravel 13) + URL badge coerente |
-| docs/_archive/readme.md | 2 | union | idem; header doppio deduplicato |
-| docs/_integration/carousel-slider.md | 3 | union | copia con frontmatter completo + 4 link; scartata copia con YAML aperto e meno link |
-| docs/_integration/flip-cards.md | 8 | union | contenuto reale su entrambi (header+github theirs, flourish ours) → copia unica |
-| docs/_integration/flip-cards.md | 9 | union | 4 copie concatenate → una |
-| docs/_integration/page-builder.md | 2 | union | frontmatter chiuso + heading + link; rimosso heading orfano pre-frontmatter |
-| docs/architecture-patterns.md | 1 | ours | link lowercase; refs uppercase aggiornate a file kebab esistenti |
-| docs/changelog.md | 2 | ours | theirs vuoto |
-| docs/cms-link.md | 7 | ours | link `docs/` (nuova convenzione) vs `project_docs/`; seconda copia eliminata |
-| docs/cms-themes-link.md | 2 | ours | `../../../../docs/` (root docs) + copia `docs/`; scartata copia `project_docs/` |
-| docs/conflict-resolution-locationselector.md | 6 | ours | `../docs/` vs `project_docs/` triplicato |
-| docs/filament-components-errors.md | 2 | ours | `../../../../docs/filament/components.md` (root docs); tenuta copia ricca con esempi |
-| docs/filament-components-errors.md | 5 | union | regola `Modules/UI/docs/` + item 4 (unione delle due liste) |
-| docs/filament-components-location-studio.md | 2 | theirs | `<nome progetto>.` pulito vs `<nome progetto>corrente` artefatto |
-| docs/filament-components-location-studio.md | 10 | ours | theirs solo markers |
-| docs/filament-components-location-studio.md | 11 | ours | theirs vuoto |
-| docs/filament-components-usage.md | 5 | theirs | `Modules/UI/...` = convenzione del file; collassati 6 dup |
-| docs/filament-error-fileupload-buttonlabel.md | 5 | ours | `Patient/docs/` vs `project_docs/`; copia2 con URL rotta eliminata |
-| docs/flags-components-1.md | 1 | theirs (file eliminato) | variante stale con `SaluteOra` hardcoded, sottoinsieme di flags-components.md |
-| docs/flags-components.md | 2 | theirs | `<nome progetto>` pulito vs `corrente`/vuoti; 6 varianti → 1 |
-| docs/git-multi-org-sync-handoff.md | 1 | ours | ours include theirs + link concreto |
-| docs/iconstatesplitcolumn-actions-implementation.md | 2 | ours | Filament 4.x > 3.x |
-| docs/iconstatesplitcolumn-implementation.md | 4 | union | file era ~9 copie interleaved; ricostruito da variante con `<nome progetto>` + Filament 4.x |
-| docs/layouts-and-themes.md | 2 | ours | copia ours (docs/, 7-up) tenuta; depth corretta a `../../../../docs/` |
-| docs/layouts-and-themes.md | 5 | ours | idem |
-| docs/mcp-integration.md | 2 | theirs | `base_ptvx_fila5` = questo repo; rimossa coda doc duplicata (~350 righe) |
-| docs/multi-org-sync-laraxot-provtv.md | 2 | ours | theirs vuoto |
-| docs/navigation-components.md | 5 | theirs | `lang/{locale}/auth.php` = convenzione file |
-| docs/optimization-recommendations.md | 1 | ours | union level10+Level9 già presente |
-| docs/optimization-recommendations.md | 7 | ours | `per <nome progetto>` + rimossa riga troncata `per` |
-| docs/optimization-recommendations.md | 10 | ours | union level10+Level9 |
-| docs/paths-and-assets-1.md | 6 | file eliminato | variante stale `saluteora` di paths-and-assets.md |
-| docs/paths-and-assets-1.md | 7 | file eliminato | idem |
-| docs/paths-and-assets-1.md | 8 | file eliminato | idem |
-| docs/paths-and-assets-1.md | 10 | file eliminato | idem |
-| docs/paths-and-assets.md | 7 | ours | righe tabella `[project-root]` reintegrate nella copia tenuta (file era 3 copie) |
-| docs/paths-and-assets.md | 12 | theirs | `Modules/UI/...` relativo vs path assoluto macchina `/var/www/html/ptvx` |
-| docs/philosophy-dev-rules.md | 1 | union | `architecture.md` + `testing.md` (`root-md-files/` inesistente) |
-| docs/philosophy.md | 3 | union | variante "Predictable" (coerente col doc, forma maggioritaria) |
-| docs/project-structure.md | 1 | ours | lowercase `architecture.md` |
-| docs/root-md-files/changelog.md | 3 | ours | file non presente in worktree (contenuto in `raw/root-import/changelog.md`) |
-| docs/root-md-files/philosophy.md | 1 | ours | file non presente in worktree |
-| docs/spatie-media-library-migration-1.md | 4 | file eliminato | variante stale `saluteora`+Filament 3.x di spatie-media-library-migration.md |
-| docs/spatie-media-library-migration-1.md | 7 | file eliminato | idem |
-| docs/spatie-media-library-migration.md | 2 | ours | theirs vuoto |
-| docs/spatie-media-library-migration.md | 14 | ours | `BaseModel <nome progetto>` vs theirs placeholder perso; rimossi frammenti tronchi `odel` |
-| docs/spatie-media-library-migration.md | 47 | theirs | `Modules/{ModuleName}` = placeholder corretto in posizione modulo |
-| docs/spatie-media-library-migration.md | 62 | theirs | idem |
-| docs/spatie-media-library-migration.md | 80 | theirs | idem |
-| docs/standards/auth-form-standards.md | 5 | union | link `./form-standards.md` (kebab esistente); copia2 compressa eliminata |
-| docs/stories/01.UI-phpstan-fix.story.md | 1 | theirs | titolo theirs già nel worktree (più recente) |
-| docs/stories/01.UI-phpstan-fix.story.md | 2 | theirs | `updated: 2026-09-23` > entrambe le date |
-| docs/wiki/agents.md | 3 | ours | stub canonico mantenuto; **nota**: target canonico `Themes/docs/shared-components/AGENTS-Modules.md` assente nel worktree |
-| docs/wiki/concepts/xotbase-inheritance-audit.md | 1 | ours | union generico+concreto già presente |
-| docs/wiki/how-to/gitmodules-sync-session.md | 1 | ours | union già presente |
-| docs/wiki/log.md | 8 | ours | theirs vuoto |
+## Decisioni aperte
 
-**Conteggio** (58 blocchi): ours 29 · theirs 11 · union 11 · file eliminato (stale dup) 7
-(3 file: `flags-components-1.md`, `paths-and-assets-1.md`, `spatie-media-library-migration-1.md`).
+- `EventColumnTest` e `OrganizationColumnTest` differiscono solo per classe, nomi e numeri attesi: candidati a un dataset Pest unico (non fatto: fuori dallo scopo degli errori).
+- `.md` con suffisso numerico nel nome (`phpstan-fixes.md`, `phpstan-radio-badge-fix.md`, `wiki/_integration/*-1.md`): rinomina non fatta (collisioni con i file senza suffisso, da unire a mano).
 
-### File fuori pack con marker reali (bonificati per arrivare a zero marker)
+## GitHub (tracciamento)
 
-| File | Esito | Motivo |
-|---|---|---|
-| docs/svg-icons-automatic-registration.md | risolto in place | union URL commenti; droppato `fixcity.local` stale |
-| docs/brands-icons-integration.md | risolto in place | idem |
-| docs/blade-data-handling-1.md | risolto in place | blocco blank-vs-whitespace |
-| docs/file-naming-rules.md | risolto (ours) | `CHANGELOG.md` coerente con la regola del doc stesso |
-| docs/filosofia-modulo-ui.md | risolto (ours ×2) | `modulo operativo` generico vs `TechPlanner` stale |
-| docs/testing.md | risolto (union) | `<nome progetto>_data_test`: entrambi i lati stale (`quaeris`/`modulo questionari` rotto) |
-| docs/wiki/context-compression.md | risolto (union) | `<nome progetto>-docs` + `project-docs`; droppato `fixcity` |
-| docs/wiki/schema.md | risolto | solo `schema.md` nel tree (il doc stesso dichiara SCHEMA.md duplicato) |
-| docs/SVG_ICONS_AUTOMATIC_REGISTRATION.md | eliminato | dup UPPERCASE del file kebab (contenuto identico) |
-| docs/BRANDS_ICONS_INTEGRATION.md | eliminato | dup UPPERCASE di brands-icons-integration.md |
-| docs/architecture_rules.md | eliminato | sottoinsieme snake di architecture-rules.md (0 righe uniche) |
-| docs/form_filament_widgets.md | eliminato | sottoinsieme snake di form-filament-widgets.md |
-| docs/vscode_php_setup.md | eliminato | sottoinsieme snake di vscode-php-setup.md |
-| docs/bugfix-table-layout-action-.md | eliminato | dup artifact; uniche righe = curl stale, canonico ha `<nome progetto>` |
-| docs/bugfix-table-layout-action-conflict.md | eliminato | idem |
+### Issues
+- TODO (`gh` non installato su questa macchina)
+### Discussions
+- TODO
 
-### Altri duplicati stale eliminati (convenzione kebab, canonico presente)
 
-`blade-data-handling.md`, `_integration/{carousel_slider,custom_firm_fields,custom_theme,
-flip_cards,page_builder,tailwind_themes}.md`, `standards/{form_standards,auth_form_standards}.md`,
-`svg_icons_automatic_registration.md`, `DESIGN_COMUNI_IMPLEMENTATION.md`,
-`_archive/{svg_icons_automatic_registration,brands_icons_integration}.md`,
-`paths_and_assets.md`, `paths-and-assets_1.md`, `filament_components_usage.md`,
-`filament-components-usage_1.md`, `iconstatesplitcolumn{,-actions}-implementation{-1,_1}.md`,
-`iconstatesplitcolumn_implementation.md`, `iconstatesplitcolumn_actions_implementation.md`,
-`brands_icons_integration.md`, `svg_icons_complete.md`, `SVG_ICONS_COMPLETE.md`,
-`brands_icons.md`, `BRANDS_ICONS.md`, `PROJECT-STRUCTURE.md`.
+<a id="placeholder-translations-cleanup-story-b8b56ad661"></a>
 
-Tutti verificati come sottoinsiemi/duplicati del canonico kebab (0 righe uniche reali o solo
-righe stale `saluteora`/`fixcity`/`project_docs`). Refs rotte verso i file eliminati corrette
-in `architecture-patterns.md`, `svg-icons-automatic-registration.md`,
-`_archive/svg-icons-automatic-registration.md`, `filament-components-usage.md`,
-`legacy/filament-components-usage.md`, `roadmap/roadmap.md`, `conflitti_merge_risolti.md`,
-`_archive/conflitti_merge_risolti.md`, `_archive/filament_components_usage.md`.
+## Via le traduzioni segnaposto dai file di lingua
 
-### Esito verifica
+Fonte `stories/placeholder-translations-cleanup.story.md`
 
-- `grep -rn '^<<<<<<<\|^=======$\|^>>>>>>>\|^|||||||'` su `laravel/Modules/UI` → **0 hit**.
-- File con menzioni `<<<<<<<` in prosa/backtick (story/doc sui marker): lasciati intatti.
-- `PHILOSOPHY.md` (1311 righe, doc diverso e più ricco di `philosophy.md`) **mantenuto**:
-  contenuto distinto, non un duplicato: solo naming non conforme (segnalato).
-- Debris `ours+theirs` residui (righe duplicate consecutive) restano in ~35 file NON nel pack
-  (es. `readme.md`, `frontend.md`, `studio-card-selector-implementation.md`,
-  `overview-extended.md`): non toccati, fuori scope del pack: da instradare a batch dedicato.
-- `docs/raw/root-import/` contiene varianti `-1` dei doc importati (es. `changelog-1.md`):
-  non toccate, area `raw/` dichiarata immutable dal wiki schema.
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: story
+slug: placeholder-translations-cleanup
+title: "Via le traduzioni segnaposto dai file di lingua"
+status: done
+created: 2026-11-10
+updated: 2026-11-10
+related:
+  - "../../../Lang/docs/stories/placeholder-translations.story.md"
+~~~
+
+</details>
+
+# Via le traduzioni segnaposto dai file di lingua
+
+Rimosse le voci `helper_text`, `placeholder`, `description`, `tooltip`, `label`, `heading` e `hint` uguali al nome del
+campo. Le aveva scritte il salvataggio automatico delle chiavi mancanti (`AutoLabelAction`, solo in locale) e
+comparivano in produzione come testo sotto e dentro i campi. Eliminati anche i file `.php` senza nome.
+
+Strumento: `php artisan lang:clean-placeholders {Modulo} [--dry-run]` (modulo Lang). Tocca solo i file di soli
+dati: quelli che chiamano funzioni restano come sono.
+
+
+<a id="psr-4-naming-and-dead-code-story-bac30a8140"></a>
+
+## Fix PSR-4 namespace, duplicate fixture and dead test enum in UI
+
+Fonte `stories/psr-4-naming-and-dead-code.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: psr-4-naming-and-dead-code
+title: Fix PSR-4 namespace, duplicate fixture and dead test enum in UI
+module: UI
+type: bugfix
+status: done
+parent: Modules/Xot/docs/bmad/stories/5.301-psr-4-autoload-compliance-fleet.story.md
+tags: [ui, psr-4, namespace, fixtures, tests, dead-code]
+~~~
+
+</details>
+
+# Fix PSR-4 namespace, duplicate fixture and dead test enum in UI
+
+## Context
+
+`composer dump-autoload` (run from `laravel/`) flagged three UI items. Parent plan: [Story 5.301, PSR-4 autoload compliance fleet](../../../../Xot/docs/wiki/reference/raccolta-storie-e-requisiti.md#5-301-psr-4-autoload-compliance-fleet-story-16d3001a33).
+
+## Decisions
+
+### B. Enum namespace (`Modules\UI\App\Enums` to `Modules\UI\Enums`)
+
+- File: `app/Enums/UiGroupColumnTypeEnum.php`.
+- PSR-4 maps `Modules\UI\` to `app/`, so the namespace must be `Modules\UI\Enums`. `App\` also collides with Laravel's root namespace.
+- Grep of `laravel/` for `Modules\UI\App` found no code consumer of this enum. Other hits were in docs (`Modules/Xot/CHANGELOG.md`, `Modules/Xot/docs/core/naming-conventions.md`, `Modules/UI/docs/ottimizzazioni-super-dry-kiss.md`). They are historical or illustrative and were left untouched.
+- Cases and `getLabel()` are unchanged.
+- Note: `Modules/UI/docs/bmad/stories/group-column-type-enum-getlabel-fix.story.md` says the real enum "remains unchanged". The namespace correction is an explicit exception requested for this PSR-4 fix. That story is not edited.
+
+### C. Duplicate fixture (`UiPhpstanTraitProbes.php`)
+
+- `diff` confirmed `tests/Fixtures/UiPhpstanTraitProbes.php` is identical to `tests/Fixtures/EnsuresUiDatabaseSchemaProbe.php`, the correctly named file.
+- Repo grep for `UiPhpstanTraitProbes`: code had no references. Only docs referenced it: `Modules/Xot/docs/bmad/stories/5.301-psr-4-autoload-compliance-fleet.story.md`, `Modules/UI/docs/bmad/stories/cluster3-phpstan-swarm.story.md`, `Modules/UI/docs/stories/19.UI-merge-conflict-resolution.story.md`, `Modules/UI/docs/stories/phpstan-test-wave-ui.story.md`. These are historical and were left untouched.
+- Decision: delete the duplicate. `EnsuresUiDatabaseSchemaProbe.php` remains.
+
+### D. Dead `TestWorkerType` enum in `tests/Feature/GroupColumnTest.php`
+
+- Grep of `Modules/UI` for `TestWorkerType`: the only code hit was the declaration. Other hits were in `Modules/UI/docs/wiki/index.md` (a title line).
+- The test body never uses it. The fixture `Modules\UI\Tests\Fixtures\UiGroupColumnTypeEnum` already provides a BackedEnum with `HasLabel`.
+- Decision: remove the declaration and its "Local test enum" comment (15 lines). The rest of the test is unchanged.
+
+## Files changed
+
+- `laravel/Modules/UI/app/Enums/UiGroupColumnTypeEnum.php`: namespace line.
+- `laravel/Modules/UI/tests/Fixtures/UiPhpstanTraitProbes.php`: deleted (tracked file).
+- `laravel/Modules/UI/tests/Feature/GroupColumnTest.php`: dead enum removed.
+
+## Verification
+
+```
+php -l app/Enums/UiGroupColumnTypeEnum.php            -> No syntax errors detected
+php -l tests/Feature/GroupColumnTest.php              -> No syntax errors detected
+
+composer dump-autoload
+(no warning mentions UiGroupColumnTypeEnum, UiPhpstanTraitProbes or GroupColumnTest;
+ the remaining PSR-4 warnings are in Modules/IndennitaResponsabilita only)
+
+./vendor/bin/pest Modules/UI/tests/Feature/GroupColumnTest.php --colors=never
+Tests: 3 failed, 15 passed (26 assertions)
+Failed:
+- GroupColumn view rendering > it renders IconColumn boolean via toEmbeddedHtml instead of raw 1
+- GroupColumn view rendering > it applies TextColumn formatState ...
+- GroupColumn view rendering > it renders SelectColumn via toEmbedded...
+Errors: BindingResolutionException "Target [Illuminate\Contracts\View\Factory] is not instantiable"
+        and "Target class [translator] does not exist."
+```
+
+The three failures are in tests that call `view()` and `__()` without the application container. `tests/Feature/GroupColumnTest.php` does not declare `uses(\Modules\UI\Tests\TestCase::class)`, which `Modules/UI/tests/Pest.php` requires. The removed enum is not referenced by these tests, so this change does not cause them. This is a pre-existing gap that is out of scope for this story. Fixing it would be a follow-up story. No database error occurred, so the DB guard did not block the run.
+
+## Related
+
+- Sibling story for the Sigma module: `Modules/Sigma/docs/stories/psr-4-web-service-import-table-test.story.md`.
+
+
+<a id="services-to-actions-ui-story-06e4a1e8bb"></a>
+
+## STORY  Services -  Actions nel modulo UI (residui riapparsi)
+
+Fonte `stories/services-to-actions-ui.story.md` · stato done
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "[STORY] Services -> Actions nel modulo UI (residui riapparsi)"
+type: story
+status: done
+priority: medium
+created: 2026-10-08
+updated: 2026-10-08
+module: UI
+tags: [bmad, services, queueable-actions, no-services-rule, null-object, cleanup]
+qmd: "ui services residui riapparsi ComponentService ThemeService UIService NullMapService NullGeocodingService Adapters Map"
+related:
+  - ./ui-services-to-actions.story.md
+  - ../../../../bmad-output/epic-code-standards-services-mixed-const.md
+  - ../../../../bashscripts/ai/wiki/rules/no-services-rule.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Services -> Actions nel modulo UI](../argomenti/storie-concluse.md#0027-services-to-actions-ui-2fa0051b55). Originale: `git show f6c6bfbc93:laravel/Modules/UI/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Services -> Actions nel modulo UI**
+
+
+<a id="ui-filament-contract-and-livewire-retire-story-50e0ceb728"></a>
+
+## UI: contratto Filament, ritiro del Toast Livewire e copie risorte
+
+Fonte `stories/ui-filament-contract-and-livewire-retire.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "UI: contratto Filament, ritiro del Toast Livewire e copie risorte"
+type: story
+status: ready-for-dev
+priority: P2
+created: 2026-10-20
+updated: 2026-10-20
+module: UI
+epic: ../../../Xot/docs/bmad/epic-code-quality-ratchet.md
+depends_on: [xot-test-harness-truth, livewire-to-filament-widgets-fleet]
+related: [../../../Xot/docs/bmad/stories/livewire-to-filament-widgets-fleet.story.md, ../../../Xot/docs/stories/code-quality-filament-label-audit.story.md, services-to-actions-ui, docs-organization-ui]
+tags: [ui, filament, blueprint, livewire, toast, location-selector, label, sqlite, ratchet-w3]
+qmd: "ui filament contratto Toast Livewire ToastWidget LocationSelector to_geo location_selector extends diretti blueprint widget label hardcoded skip sqlite TestCase"
+~~~
+
+</details>
+
+# UI: contratto Filament, ritiro del Toast Livewire e copie risorte
+
+Fase BMAD: Plan (scheda di lavoro per domani). Scritta in sola lettura, senza Pest ne' PHPStan. Cifre del 2026-10-20 13:50-14:05 UTC, volatili.
+
+## Richiesta
+Ordine permanente dell'utente: migliorare la qualita' del codice con BMAD + second brain + filament blueprint, andando alla sorgente e capendo lo scopo, non il messaggio d'errore.
+
+## Scopo
+UI fornisce i pezzi di interfaccia condivisi (widget, colonne, campi) usati dai pannelli e dal front office. Il `Toast` doveva mostrare messaggi di feedback all'utente. La story di migrazione ha gia' creato il gemello Filament `ToastWidget` e lo monta nel layout UI, ma ne' la classe Livewire ne' il widget mostrano nulla: le loro viste sono un `<div>` vuoto. Il vero ascoltatore dell'evento `toast` (Alpine, 439 righe) sta in una vista che nessuna classe rende, e 4 file lanciano comunque `dispatch('toast', ...)`. Ritirare il guscio senza decidere dove vive il toast significa spegnere un feedback che forse non si e' mai visto. Il resto sono contratti del blueprint (basi XotBase, lingua, nessuna logica nei form) e copie tornate col pull.
+
+## Stato misurato
+- Toast Livewire: `Modules/UI/app/Http/Livewire/Toast.php` (26 righe, render di `ui::livewire.toast`, 8 righe, `<div>` vuoto). `_components.json` di `Http/Livewire` e' `[]`: l'alias `toast` non e' registrato. Tag: `Modules/User/resources/views/components/layouts/main.blade.php:48` `<livewire:toast />` e `UI/resources/views/components/layouts/main.blade.php.stub:23`. Gemello: `Filament/Widgets/ToastWidget.php` (40 righe, `$isDiscovered = false`, vista `ui::filament.widgets.toast` di 7 righe, vuota), montato da `UI/resources/views/components/layouts/main.blade.php:27`. Test: `tests/Unit/UiGapCloser100Test.php:22,46-48` (Toast) e `:51-52` (ToastWidget). `rg -n 'livewire:toast|ToastWidget' Modules --glob '*.php' --glob '*.blade.php' --glob '*.stub'`.
+- Ascoltatore vero: `Modules/User/resources/views/livewire/toast.blade.php` (439 righe, `window.addEventListener('toast', ...)`), nessuna classe lo rende. Dispatcher: `Quaeris/.../ViewQuestionChart.php:77,85`, `User/app/Filament/Widgets/Profile/DeleteAccountWidget.php:35,44`, `User/app/Http/Livewire/Profile/DeleteAccount.php:31,41,52` (`rg -n "dispatch\('toast'" Modules/*/app`). Nel layout User c'e' gia' `@livewire('notifications')` (:49).
+- `extends` diretti di Filament in `app/Filament`: 1, `Forms/Components/LocationSelector.php` (`Filament\Schemas\Components\Group`); il censimento ne contava 4, ma `OpeningHoursColumn`, `TimestampColumn`, `SortableIdColumn` estendono ormai `XotBaseTextColumn` (modifiche non committate: `git -C Modules/UI status --short`). Script risolto con gli `use`; controprova su Notify trova `ChannelCheckboxList`.
+- `LocationSelector`: in UI esistono `app/Filament/Forms/Components/LocationSelector.php` (420 righe), `LocationSelector.php.to_geo` (377 righe) e `lang/{de,en,it}/location_selector.php` (25 righe ciascuno), tutti tracciati; Geo ha la sua `Geo/app/Filament/Forms/Components/LocationSelector.php` (`extends XotBaseGroup`, chiavi `geo::location_selector`, lang presente). Zero chiamanti della copia UI (`rg -n 'Forms\\Components\\LocationSelector' Modules`). Storia: tolta l'8 ottobre (`0ecaedc4`), tornata col pull del 20 ottobre.
+- Blueprint: `docs/bmad/filament-blueprint.md:29` dice "Nessuna Resource tipizzata"; i file Filament sono 74: 12 widget (`Widgets/`), 17 colonne (`Tables/Columns`), 21 form (`Forms`), 2 `Components`, 1 pagina. Nessun elenco.
+- Etichette hardcoded: 19 (`Components/Schema/PersonForm.php` 18, `Tables/Columns/IDColumn.php:23`); comando: `rg -nP -e "->(label|placeholder|helperText|heading|description|title)\(\s*['\"][^'\"\$]*[A-Za-z][^'\"\$]*['\"]\s*\)" Modules/UI/app/Filament | rg -v '^\S+:\d+:\s*(//|\*|/\*)'` (senza il secondo `rg` conta anche i commenti: 21). Il censimento diceva 20.
+- Skip: 22 (`rg -o 'markTestSkipped|->skip\(' Modules/UI/tests --glob '*Test.php' | wc -l`), quasi tutti su temi che non ci sono (`pub_theme`, Sixteen, Kalshi, TwentyOne; in `laravel/Themes` esiste solo `Zero`): `ComponentReorganizationTest.php` 10, `ComponentFilesExistTest.php` 4, `KalshiHeroComponentTest.php` 2.
+- sqlite: `tests/TestCase.php:51` (`$connectionsToTransact` con `sqlite`), `:67` `prepareSharedSqliteForTesting()`, `:133` `str_contains($database, 'fixcity_data.sqlite')` (nome di un altro progetto; esiste `XotBaseTestCase::sharedSqlitePath()` a `:258`).
+
+## Lavoro
+1. **Decidere dove vive il toast**, poi ritirare il guscio. Opzione A: convertire i 4 file dispatcher a `Filament\Notifications\Notification::make()->...->send()` (gia' montato nel layout) e cancellare vista orfana da 439 righe, `Toast.php`, `ui::livewire.toast`, tag e riga di stub, test `UiGapCloser100Test.php:46-48`. Opzione B: portare l'ascoltatore nella vista di `ToastWidget`. Rischio basso per A, medio per B; i dispatcher sono in Quaeris e User (altri owner).
+2. **Cartella `UI/app/Http/Livewire`**: dopo il punto 1 resta solo `_components.json`; la guardia `Xot/tests/Unit/NoLivewireDirectoriesInModulesTest.php` vuole la cartella assente. Rischio basso.
+3. **`LocationSelector` e coda** (5 file): cancellare dalla copia UI classe, `.to_geo`, 3 lang (Geo ha il proprio, nessun chiamante); poi `extends` diretti = 0. Rischio basso, ma il prossimo pull li riporta di nuovo: avvisare chi sincronizza (decisione 2).
+4. **Blueprint**: aggiungere a `docs/bmad/filament-blueprint.md` l'elenco dei 12 widget, delle colonne e dei campi, togliere "Nessuna". Rischio nullo.
+5. **19 etichette**: chiavi in `lang/<locale>/` di UI, `->label()` tolto dove la risoluzione e' automatica; `helperText('schema.org: name')` e' nota tecnica, decidere se e' testo utente. Coordinare con `code-quality-filament-label-audit`.
+6. **22 skip su temi assenti**: i test descrivono temi di altri progetti. Spostarli nel tema o cancellarli, non lasciarli verdi per salto.
+7. **sqlite**: `TestCase.php:133` usare `sharedSqlitePath()`; sqlite -> MySQL `_test` segue la decisione 1 di `xot-test-harness-truth`.
+
+## Acceptance criteria
+- [ ] `rg -n 'livewire:toast' Modules --glob '*.php' --glob '*.blade.php' --glob '*.stub'` non stampa nulla.
+- [ ] `ls Modules/UI/app/Http/Livewire` fallisce.
+- [ ] Ogni `dispatch('toast'` in `Modules/*/app` e' sparito o ha un ascoltatore montato (comando del Stato misurato).
+- [ ] Lo script `extends` diretti stampa 0 su UI.
+- [ ] `ls Modules/UI/app/Filament/Forms/Components/LocationSelector.php*` fallisce; `ls Modules/UI/lang/*/location_selector.php` fallisce.
+- [ ] Il comando delle etichette (con il filtro dei commenti) stampa 0; `rg -n 'Nessuna' Modules/UI/docs/bmad/filament-blueprint.md` non stampa nulla.
+- [ ] `rg -n 'fixcity_data' Modules/UI/tests` non stampa nulla.
+
+## Verifica
+Rilanciare i comandi di "Stato misurato"; per ogni zero, ripetere il `rg` su un caso noto (es. `rg -n 'livewire:toast' Modules/User` deve trovare la riga 48 prima della modifica). Dopo la cancellazione, `rg -w` sui nomi in `app`, `resources`, `routes`, `config`, `tests`; PHPStan mirato sui file toccati, in coda.
+
+## Vincoli
+- Nessun Pest/PHPUnit finche' la guardia DB non e' dentro e l'utente non ha confermato che i DB `*_test` sono usa-e-getta.
+- PHPStan solo mirato e in coda `flock` di `11-phpstan.md`; un solo run completo a swarm fermo e a RAM libera. `laravel/phpstan.neon` immutabile.
+- Un solo agente per modulo che edita PHP (UI qui; User e Quaeris per i dispatcher). Forward-only. Pest resta Pest.
+- Niente nuovi `*Service`; logica in Spatie QueueableAction con `execute()`. Niente `mixed`, `@var`, ignore di comodo.
+
+## Decisioni aperte
+1. Toast: A (Notifiche Filament) o B (ascoltatore nel widget)? Proposta: A, perche' `@livewire('notifications')` e' gia' nel layout. 2. `LocationSelector` in UI: cancellare davvero (e come impedire che il pull lo riporti) o tenerlo come fonte e togliere quello di Geo? 3. Test su temi assenti: spostare nel tema o cancellare. 4. `helperText('schema.org: ...')`: testo tecnico o da tradurre.
+
+## Come ripartire
+1. Rilancia i comandi di "Stato misurato"; scrivi le differenze in una nota datata in fondo. Chiedi la decisione 1 all'utente.
+2. Esegui le voci 3 e 4 (cancellazione della copia `LocationSelector` dopo `rg -w` con due metodi, aggiornamento del blueprint): rischio basso.
+3. Con la decisione 1, converti i dispatcher un modulo alla volta e solo dopo ritira `Toast.php`.
+
+
+<a id="ui-module-bmad-setup-story-57ebaa11f3"></a>
+
+## UI Module BMAD Setup
+
+Fonte `stories/ui-module-bmad-setup.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: epic-story
+title: UI Module BMAD Setup
+status: ready-for-dev
+links:
+  github_issue: 0
+  module: UI
+~~~
+
+</details>
+
+# UI Module BMAD Setup
+
+## Overview
+Initial BMAD documentation setup for the UI module.
+
+## Acceptance Criteria
+- [ ] All BMAD docs created in `Modules/UI/docs/`
+- [ ] decision-log.md updated
+- [ ] PHPStan passes on UI module
+- [ ] Pint --dirty passes
+
+## Notes
+Module has 1 Controller and 5 Service directories that may need refactoring.

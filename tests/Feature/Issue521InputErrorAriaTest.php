@@ -10,14 +10,14 @@ use Illuminate\Support\ViewErrorBag;
 use Modules\UI\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
-uses(TestCase::class);
+uses(TestCase::class)->group('no-ui-db');
 
 /*
  * #521 (WCAG 2.1 AA 3.3.1, 1.3.1): il messaggio d'errore dei componenti input condivisi
  * e' legato al controllo con aria-describedby, e il controllo e' marcato aria-invalid.
  * Dati sintetici.
  *
- * @see Modules/Quaeris/docs/gara/m13-521-markup-errori-accessibili.md
+ * @see Modules/Quaeris/docs/wiki/argomenti/gara-dati-benchmark-e-governance.md#m13-521-markup-errori-accessibili-8295f6d263
  */
 
 /** @param  array<string, list<string>>  $messages */

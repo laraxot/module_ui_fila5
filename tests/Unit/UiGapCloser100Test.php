@@ -184,7 +184,7 @@ describe('UI gap closer 100 — middleware trait rules', function (): void {
     test('TableLayoutTrait session branches and reset', function (): void {
         // GateGuard facts: exercises Modules\UI\Filament\Actions\Table\TableLayoutTrait
         // (session layout SSoT). Existing coverage: this file + UiHighestMissCoverageTest.
-        // User: «If dead: move to docs/parcheggio» — tests follow the surviving trait.
+        // User: «If dead: move to docs/raw/parcheggio» — tests follow the surviving trait.
         $subject = new class
         {
             use TableLayoutTrait;

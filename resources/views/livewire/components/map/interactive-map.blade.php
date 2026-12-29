@@ -241,7 +241,7 @@ declare(strict_types=1);
                 <a 
                     href="{{ $selectedMarker['url'] }}" 
                     class="btn btn-primary btn-sm"
-                    target="_blank"
+                    target="_blank" rel="noopener noreferrer"
                 >
                     <i class="fas fa-eye"></i> {{ __('ui::interactive_map.marker.view.label') }}
                 </a>
@@ -257,14 +257,14 @@ declare(strict_types=1);
 </div>
 
 @push('scripts')
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 document.addEventListener('DOMContentLoaded', function() {
     // Inizializza mappa Leaflet
     const mapId = 'map-{{ $this->id }}';
     const map = L.map(mapId).setView([{{ $center[0] }}, {{ $center[1] }}], {{ $zoom }});
     
     // Aggiungi layer OSM
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    L.tileLayer(@js(\Modules\Geo\Support\OsmTiles::urlTemplate()), {
         attribution: '© OpenStreetMap contributors'
     }).addTo(map);
     
@@ -282,7 +282,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="marker-popup">
                         <h6>${marker.title}</h6>
                         <p>${marker.description}</p>
-                        <button onclick="Livewire.emit('markerSelected', ${marker.id})">
+                        <button type="button" data-marker-select="${marker.id}">
                             ${@js(__('ui::interactive_map.marker.select.label'))}
                         </button>
                     </div>
@@ -298,6 +298,14 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
     
+    // Selezione marker senza handler inline (CSP script-src-attr 'none')
+    document.addEventListener('click', function (event) {
+        const button = event.target.closest('[data-marker-select]');
+        if (button) {
+            Livewire.emit('markerSelected', Number(button.dataset.markerSelect));
+        }
+    });
+
     // Carica marker iniziali
     updateMarkers(@json($markers));
     
@@ -331,7 +339,7 @@ document.addEventListener('DOMContentLoaded', function() {
 @endpush
 
 @push('styles')
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
 <style>
 .interactive-map-container {
     position: relative;

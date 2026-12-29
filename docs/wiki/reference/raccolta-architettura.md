@@ -3,7 +3,8 @@ title: "UI · Architettura"
 type: reference
 qmd: "UI Architettura indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # UI · Architettura
@@ -21,7 +22,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [spatie media library migration](#spatie-media-library-migration-5d79a0dad0) · `spatie-media-library-migration.md`
 - [spatie media library migration](#spatie-media-library-migration-3dd4193799) · `spatie_media_library_migration.md`
 - [transclass rule](#transclass-rule-61a52e575b) · `transclass-rule.md`
-- [UI Services and Support to Actions mapping](#ui-services-support-to-actions-5d36d4e0f0) · `wiki/concepts/ui-services-support-to-actions.md`
+- [UI Services/Support → Actions/Adapters mapping](#ui-services-support-to-actions-5d36d4e0f0) · `wiki/concepts/ui-services-support-to-actions.md`
 - [UI Architecture Sources](#ui-architecture-sources-04200ad502) · `wiki/sources/ui-architecture-sources.md`
 
 <a id="structure-21124eb80b"></a>
@@ -29,22 +30,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 ## structure
 
 Fonte `architecture/structure.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "structure"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modulo UI
 
@@ -572,22 +557,6 @@ tests_old
 
 Fonte `architecture-rules.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "architecture rules"
-issues: []
-discussions: []
-title: "architecture-rules: puntatore"
-type: reference
-updated: 2026-05-21
-status: draft
-~~~
-
-</details>
-
 # Policy globale (puntatore)
 
 Contenuto in wiki di progetto: non duplicare nei moduli ([#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
@@ -600,21 +569,6 @@ Contenuto in wiki di progetto: non duplicare nei moduli ([#124](https://github.c
 ## Regole Architetturali
 
 Fonte `architecture_rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Regole Architetturali"
-type: note
-status: draft
-created: 2026-01-20
-updated: 2026-10-18
-module: UI
-tags: [docs, ui]
-qmd: "regole architetturali ui"
-~~~
-
-</details>
 
 # Regole Architetturali
 
@@ -1080,21 +1034,6 @@ class UIServiceProvider extends XotBaseServiceProvider
 
 Fonte `core/architecture.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Architettura Modulo UI"
-type: note
-status: draft
-created: 2026-01-20
-updated: 2026-10-18
-module: UI
-tags: [docs, ui, core]
-qmd: "architettura modulo ui ui"
-~~~
-
-</details>
-
 # Architettura Modulo UI
 
 ## 🏗️ Panoramica Architetturale
@@ -1328,22 +1267,6 @@ public function boot(): void
 
 Fonte `enum-transclass-implementation.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "enum transclass implementation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "enum transclass implementation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Implementazione transClass() negli Enum del Modulo UI
 
 ## Principio Fondamentale per il Modulo UI
@@ -1489,22 +1412,6 @@ grep -r "__(" Modules/UI/app/Enums/
 ## iconstatesplitcolumn actions implementation
 
 Fonte `iconstatesplitcolumn-actions-implementation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "iconstatesplitcolumn actions implementation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "iconstatesplitcolumn actions implementation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # IconStateSplitColumn Actions Implementation - Soluzione Semplice
 
@@ -1812,166 +1719,14 @@ La soluzione semplice è la migliore perché:
 
 Fonte `iconstatesplitcolumn_actions_implementation.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [iconstatesplitcolumn actions implementation](#iconstatesplitcolumn-actions-implementation-ba493434f8), [iconstatesplitcolumn implementation](raccolta-funzionalita.md#iconstatesplitcolumn-implementation-bce9631b90). Originale: `git show f6c6bfbc93:laravel/Modules/UI/docs/wiki/reference/raccolta-architettura.md`.
 
-~~~yaml
-title: "iconstatesplitcolumn actions implementation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "iconstatesplitcolumn actions implementation"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# IconStateSplitColumn Actions Implementation - Soluzione Semplice
+**Conclusione**
 
-## Problem Statement
-
-Il problema era che il `wire:click` non funziona direttamente nelle colonne di Filament perché non sono componenti Livewire. Quando clicchi sull'icona nel `IconStateSplitColumn`, il metodo `prova()` non viene chiamato.
-
-## Soluzione Semplice Implementata
-
-### 1. Template Blade Semplificato
-```blade
-@php
-    $record = $getRecord();
-@endphp
-
-<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-1 p-1">
-    <x-filament::icon-button
-        icon="heroicon-m-plus"
-        wire:click="prova({{ $record->id }})"
-        label="Test Azione"
-    />
-</div>
-```
-
-### 2. Metodo nel Componente PHP
-```php
-/**
- * Metodo per testare le azioni
- */
-public function prova($recordId): void
-{
-    // Logica per testare l'azione
-    \Filament\Notifications\Notification::make()
-        ->title('Test Azione')
-        ->body("Record ID: {$recordId}")
-        ->success()
-        ->send();
-}
-```
-
-## Come Funziona
-
-### 1. **wire:click Diretto**
-- Il `wire:click` viene gestito dal componente Livewire padre
-- Passa il `record->id` come parametro
-- Chiama direttamente il metodo `prova()` nel componente padre
-
-### 2. **Componente Filament**
-- Usa `x-filament::icon-button` che supporta `wire:click`
-- Passa automaticamente il record ID
-- Gestisce l'evento a livello di componente padre
-
-### 3. **Notifiche**
-- Usa il sistema di notifiche di Filament
-- Mostra feedback immediato all'utente
-- Gestisce errori gracefully
-
-## Vantaggi della Soluzione Semplice
-
-### ✅ **KISS (Keep It Simple, Stupid)**
-- **Codice minimo**: Solo poche righe di codice
-- **Logica diretta**: wire:click funziona direttamente
-- **Nessun JavaScript**: Non serve codice JavaScript personalizzato
-
-### ✅ **DRY (Don't Repeat Yourself)**
-- **Riutilizzo componenti**: Usa componenti Filament esistenti
-- **Logica centralizzata**: Metodo semplice nel componente
-- **Template pulito**: Nessuna logica complessa nel template
-
-### ✅ **Funzionalità**
-- **Test immediato**: Clicca e vedi la notifica
-- **Debug facile**: Logica semplice da tracciare
-- **Estendibile**: Facile aggiungere altre azioni
-
-## Utilizzo
-
-### Nel Template
-```blade
-<x-filament::icon-button
-    icon="heroicon-m-plus"
-    wire:click="prova({{ $record->id }})"
-    label="Test Azione"
-/>
-```
-
-### Nel Componente PHP
-```php
-public function prova($recordId): void
-{
-    \Filament\Notifications\Notification::make()
-        ->title('Test Azione')
-        ->body("Record ID: {$recordId}")
-        ->success()
-        ->send();
-}
-```
-
-## Risultato
-
-Ora quando clicchi sull'icona:
-1. ✅ Il `wire:click` funziona correttamente
-2. ✅ Il metodo `prova()` viene chiamato
-3. ✅ La notifica viene mostrata
-4. ✅ Il record ID viene passato correttamente
-
-## Estensione per Altre Azioni
-
-Per aggiungere altre azioni, basta:
-
-### 1. Aggiungere il metodo nel componente PHP
-```php
-public function transitionState($recordId, $stateClass): void
-{
-    // Logica per la transizione di stato
-    $record = $this->modelClass::find($recordId);
-    $record->state->transitionTo($stateClass);
-
-    \Filament\Notifications\Notification::make()
-        ->title('Transizione Completata')
-        ->success()
-        ->send();
-}
-```
-
-### 2. Aggiungere il pulsante nel template
-```blade
-<x-filament::icon-button
-    icon="heroicon-o-arrow-right"
-    wire:click="transitionState({{ $record->id }}, '{{ $stateClass }}')"
-    label="Cambia Stato"
-/>
-```
-
-## Conclusione
-
-La soluzione semplice è la migliore perché:
-- **Funziona subito**: Nessuna configurazione complessa
-- **Facile da capire**: Logica diretta e chiara
-- **Facile da mantenere**: Codice minimo e pulito
-- **Seguendo KISS e DRY**: Principi rispettati completamente
-
----
-**Last Updated**: June 2025
 **Version**: 2.3
-**Compatibility**: Filament 4.x, Laravel 10.x
 
 
 <a id="models-factory-seeder-analysis-54cbe33bc4"></a>
@@ -1979,22 +1734,6 @@ La soluzione semplice è la migliore perché:
 ## models factory seeder analysis
 
 Fonte `models-factory-seeder-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "models factory seeder analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models factory seeder analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Analisi Modelli, Factory e Seeder - Modulo UI
 
@@ -2032,22 +1771,6 @@ Il modulo UI non dovrebbe avere modelli - è dedicato a componenti di interfacci
 ## spatie media library migration
 
 Fonte `spatie-media-library-migration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "spatie media library migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "spatie media library migration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Migrazione da FileUpload a Spatie Media Library
 
@@ -3324,553 +3047,13 @@ public function downloadDocument(Media $media): Response
 
 Fonte `spatie_media_library_migration.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [spatie media library migration](#spatie-media-library-migration-5d79a0dad0). Originale: `git show f6c6bfbc93:laravel/Modules/UI/docs/wiki/reference/raccolta-architettura.md`.
 
-~~~yaml
-title: "spatie media library migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "spatie media library migration"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Migrazione da FileUpload a Spatie Media Library
+**Performance Considerations**
 
-## 🌍 Analisi Multidimensionale della Migrazione
-
-### **Filosofia & Spiritualità**
-- **Evoluzione Paradigmatica**: Passaggio da gestione **atomistica** (FileUpload singoli) a gestione **sistemica** (Media Library ecosystem)
-- **Humilitas Technologica**: Riconoscere la superiorità di soluzioni specializzate mature
-- **Zen del Non-Agire**: Wu wei - non combattere contro l'ecosistema, fluire con esso
-
-### **Economia & Sostenibilità**
-- **ROI Esponenziale**: Riduzione drammatica dei costi di manutenzione
-- **Debito Tecnico**: Eliminazione di custom implementations fragili
-- **Economia Circolare**: Riuso di componenti testati e ottimizzati
-- **Efficienza Energetica**: Codice più performante = minor consumo server
-
-### **Biologia & Chimica del Codice**
-- **DNA Superiore**: Architettura genetica più robusta con conversioni automatiche
-- **Sistema Immunitario**: Resistenza naturale a bug comuni di file handling
-- **Metabolismo**: Processamento più efficiente di upload, conversioni, storage
-- **Reazioni Catalitiche**: Conversioni automatiche accelerano workflow
-
-### **Politica & Governance**
-- **Democrazia Tecnologica**: Seguire standard di comunità vs autorità interna
-- **Transparency**: Comportamenti predicibili e documentati
-- **Accountability**: Responsabilità verso utenti finali per soluzioni stabili
-
----
-## 📊 Situazione Attuale (Analisi Completa)
-
-### ✅ **Già Migrati a SpatieMediaLibraryFileUpload**
-```php
-// User Profile
-SpatieMediaLibraryFileUpload::make('photo_profile')
-
-// Notify Themes
-SpatieMediaLibraryFileUpload::make('logo_src')
-
-// UI Blocks
-SpatieMediaLibraryFileUpload::make('image') // ImageSpatie
-SpatieMediaLibraryFileUpload::make('video') // VideoSpatie
-
-// CMS Menu
-SpatieMediaLibraryFileUpload::make('image')
-
-// Gallery Components
-SpatieMediaLibraryFileUpload::make('image') // ImagesGallery
-```
-
-### ❌ **Da Migrare (FileUpload Standard)**
-```php
-// PatientResource (4 documenti)
-Forms\Components\FileUpload::make('health_card')
-Forms\Components\FileUpload::make('identity_document')
-Forms\Components\FileUpload::make('isee_certificate')
-Forms\Components\FileUpload::make('pregnancy_certificate')
-
-// DoctorResource
-Forms\Components\FileUpload::make('certifications')
-
-// UI Blocks Standard
-FileUpload::make('image') // Image block
-FileUpload::make('background') // Hero block
-FileUpload::make('logo') // InfoBlock, LogoBlock
-
-// Appearance Pages
-FileUpload::make('logo') // Logo page
-FileUpload::make('background') // Background, Footer, HeaderNav
-FileUpload::make('logo_header') // Metatag
-```
-
-### 🏗️ **Architettura HasMedia Esistente**
-
-**SCOPERTA CRUCIALE**: I modelli principali implementano già `HasMedia`!
-
-```php
-// BaseModel <nome progetto> - IMPLEMENTA GIÀ HasMedia + InteractsWithMedia
-abstract class BaseModel extends Model implements HasMedia
-{
-    use InteractsWithMedia;
-    // ... User, Patient, Doctor ereditano automaticamente!
-}
-
-// BaseProfile User Module - IMPLEMENTA GIÀ
-abstract class BaseProfile extends BaseModel implements ProfileContract
-{
-    use InteractsWithMedia;
-    // ... Profili utente pronti!
-}
-
-// BaseTenant - IMPLEMENTA GIÀ
-abstract class BaseTenant extends BaseModel implements HasAvatar, HasMedia
-{
-    use InteractsWithMedia;
-    // ... Tenant multi-studio pronti!
-}
-```
-
----
-
-## 🎯 Strategia di Migrazione
-
-### **Fase 1: Documentazione e Preparazione**
-
-#### 1.1 Analisi Impatto Collections
-Ogni tipo di documento dovrà avere la sua collection specifica:
-
-```php
-// Patient Documents Collections
-'health_card' => 'tessere_sanitarie'
-'identity_document' => 'documenti_identita'
-'isee_certificate' => 'certificazioni_isee'
-'pregnancy_certificate' => 'certificati_gravidanza'
-
-// Doctor Documents Collections
-'certifications' => 'certificazioni_professionali'
-
-// UI/Appearance Collections
-'logos' => 'loghi_sistema'
-'backgrounds' => 'sfondi_interfaccia'
-'headers' => 'intestazioni'
-```
-
-#### 1.2 Configurazione Media Collections
-
-```php
-// In ogni modello che usa media
-public function registerMediaCollections(): void
-{
-    $this->addMediaCollection('tessere_sanitarie')
-        ->acceptsMimeTypes(['image/jpeg', 'image/png', 'application/pdf'])
-        ->singleFile();
-
-    $this->addMediaCollection('documenti_identita')
-        ->acceptsMimeTypes(['image/jpeg', 'image/png', 'application/pdf'])
-        ->singleFile();
-
-    $this->addMediaCollection('certificazioni_isee')
-        ->acceptsMimeTypes(['application/pdf'])
-        ->singleFile();
-
-    $this->addMediaCollection('certificati_gravidanza')
-        ->acceptsMimeTypes(['application/pdf'])
-        ->singleFile();
-}
-```
-
-### **Fase 2: Migrazione Componenti UI Base**
-
-#### 2.1 Creazione Componenti Standardizzati
-
-```php
-// Modules/UI/app/Filament/Components/SpatieDocumentUpload.php
-class SpatieDocumentUpload
-{
-    public static function make(string $name, string $collection): SpatieMediaLibraryFileUpload
-    {
-        return SpatieMediaLibraryFileUpload::make($name)
-            ->collection($collection)
-            ->disk('local')
-            ->preserveFilenames()
-            ->openable()
-            ->downloadable()
-            ->previewable()
-            ->maxSize(10240) // 10MB
-            ->acceptedFileTypes(['image/jpeg', 'image/png', 'application/pdf']);
-    }
-
-    public static function forHealthCard(): SpatieMediaLibraryFileUpload
-    {
-        return static::make('health_card', 'tessere_sanitarie')
-            ->imagePreviewHeight('150')
-            ->maxSize(5120); // 5MB per documenti leggeri
-    }
-
-    public static function forCertifications(): SpatieMediaLibraryFileUpload
-    {
-        return static::make('certifications', 'certificazioni_professionali')
-            ->multiple()
-            ->enableReordering()
-            ->maxFiles(10)
-            ->acceptedFileTypes(['application/pdf']);
-    }
-}
-```
-
-#### 2.2 Helper per Immagini UI
-
-```php
-// Modules/UI/app/Filament/Components/SpatieImageUpload.php
-class SpatieImageUpload
-{
-    public static function forLogo(string $collection = 'logos'): SpatieMediaLibraryFileUpload
-    {
-        return SpatieMediaLibraryFileUpload::make('logo')
-            ->collection($collection)
-            ->image()
-            ->disk('public')
-            ->imagePreviewHeight('100')
-            ->maxSize(2048) // 2MB
-            ->singleFile();
-    }
-
-    public static function forBackground(string $collection = 'backgrounds'): SpatieMediaLibraryFileUpload
-    {
-        return SpatieMediaLibraryFileUpload::make('background')
-            ->collection($collection)
-            ->image()
-            ->disk('public')
-            ->imagePreviewHeight('200')
-            ->maxSize(5120) // 5MB
-            ->singleFile();
-    }
-}
-```
-
-### **Fase 3: Implementazione Progressiva**
-
-#### 3.1 PatientResource - Priorità MASSIMA (Documenti Sensibili)
-
-```php
-// Modules/<nome progetto>/app/Filament/Resources/PatientResource.php - getFormSchema()
-
-// PRIMA (FileUpload standard)
-'health_card' => Forms\Components\FileUpload::make('health_card')
-    ->disk('private')
-    ->directory('patient-documents/health-cards')
-    ->acceptedFileTypes(['image/jpeg', 'image/png', 'application/pdf'])
-    ->maxSize(5120),
-
-// DOPO (SpatieMediaLibraryFileUpload)
-'health_card' => \Modules\UI\Filament\Components\SpatieDocumentUpload::forHealthCard()
-    ->label(trans('<nome progetto>::patients.fields.health_card.label'))
-    ->helperText(trans('<nome progetto>::patients.fields.health_card.help')),
-```
-
-#### 3.2 UI Blocks - Standardizzazione Architettura
-
-```php
-// Modules/UI/app/Filament/Blocks/Image.php - Refactoring Completo
-
-// PRIMA
-FileUpload::make('image'),
-
-// DOPO
-\Modules\UI\Filament\Components\SpatieImageUpload::make('image', 'content_images')
-    ->imagePreviewHeight('250')
-    ->conversion('thumbnail'),
-```
-
-### **Fase 4: Migrazione Database e Conversioni**
-
-#### 4.1 Migrazione Dati Esistenti
-
-```php
-// Database/Migrations/migrate_file_uploads_to_media_library.php
-public function up(): void
-{
-    // Migrazione automatica dei file esistenti
-    $patients = Patient::whereNotNull('health_card')->get();
-
-    foreach($patients as $patient) {
-        if($patient->health_card && Storage::exists($patient->health_card)) {
-            $patient->addMediaFromUrl(Storage::url($patient->health_card))
-                ->toMediaCollection('tessere_sanitarie');
-        }
-    }
-}
-```
-
-#### 4.2 Rimozione Campi Database Obsoleti
-
-```php
-// Dopo migrazione completa - rimuovere colonne file paths
-Schema::table('users', function (Blueprint $table) {
-    $table->dropColumn([
-        'health_card',
-        'identity_document',
-        'isee_certificate',
-        'pregnancy_certificate',
-        'certifications'
-    ]);
-});
-```
-
----
-
-## 🔧 Implementazione Tecnica Dettagliata
-
-### **Media Collections Configuration**
-
-```php
-// Modules/<nome progetto>/app/Models/User.php - Aggiunta registerMediaCollections
-
-public function registerMediaCollections(): void
-{
-    // Documenti paziente
-    $this->addMediaCollection('tessere_sanitarie')
-        ->acceptsMimeTypes(['image/jpeg', 'image/png', 'application/pdf'])
-        ->singleFile()
-        ->useDisk('private');
-
-    $this->addMediaCollection('documenti_identita')
-        ->acceptsMimeTypes(['image/jpeg', 'image/png', 'application/pdf'])
-        ->singleFile()
-        ->useDisk('private');
-
-    $this->addMediaCollection('certificazioni_isee')
-        ->acceptsMimeTypes(['application/pdf'])
-        ->singleFile()
-        ->useDisk('private');
-
-    $this->addMediaCollection('certificati_gravidanza')
-        ->acceptsMimeTypes(['application/pdf'])
-        ->singleFile()
-        ->useDisk('private');
-
-    // Certificazioni dottore (multiple)
-    $this->addMediaCollection('certificazioni_professionali')
-        ->acceptsMimeTypes(['application/pdf'])
-        ->useDisk('private');
-}
-
-public function registerMediaConversions(Media $media = null): void
-{
-    $this->addMediaConversion('thumbnail')
-        ->width(300)
-        ->height(300)
-        ->sharpen(10)
-        ->performOnCollections('tessere_sanitarie', 'documenti_identita');
-
-    $this->addMediaConversion('preview')
-        ->width(600)
-        ->height(400)
-        ->performOnCollections('tessere_sanitarie', 'documenti_identita');
-}
-```
-
-### **Accessors per Backward Compatibility**
-
-```php
-// Modules/<nome progetto>/app/Models/User.php - Accessors di transizione
-
-/**
- * Accessor per compatibilità con codice esistente.
- * Restituisce URL del primo media nella collection health_card.
- */
-public function getHealthCardAttribute(): ?string
-{
-    return $this->getFirstMediaUrl('tessere_sanitarie');
-}
-
-/**
- * Accessor per array di certificazioni (dottori).
- */
-public function getCertificationsAttribute(): array
-{
-    return $this->getMedia('certificazioni_professionali')
-        ->map(fn($media) => $media->getUrl())
-        ->toArray();
-}
-```
-
-### **View Components Integration**
-
-```blade
-{{-- resources/views/components/patient-documents.blade.php --}}
-<div class="grid grid-cols-2 gap-4">
-    @if($patient->hasMedia('tessere_sanitarie'))
-        <div class="document-preview">
-            <h4>{{ __('<nome progetto>::patients.health_card') }}</h4>
-            <img src="{{ $patient->getFirstMediaUrl('tessere_sanitarie', 'thumbnail') }}"
-                 alt="Tessera Sanitaria"
-                 class="w-full h-32 object-cover rounded">
-            <a href="{{ $patient->getFirstMediaUrl('tessere_sanitarie') }}"
-               target="_blank"
-               class="text-blue-600 text-sm">
-                {{ __('<nome progetto>::common.view_document') }}
-            </a>
-        </div>
-    @endif
-
-    @if($patient->hasMedia('certificazioni_isee'))
-        <div class="document-preview">
-            <h4>{{ __('<nome progetto>::patients.isee_certificate') }}</h4>
-            <div class="bg-red-100 h-32 flex items-center justify-center rounded">
-                <i class="fas fa-file-pdf text-red-600 text-3xl"></i>
-            </div>
-            <a href="{{ $patient->getFirstMediaUrl('certificazioni_isee') }}"
-               target="_blank"
-               class="text-blue-600 text-sm">
-                {{ __('<nome progetto>::common.download_pdf') }}
-            </a>
-        </div>
-    @endif
-</div>
-```
-
----
-
-## 🚀 Vantaggi della Migrazione
-
-### **Tecnici**
-- ✅ **Conversioni Automatiche**: Thumbnail, preview, optimized images
-- ✅ **Storage Flessibile**: Multiple disks, cloud storage ready
-- ✅ **Meta Data**: Tracking automatico di size, type, nome originale
-- ✅ **Security**: Private/public disk management integrato
-- ✅ **Performance**: Lazy loading, CDN ready, caching automatico
-
-### **Business Logic**
-- ✅ **Audit Trail**: Chi ha caricato cosa e quando
-- ✅ **Versioning**: Storia completa delle modifiche documenti
-- ✅ **Compliance**: GDPR ready con deletion policies
-- ✅ **Multi-tenant**: Isolamento automatico per studio
-
-### **Developer Experience**
-- ✅ **Type Safety**: Interface HasMedia garantisce contratti
-- ✅ **IDE Support**: Autocompletamento metodi media
-- ✅ **Testing**: Mock integrato per unit tests
-- ✅ **Documentation**: Spatie docs comprehensive
-
-### **User Experience**
-- ✅ **Drag & Drop**: Upload intuitivo
-- ✅ **Preview**: Anteprima immediata documenti
-- ✅ **Progress**: Indicatori di upload avanzati
-- ✅ **Error Handling**: Gestione errori professionale
-
----
-
-## 🛡️ Sicurezza e Privacy
-
-### **GDPR Compliance**
-```php
-// Auto-deletion per privacy compliance
-$this->addMediaCollection('documenti_temporanei')
-    ->acceptsMimeTypes(['application/pdf'])
-    ->useDisk('temp')
-    ->deleteIfFileExists(true);
-
-// Retention policies
-public function scopeExpiredDocuments($query)
-{
-    return $query->whereHas('media', function($q) {
-        $q->where('created_at', '<', now()->subYears(7));
-    });
-}
-```
-
-### **Access Control**
-```php
-// Policy-based access
-public function downloadDocument(Media $media): Response
-{
-    $this->authorize('download', $media);
-
-    if($media->collection_name === 'tessere_sanitarie') {
-        // Log accesso a documento sensibile
-        activity()
-            ->performedOn($media)
-            ->log('downloaded_health_card');
-    }
-
-    return response()->download($media->getPath());
-}
-```
-
----
-
-## 📋 Checklist Migrazione
-
-### **Pre-Migrazione**
-- [ ] Backup completo database e files
-- [ ] Analisi spazio disco necessario (conversioni)
-- [ ] Test environment setup
-- [ ] Performance baseline measurement
-
-### **Durante Migrazione**
-- [ ] Implementazione per feature (non tutto insieme)
-- [ ] Test regression dopo ogni batch
-- [ ] Monitoring storage usage
-- [ ] User communication su downtime
-
-### **Post-Migrazione**
-- [ ] Cleanup file obsoleti
-- [ ] Performance comparison
-- [ ] User training su nuove features
-- [ ] Documentation update completa
-
----
-
-## 🔗 Collegamenti e Riferimenti
-
-### **Documentazione Correlata**
-- [Spatie Media Library Official Docs](https://spatie.be/docs/laravel-medialibrary)
-- [Filament Plugin Documentation](https://filamentphp.com/plugins/filament-spatie-media-library)
-- [UI Components Docs](./filament-components-rules.md)
-- [<nome progetto> Models Architecture](../<nome progetto>/docs/models-architecture.md)
-- [Spatie Media Library Official Docs](https://spatie.be/project_docs/laravel-medialibrary)
-- [Filament Plugin Documentation](https://filamentphp.com/plugins/filament-spatie-media-library)
-- [UI Components Docs](./filament-components-rules.md)
-- [Modulo Generico Models Architecture](../<nome modulo>/docs/models-architecture.md)
-
-### **Repository e Risorse**
-- [GitHub Filament Plugin](https://github.com/filamentphp/spatie-laravel-media-library-plugin)
-- [Spatie Media Library](https://github.com/spatie/laravel-medialibrary)
-
----
-
-## 📝 Note di Implementazione
-
-### **Ordine di Priorità**
-1. **CRITICO**: PatientResource (documenti sensibili)
-2. **ALTO**: DoctorResource (certificazioni professionali)
-3. **MEDIO**: UI Blocks (contenuti pubblici)
-4. **BASSO**: Appearance pages (configurazioni admin)
-
-### **Rollback Strategy**
-- Mantenere FileUpload come fallback per 30 giorni
-- Feature flags per switch graduale
-- Monitoring errori upload dettagliato
-- Rollback automatico su threshold errori
-
-### **Performance Considerations**
-- Conversions su queue per files grandi
-- CDN configuration per immagini pubbliche
-- Database indexing su media collections
-- Cleanup automatico temporary uploads
-
----
-
-*Ultimo aggiornamento: Dicembre 2024*
-*Versione: 1.0*
 *Compatibilità: Laraxot <nome progetto>, Spatie Media Library 11.x, Filament 4.x*
 
 
@@ -3879,22 +3062,6 @@ public function downloadDocument(Media $media): Response
 ## transclass rule
 
 Fonte `transclass-rule.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "transclass rule"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "transclass rule"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # REGOLA CRITICA: Usa SEMPRE transClass() negli Enum
 
@@ -4493,40 +3660,20 @@ rules:
 
 <a id="ui-services-support-to-actions-5d36d4e0f0"></a>
 
-## UI Services and Support to Actions mapping
+## UI Services/Support → Actions/Adapters mapping
 
 Fonte `wiki/concepts/ui-services-support-to-actions.md`
 
-<details><summary>Metadati della fonte</summary>
+#### Boy scout 2026-11-23
 
-~~~yaml
-title: "UI Services and Support to Actions mapping"
-type: concept
-module: UI
-tags: [ui, actions, adapters, queueable-action, migration]
-created: 2026-07-13
-updated: 2026-11-23
-qmd: "UI module services support converted to actions adapters queueable action"
-issues: []
-discussions: []
-related:
-  - ../../Xot/docs/wiki/concepts/queueable-action-trait-mandatory.md
-  - ../../Xot/docs/wiki/concepts/no-app-support-queueable-actions.md
-~~~
+I cinque `app/Services/*.php` riapparsi da merge come stub `@deprecated` SUPERSEDED
+sono stati cancellati il 2026-12-23 (#1286): zero caller, zero binding. Canonici
+invariati: `Xot\Actions\File\AssetAction`, `Adapters/Map/Null*ServiceAdapter`.
+Nel modulo non esiste piu' `app/Services/`.
 
-</details>
+#### Riepilogo conversione
 
-# UI Services/Support → Actions/Adapters mapping
-
-## Boy scout 2026-11-23
-
-I cinque `app/Services/*.php` sono riapparsi da merge: ridotti a stub `@deprecated`
-SUPERSEDED (no-delete senza auth). Zero caller, zero binding. Canonici invariati:
-`Xot\Actions\File\AssetAction`, `Adapters/Map/Null*ServiceAdapter`.
-
-## Riepilogo conversione
-
-Logica migrata ad Actions/Adapters; i file `app/Services/` possono restare stub SUPERSEDED.
+Logica migrata ad Actions/Adapters; `app/Services/` non esiste piu' nel modulo.
 
 Revisione 2026-07-13 (reconciliation pass): gli stub `ComponentAction`, `ThemeAction` e
 `UIAction` creati dalla prima migrazione sono stati **eliminati**, non mantenuti. Motivo:
@@ -4543,7 +3690,7 @@ vivono nel modulo **Xot** (`Modules/Xot/app/Actions/Theme/`), non in UI. Non son
 correlati al vecchio `Modules\UI\Services\ThemeService` (che era già vuoto): sostituiscono
 invece `Modules\Xot\Services\ThemeService` (archiviato). Nessuna duplicazione tra i due.
 
-## Mapping
+#### Mapping
 
 | Legacy path | Nuovo path | Tipo | Note |
 |-------------|-----------|------|------|
@@ -4553,13 +3700,13 @@ invece `Modules\Xot\Services\ThemeService` (archiviato). Nessuna duplicazione tr
 | `Services/Map/NullMapService.php` | `Adapters/Map/NullMapServiceAdapter.php` | Adapter | implementa `MapServiceContract` |
 | `Services/Map/NullGeocodingService.php` | `Adapters/Map/NullGeocodingServiceAdapter.php` | Adapter | implementa `GeocodingServiceContract` |
 
-## Chiamanti aggiornati
+#### Chiamanti aggiornati
 
 Nessun chiamante PHP in `Modules/*` o `Themes/*` da aggiornare: i Service non avevano
 consumer in codice produzione, e i loro stub Action (rimossi in questa revisione)
 non avevano a loro volta consumer.
 
-## File eliminati
+#### File eliminati
 
 - `app/Services/` (directory intera, prima migrazione)
 - `app/Support/` (non presente nel modulo UI)
@@ -4567,10 +3714,22 @@ non avevano a loro volta consumer.
   (stub introdotti dalla prima migrazione, eliminati in questa revisione perché privi di
   logica non duplicata altrove e privi di chiamanti)
 
-## Controlli
+#### Controlli
 
 - Nessun marker di conflitto git nei file toccati.
 - Phpstan, Phpmd, Phpinsights e Pest eseguiti su `Modules/UI`.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# UI Services/Support → Actions/Adapters mapping
+I cinque `app/Services/*.php` sono riapparsi da merge: ridotti a stub `@deprecated`
+SUPERSEDED (no-delete senza auth). Zero caller, zero binding. Canonici invariati:
+`Xot\Actions\File\AssetAction`, `Adapters/Map/Null*ServiceAdapter`.
+Logica migrata ad Actions/Adapters; i file `app/Services/` possono restare stub SUPERSEDED.
+~~~~~~
+
+</details>
 
 
 <a id="ui-architecture-sources-04200ad502"></a>
@@ -4578,22 +3737,6 @@ non avevano a loro volta consumer.
 ## UI Architecture Sources
 
 Fonte `wiki/sources/ui-architecture-sources.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "UI Architecture Sources"
-module: "UI"
-type: source
-created: "2026-04-29T00:00:00Z"
-updated: "2026-04-29T00:00:00Z"
-related:
-status: draft
-tags: [docs, ui, wiki]
-qmd: "ui architecture sources ui"
-~~~
-
-</details>
 
 # UI Architecture Sources
 

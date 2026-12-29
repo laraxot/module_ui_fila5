@@ -96,7 +96,7 @@ declare(strict_types=1);
 </div>
 
 @push('scripts')
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 document.addEventListener('DOMContentLoaded', function() {
     const password = document.getElementById('password');
     const requirements = document.querySelectorAll('.bg-gray-50 ul li');

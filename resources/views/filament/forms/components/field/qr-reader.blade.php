@@ -10,7 +10,7 @@ declare(strict_types=1);
 
         <button
             class="text-center w-fit flex items-center justify-center border bg-blue-400 p-2 uppercase text-white font-normal rounded-xl min-w-[150px]"
-            onclick="startScan()">{{ __('ui::components.qr_reader.scan.label') }}</button>
+            type="button" data-qr-start-scan>{{ __('ui::components.qr_reader.scan.label') }}</button>
 
         <div class="flex flex-col gap-4 w-full">
             <h2 class="font-bold text-slate-500 text-xl">{{ __('ui::components.qr_reader.search.label') }}</h2>
@@ -21,8 +21,8 @@ declare(strict_types=1);
     </div>
 </x-filament-forms::field-wrapper>
 @push('scripts')
-    <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
-    <script>
+    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js" integrity="sha384-c9d8RFSL+u3exBOJ4Yp3HUJXS4znl9f+z66d1y54ig+ea249SpqR+w1wyvXz/lk+" crossorigin="anonymous" type="text/javascript"></script>
+    <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
         var lastResult, countResults, html5QrCode, config = undefined;
 
         document.addEventListener('DOMContentLoaded', () => {
@@ -112,5 +112,6 @@ declare(strict_types=1);
                     })
             }
         }
+            document.querySelector('[data-qr-start-scan]')?.addEventListener('click', startScan);
     </script>
 @endpush

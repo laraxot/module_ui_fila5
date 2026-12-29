@@ -42,13 +42,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -56,13 +56,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Table Layout Enum',
+            'label' => 'Crea table layout enum',
         ],
         'edit' => [
-            'label' => 'Modifica Table Layout Enum',
+            'label' => 'Modifica table layout enum',
         ],
         'delete' => [
-            'label' => 'Elimina Table Layout Enum',
+            'label' => 'Elimina table layout enum',
         ],
     ],
 ];

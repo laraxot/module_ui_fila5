@@ -36,7 +36,7 @@ return [
             'label' => 'Luoghi',
         ],
         'ticket_status' => [
-            'label' => 'Stato Ticket',
+            'label' => 'Stato ticket',
         ],
     ],
     'status' => [
@@ -69,7 +69,7 @@ return [
     ],
     'stats' => [
         'total_markers' => [
-            'label' => 'Totale Marker',
+            'label' => 'Totale marker',
         ],
         'visible' => [
             'label' => 'Visibili',

@@ -6,7 +6,7 @@ return [
     'fields' => [
         'link' => [
             'tooltip' => '',
-            'label' => 'link',
+            'label' => 'Collegamento',
         ],
         'class' => [
             'tooltip' => '',
@@ -18,7 +18,7 @@ return [
         ],
         'buttons' => [
             'tooltip' => '',
-            'label' => 'buttons',
+            'label' => 'Pulsanti',
         ],
         '_tpl' => [
             'tooltip' => '',
@@ -27,15 +27,15 @@ return [
         ],
         'background' => [
             'tooltip' => '',
-            'label' => 'background',
+            'label' => 'Sfondo',
         ],
         'text' => [
             'tooltip' => '',
-            'label' => 'text',
+            'label' => 'Testo',
         ],
         'title' => [
             'tooltip' => '',
-            'label' => 'title',
+            'label' => 'Titolo',
         ],
         'view' => [
             'tooltip' => '',
@@ -63,13 +63,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Hero',
+            'label' => 'Crea hero',
         ],
         'edit' => [
-            'label' => 'Modifica Hero',
+            'label' => 'Modifica hero',
         ],
         'delete' => [
-            'label' => 'Elimina Hero',
+            'label' => 'Elimina hero',
         ],
     ],
 ];

@@ -12,7 +12,7 @@ qmd: "GetDaysMappingAction giorni settimana lunedi sabato domenica esclusa orari
 
 # GetDaysMappingAction
 
-Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`. Sorgente: `app/Actions/Datetime/GetDaysMappingAction.php`.
+Regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`. Sorgente: `app/Actions/Datetime/GetDaysMappingAction.php`.
 Dice **quali giorni esistono** nel campo «orari di apertura»: chi la usa itera su questa mappa invece di nomi cablati. Chiamanti:
 `Filament/Forms/Components/OpeningHoursField.php:27` (un blocco di campi per giorno), `Filament/Tables/Columns/OpeningHoursColumn.php:56` (riassunto «Lun 9-13» / «Lun chiuso»)
 e `Rules/OpeningHoursRule.php:21` (validazione degli orari per giorno). Non scrive nulla.

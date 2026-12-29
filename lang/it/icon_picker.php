@@ -8,7 +8,7 @@ return [
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
-            'label' => 'newstate',
+            'label' => 'Nuovo stato',
         ],
         'pack' => [
             'tooltip' => '',
@@ -35,17 +35,17 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Icon Picker',
+            'label' => 'Crea icon picker',
         ],
         'edit' => [
-            'label' => 'Modifica Icon Picker',
+            'label' => 'Modifica icon picker',
         ],
         'delete' => [
-            'label' => 'Elimina Icon Picker',
+            'label' => 'Elimina icon picker',
         ],
         'icon' => [
             'icon' => 'icon',
-            'label' => 'icon',
+            'label' => 'Icona',
         ],
     ],
 ];

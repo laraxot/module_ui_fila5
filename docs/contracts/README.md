@@ -19,7 +19,7 @@ UI è il layer di presentazione condiviso: le sue 6 Action (`app/Actions/`) legg
 
 Un file per Action, nome in kebab-case della classe, sei sezioni nell'ordine (`## Input`, `## Output`, `## Invarianti`, `## Effetti collaterali`, `## Errori`, `## Non fa`), frontmatter `type: contract` e `action: "Modules\\UI\\Actions\\..."`, un ID `UI-<AREA>-INV-<N>` per ogni invariante; il docblock della classe contiene `@see` e `@contract docs/contracts/<file>.md`. Un'Action UI che iniziasse a scrivere dati o a decidere accessi richiede di rivedere il suo contratto.
 
-Regola e formato: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md); standard: [contract-authoring-standard](../../../Xot/docs/contracts/contract-authoring-standard.md); governance: [ADR 0012](../../../Xot/docs/adr/0012-behavioral-contract-governance.md).
+Regola e formato: [action-behavioral-contract](../../../Xot/docs/adr/rules/action-behavioral-contract.md); standard: [contract-authoring-standard](../../../Xot/docs/contracts/contract-authoring-standard.md); governance: [ADR 0012](../../../Xot/docs/adr/0012-behavioral-contract-governance.md).
 
 ## Stato di copertura (misurato il 2026-11-26)
 
@@ -82,7 +82,6 @@ Casi particolari tra le invarianti con group:
 
 - INDEX: elenco dei file di contratto, registro operativo e backlog. index: registro con i comandi per i group.
 - [_template](_template.md): scheletro di un nuovo contratto.
-- [template](template.md): modello con segnaposto (`status: proposed`, `action: <FQCN>`), non è il contratto di un'Action.
 
 <!-- harness:owner-map:v1 -->
 

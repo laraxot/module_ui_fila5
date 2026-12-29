@@ -29,6 +29,9 @@ class IDColumn extends XotBaseTextColumn
             ->sortable()
             ->html()
             ->copyable()
+            // La cella contiene gia' un collegamento: senza questo Filament la avvolge nel link di riga e due <a>
+            // annidati diventano, nel browser, un collegamento vuoto per chi usa un lettore di schermo.
+            ->disabledClick()
             ->formatStateUsing(static fn (mixed $state): HtmlString => static::renderAnchor($state))
             ->copyableState(static fn (mixed $state): string => is_scalar($state) ? (string) $state : '');
     }
@@ -49,7 +52,7 @@ class IDColumn extends XotBaseTextColumn
         $fragment = e(RecordAnchor::fragment($value));
 
         return new HtmlString(
-            '<a id="'.$anchor.'" href="'.$fragment.'" class="scroll-mt-24 fi-link text-primary-600 hover:underline" title="'.$fragment.'">'.$escaped.'</a>'
+            '<a id="'.$anchor.'" href="'.$fragment.'" class="scroll-mt-24 fi-link hover:underline" title="'.$fragment.'">'.$escaped.'</a>'
         );
     }
 }

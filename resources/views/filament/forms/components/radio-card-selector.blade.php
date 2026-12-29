@@ -62,7 +62,7 @@ declare(strict_types=1);
                         'ring-1 ring-gray-200 dark:ring-gray-700 hover:ring-gray-300 dark:hover:ring-gray-600': selectedValue != {{ $cardId }}
                     }"
                     class="relative bg-white dark:bg-gray-800 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 p-4 cursor-pointer transition-all duration-200 hover:shadow-md"
-                    @click="selectCard({{ $cardId }}, '{{ addslashes($cardTitle) }}')"
+                    role="radio" tabindex="0" :aria-checked="selectedValue == {{ $cardId }}" @click="selectCard({{ $cardId }}, '{{ addslashes($cardTitle) }}')" @keydown.enter.prevent="selectCard({{ $cardId }}, \'{{ addslashes($cardTitle) }}\')" @keydown.space.prevent="selectCard({{ $cardId }}, \'{{ addslashes($cardTitle) }}\')"
                 >
                     {{-- Radio Button --}}
                     <div class="absolute top-4 right-4">

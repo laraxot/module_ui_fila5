@@ -65,13 +65,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -79,13 +79,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Blocks',
+            'label' => 'Crea blocks',
         ],
         'edit' => [
-            'label' => 'Modifica Blocks',
+            'label' => 'Modifica blocks',
         ],
         'delete' => [
-            'label' => 'Elimina Blocks',
+            'label' => 'Elimina blocks',
         ],
     ],
 ];

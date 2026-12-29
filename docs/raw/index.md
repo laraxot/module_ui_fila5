@@ -1,3 +1,10 @@
+---
+title: "Raw Sources — UI"
+type: note
+created: 2026-04-21
+updated: 2026-12-28
+---
+
 # Raw Sources — UI
 
 Questo layer contiene le fonti grezze: documenti immutabili che l'LLM legge ma non modifica.

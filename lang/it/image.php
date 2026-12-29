@@ -6,20 +6,20 @@ return [
     'fields' => [
         'caption' => [
             'tooltip' => '',
-            'label' => 'caption',
+            'label' => 'Didascalia',
         ],
         'alt' => [
             'tooltip' => '',
-            'label' => 'alt',
+            'label' => 'Testo alternativo',
         ],
         'ratio' => [
             'tooltip' => '',
             'helper_text' => '',
-            'label' => 'ratio',
+            'label' => 'Proporzioni',
         ],
         'url' => [
             'tooltip' => '',
-            'label' => 'url',
+            'label' => 'URL',
         ],
         'image' => [
             'label' => 'Immagine',
@@ -44,13 +44,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Image',
+            'label' => 'Crea image',
         ],
         'edit' => [
-            'label' => 'Modifica Image',
+            'label' => 'Modifica image',
         ],
         'delete' => [
-            'label' => 'Elimina Image',
+            'label' => 'Elimina image',
         ],
     ],
 ];

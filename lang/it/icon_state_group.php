@@ -424,13 +424,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Icon State Group',
+            'label' => 'Crea icon state group',
         ],
         'edit' => [
-            'label' => 'Modifica Icon State Group',
+            'label' => 'Modifica icon state group',
         ],
         'delete' => [
-            'label' => 'Elimina Icon State Group',
+            'label' => 'Elimina icon state group',
         ],
         'pending-action' => [
             'icon' => 'pending-action',

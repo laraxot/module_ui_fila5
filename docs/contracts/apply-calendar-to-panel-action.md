@@ -12,7 +12,7 @@ qmd: "ApplyCalendarToPanelAction calendario pannello Filament FullCalendar disab
 
 # ApplyCalendarToPanelAction
 
-Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`. Sorgente: `app/Actions/Panel/ApplyCalendarToPanelAction.php`.
+Regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`. Sorgente: `app/Actions/Panel/ApplyCalendarToPanelAction.php`.
 **Oggi non fa niente**: il registro del calendario (pacchetto `Saade\FilamentFullCalendar`) è spento «temporaneamente» per la migrazione a Filament v4 (docblock della classe, righe 12-14).
 Il contratto descrive questo comportamento di ripiego, non quello previsto. Chiamanti nel codice: nessuno (`rg ApplyCalendarToPanelAction Modules --glob '*.php'` trova solo la classe).
 

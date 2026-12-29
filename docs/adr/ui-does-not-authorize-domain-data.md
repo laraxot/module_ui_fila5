@@ -59,7 +59,7 @@ soggette alle policy del modulo owner.
 - Geocoding: [`GeocodingServiceContract`](../../app/Contracts/GeocodingServiceContract.php).
 - Fallback: [`NullMapService`](../../app/Services/Map/NullMapService.php) e
   [`NullGeocodingService`](../../app/Services/Map/NullGeocodingService.php).
-- Riferimento: [`docs/architecture.md`](../architecture.md).
+- Riferimento: [`docs/architecture.md`](../wiki/argomenti/architettura.md#architecture-b82bfe7e81).
 
 ## Verifica
 

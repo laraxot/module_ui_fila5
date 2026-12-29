@@ -19,8 +19,8 @@ final class ImagesGallery
                 Repeater::make('gallery')
                     ->schema([
                         SpatieMediaLibraryFileUpload::make('image')
-                            // ->image()
-                            // ->maxSize(5000)
+                            ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                            ->maxSize(5120)
                             ->multiple()
                             ->reorderable()
                             ->openable()

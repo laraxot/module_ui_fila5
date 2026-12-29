@@ -7,7 +7,7 @@ return [
         'heading' => 'Test',
         'description' => 'Pagina di test ',
         'info' => [
-            'title' => 'Informazioni Test',
+            'title' => 'Informazioni test',
             'description' => 'Questa pagina permette di testare l\'invio di email tramite il sistema S3. Inserisci i dati richiesti e clicca su "Invia Email" per procedere con il test.',
         ],
         'fields' => [
@@ -32,12 +32,12 @@ return [
         ],
         'actions' => [
             'send_email' => [
-                'label' => 'Invia Email',
+                'label' => 'Invia email',
                 'success' => 'Email inviata con successo',
                 'error' => 'Errore durante l\'invio dell\'email',
             ],
             'sendEmail' => [
-                'label' => 'Invia Email',
+                'label' => 'Invia email',
                 'success' => 'Email inviata con successo',
                 'error' => 'Errore durante l\'invio dell\'email',
             ],
@@ -69,13 +69,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -83,13 +83,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Pages',
+            'label' => 'Crea pages',
         ],
         'edit' => [
-            'label' => 'Modifica Pages',
+            'label' => 'Modifica pages',
         ],
         'delete' => [
-            'label' => 'Elimina Pages',
+            'label' => 'Elimina pages',
         ],
     ],
 ];

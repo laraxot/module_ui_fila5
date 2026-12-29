@@ -27,7 +27,8 @@ final class Post extends XotBaseBlock
                 ->label(__('ui::blocks.post.fields.content.label'))
                 ->helperText(__('ui::blocks.post.fields.content.helper_text')),
             FileUpload::make('image')
-                ->image()
+                ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                ->maxSize(5120)
                 ->label(__('ui::blocks.post.fields.image.label'))
                 ->helperText(__('ui::blocks.post.fields.image.helper_text')),
         ];

@@ -36,13 +36,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Select State',
+            'label' => 'Crea select state',
         ],
         'edit' => [
-            'label' => 'Modifica Select State',
+            'label' => 'Modifica select state',
         ],
         'delete' => [
-            'label' => 'Elimina Select State',
+            'label' => 'Elimina select state',
         ],
     ],
 ];

@@ -27,7 +27,7 @@ return [
             'label' => 'Testo lungo',
             'color' => 'gray',
             'icon' => 'heroicon-o-bars-4',
-            'description' => 'Campo di testo su piu righe',
+            'description' => 'Campo di testo su più righe',
         ],
         'select' => [
             'label' => 'Elenco',
@@ -39,7 +39,7 @@ return [
             'label' => 'Scelta singola',
             'color' => 'info',
             'icon' => 'heroicon-o-radio',
-            'description' => 'Una sola opzione fra piu alternative',
+            'description' => 'Una sola opzione fra più alternative',
         ],
         'checkbox' => [
             'label' => 'Casella',

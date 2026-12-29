@@ -1,4 +1,5 @@
 ---
+created: 2026-12-14
 document_type: story
 updated: 2026-12-16
 qmd: "ui stories ui readme architecture conflict cleanup story md"

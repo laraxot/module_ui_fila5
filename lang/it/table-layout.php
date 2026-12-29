@@ -45,13 +45,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -59,13 +59,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Table Layout',
+            'label' => 'Crea table layout',
         ],
         'edit' => [
-            'label' => 'Modifica Table Layout',
+            'label' => 'Modifica table layout',
         ],
         'delete' => [
-            'label' => 'Elimina Table Layout',
+            'label' => 'Elimina table layout',
         ],
     ],
 ];

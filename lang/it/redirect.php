@@ -6,7 +6,7 @@ return [
     'actions' => [
         'save' => [
             'icon' => 'save',
-            'label' => 'save',
+            'label' => 'Salva',
             'tooltip' => 'save',
         ],
     ],

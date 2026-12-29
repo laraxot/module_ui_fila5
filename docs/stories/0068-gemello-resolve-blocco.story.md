@@ -1,4 +1,6 @@
 ---
+created: 2026-12-22
+updated: 2026-12-28
 title: "Togliere il gemello Resolve della localizzazione blocchi"
 type: story
 status: review

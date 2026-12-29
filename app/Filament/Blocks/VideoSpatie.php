@@ -36,7 +36,10 @@ final class VideoSpatie
                     ->panelAspectRatio('2:1')
                     ->maxSize(502400)
                     ->disk('local')
-                    ->preserveFilenames()
+                    // Solo video veri e nome generato dal server: senza tipi accettati
+                    // e con preserveFilenames() questo blocco caricava qualunque file
+                    // fino a ~490 MB col nome del client (audit backoffice 2026-12-25).
+                    ->acceptedFileTypes(['video/mp4', 'video/webm', 'video/ogg', 'video/quicktime'])
                     ->openable()
                     ->previewable()
                     ->downloadable()

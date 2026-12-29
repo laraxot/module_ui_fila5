@@ -30,7 +30,7 @@ return [
             'description' => '',
         ],
         'itemValue' => [
-            'label' => 'Valore Elemento',
+            'label' => 'Valore elemento',
             'placeholder' => 'Inserisci valore elemento',
             'helper_text' => 'Valore dell\'elemento della collezione',
             'tooltip' => '',
@@ -55,13 +55,13 @@ return [
     'plural_label' => 'Collection Lang (Plurale)',
     'actions' => [
         'create' => [
-            'label' => 'Crea Collection Lang',
+            'label' => 'Crea collection lang',
         ],
         'edit' => [
-            'label' => 'Modifica Collection Lang',
+            'label' => 'Modifica collection lang',
         ],
         'delete' => [
-            'label' => 'Elimina Collection Lang',
+            'label' => 'Elimina collection lang',
         ],
     ],
 ];

@@ -5,19 +5,19 @@ declare(strict_types=1);
 return [
     'fields' => [
         'first_name' => [
-            'label' => 'first_name',
+            'label' => 'Nome',
         ],
         'last_name' => [
-            'label' => 'last_name',
+            'label' => 'Cognome',
         ],
         'email' => [
-            'label' => 'email',
+            'label' => 'Email',
         ],
         'mobile_phone' => [
-            'label' => 'mobile_phone',
+            'label' => 'Cellulare',
         ],
         'language' => [
-            'label' => 'language',
+            'label' => 'Lingua',
         ],
     ],
 ];

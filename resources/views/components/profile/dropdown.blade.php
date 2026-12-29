@@ -53,7 +53,7 @@ declare(strict_types=1);
                 {{ __('ui::navigation.login') }}
             </x-filament::dropdown.list.item>
 
-            @if (Route::has('register'))
+            @if (app(\Modules\Xot\Actions\Route\HasNamedRouteAction::class)->execute('register'))
                 <x-filament::dropdown.list.item tag="a" :href="route('register')" icon="heroicon-o-user-add">
                     {{ __('ui::navigation.register') }}
                 </x-filament::dropdown.list.item>

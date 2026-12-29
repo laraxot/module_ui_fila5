@@ -36,13 +36,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -50,13 +50,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Corner Position',
+            'label' => 'Crea corner position',
         ],
         'edit' => [
-            'label' => 'Modifica Corner Position',
+            'label' => 'Modifica corner position',
         ],
         'delete' => [
-            'label' => 'Elimina Corner Position',
+            'label' => 'Elimina corner position',
         ],
     ],
 ];

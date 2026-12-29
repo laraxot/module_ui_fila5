@@ -6,11 +6,11 @@ return [
     'fields' => [
         'level' => [
             'tooltip' => '',
-            'label' => 'level',
+            'label' => 'Livello',
         ],
         'content' => [
             'tooltip' => '',
-            'label' => 'content',
+            'label' => 'Contenuto',
         ],
     ],
     'label' => 'Heading',
@@ -28,13 +28,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Heading',
+            'label' => 'Crea heading',
         ],
         'edit' => [
-            'label' => 'Modifica Heading',
+            'label' => 'Modifica heading',
         ],
         'delete' => [
-            'label' => 'Elimina Heading',
+            'label' => 'Elimina heading',
         ],
     ],
 ];

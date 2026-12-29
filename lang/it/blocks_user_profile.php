@@ -11,10 +11,10 @@ return [
             'label' => 'Cambia Password',
         ],
         'edit_profile' => [
-            'label' => 'Modifica Profilo',
+            'label' => 'Modifica profilo',
         ],
         'save_changes' => [
-            'label' => 'Salva Modifiche',
+            'label' => 'Salva modifiche',
         ],
     ],
     'fields' => [
@@ -22,10 +22,10 @@ return [
             'label' => 'Allergie',
         ],
         'birth_date' => [
-            'label' => 'Data di Nascita',
+            'label' => 'Data di nascita',
         ],
         'blood_type' => [
-            'label' => 'Gruppo Sanguigno',
+            'label' => 'Gruppo sanguigno',
             'placeholder' => 'Seleziona gruppo sanguigno',
         ],
         'chronic_conditions' => [
@@ -41,7 +41,7 @@ return [
             'label' => 'Nome',
         ],
         'fiscal_code' => [
-            'label' => 'Codice Fiscale',
+            'label' => 'Codice fiscale',
         ],
         'last_name' => [
             'label' => 'Cognome',
@@ -67,10 +67,10 @@ return [
             'title' => 'Indirizzo',
         ],
         'medical' => [
-            'title' => 'Informazioni Mediche',
+            'title' => 'Informazioni mediche',
         ],
         'personal' => [
-            'title' => 'Informazioni Personali',
+            'title' => 'Informazioni personali',
         ],
     ],
 ];

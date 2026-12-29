@@ -25,13 +25,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Radio Icon',
+            'label' => 'Crea radio icon',
         ],
         'edit' => [
-            'label' => 'Modifica Radio Icon',
+            'label' => 'Modifica radio icon',
         ],
         'delete' => [
-            'label' => 'Elimina Radio Icon',
+            'label' => 'Elimina radio icon',
         ],
     ],
 ];

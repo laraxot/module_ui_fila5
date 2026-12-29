@@ -6,7 +6,7 @@ return [
     'fields' => [
         'method' => [
             'tooltip' => '',
-            'label' => 'method',
+            'label' => 'Metodo',
         ],
         '_tpl' => [
             'tooltip' => '',
@@ -17,7 +17,7 @@ return [
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
-            'label' => 'view',
+            'label' => 'Modello',
         ],
     ],
     'label' => 'Slider',
@@ -35,13 +35,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Slider',
+            'label' => 'Crea slider',
         ],
         'edit' => [
-            'label' => 'Modifica Slider',
+            'label' => 'Modifica slider',
         ],
         'delete' => [
-            'label' => 'Elimina Slider',
+            'label' => 'Elimina slider',
         ],
     ],
 ];

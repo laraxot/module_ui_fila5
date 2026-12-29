@@ -210,13 +210,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Icon State Split',
+            'label' => 'Crea icon state split',
         ],
         'edit' => [
-            'label' => 'Modifica Icon State Split',
+            'label' => 'Modifica icon state split',
         ],
         'delete' => [
-            'label' => 'Elimina Icon State Split',
+            'label' => 'Elimina icon state split',
         ],
         'prova' => [
             'icon' => 'prova',

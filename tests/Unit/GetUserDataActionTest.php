@@ -85,7 +85,7 @@ it('mappa identità, nome e email dell utente autenticato', function (): void {
     Assert::assertSame('5814cab3-0000-4000-8000-000000000042', $data->id);
     Assert::assertSame('Mario Rossi', $data->name);
     Assert::assertSame('mario.rossi@example.test', $data->email);
-});
+})->group('UI-USERDATA-INV-2');
 
 it('usa profile_photo_path come avatar quando è presente', function (): void {
     Auth::setUser(uiAuthUser(attributes: ['profile_photo_path' => 'avatars/mario.jpg']));

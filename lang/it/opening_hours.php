@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 return [
     'instructions' => [
-        'title' => 'Configurazione Orari',
+        'title' => 'Configurazione orari',
         'description' => 'Imposta gli orari di apertura per ogni giorno della settimana. Lascia vuoto per giorni di chiusura.',
     ],
     'headers' => [
@@ -92,13 +92,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -109,13 +109,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Opening Hours',
+            'label' => 'Crea opening hours',
         ],
         'edit' => [
-            'label' => 'Modifica Opening Hours',
+            'label' => 'Modifica opening hours',
         ],
         'delete' => [
-            'label' => 'Elimina Opening Hours',
+            'label' => 'Elimina opening hours',
         ],
     ],
     'test' => 'Orari di apertura',

@@ -105,11 +105,13 @@ declare(strict_types=1);
                         {{ __('ui::auth.login.link') }}
                     </x-ui.button>
                 </div>
+                @if (app(\Modules\User\Actions\Auth\IsPublicRegistrationEnabledAction::class)->execute())
                 <div class="flex items-center w-auto">
                     <x-ui.button type="primary" submit="true" tag="a" href="{{ route('register') }}">
                         {{ __('ui::auth.register.link') }}
                     </x-ui.button>
                 </div>
+                @endif
             @endauth
         </div>
     </div>

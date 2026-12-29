@@ -1,4 +1,6 @@
 ---
+created: 2026-12-16
+updated: 2026-12-28
 title: "Continuazione BMAD — Domani (regressione marker docs/architecture.md + Geo boundary InteractiveMap)"
 
 title: "Continuazione BMAD: Domani (regressione marker docs/architecture.md + Geo boundary InteractiveMap)"

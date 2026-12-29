@@ -45,9 +45,10 @@ class Block extends Component
 
         $view = $this->view;
         if (! view()->exists(is_string($view) ? $view : ((string) $view))) {
-            // i dati del blocco vanno nel log, non nella pagina pubblica (prima print_r() li mostrava ai visitatori)
-            Log::warning('Blocco senza vista', ['view' => (string) $view, 'type' => $this->block['type']]);
-            $message = 'view not exists ['.$view.']';
+            // Nella pagina pubblica solo vista e tipo, mai i dati del blocco: possono essere bozze o dati personali (ADR UI 0003).
+            $type = is_string($this->block['type']) ? $this->block['type'] : get_debug_type($this->block['type']);
+            Log::warning('Blocco senza vista', ['view' => (string) $view, 'type' => $type]);
+            $message = 'view not exists ['.$view.'] for block type ['.$type.']';
             $viewParams = [
                 'title' => 'deprecated',
                 'message' => $message,

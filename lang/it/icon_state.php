@@ -48,7 +48,7 @@ return [
     'actions' => [
         'change-state' => [
             'icon' => 'change-state',
-            'label' => 'change-state',
+            'label' => 'Cambia stato',
         ],
     ],
     'messages' => [

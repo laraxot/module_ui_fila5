@@ -38,13 +38,13 @@ questa cartella differendo solo per le maiuscole. Due file tracciati che
 differiscono solo per il caso **non possono coesistere su macOS e Windows**:
 `git clone` ne scrive uno sopra l'altro e lascia l'albero sporco, quindi il
 repository non era clonabile
-([docs/audits/collisioni-maiuscole-nomi-file.md](../../../../../docs/audits/collisioni-maiuscole-nomi-file.md)).
+([docs/qualita/audits/collisioni-maiuscole-nomi-file.md](../../../../../docs/qualita/audits/collisioni-maiuscole-nomi-file.md)).
 Il nome maiuscolo resta perche' `README` e' fra i nomi convenzionali esentati
 dalla regola del minuscolo
-([docs/rules/convenzione-file-md-rule.md](../../../../../docs/rules/convenzione-file-md-rule.md)).
+([docs/agenti-e-operazioni/rules/convenzione-file-md-rule.md](../../../../../docs/agenti-e-operazioni/rules/convenzione-file-md-rule.md)).
 
 Entrambi i file erano il prodotto di merge automatici mal risolti (vedi
-[stories/0026-ui-merge-conflict-resolution.story.md](../stories/0026-ui-merge-conflict-resolution.story.md)
+[stories/0026-ui-merge-conflict-resolution.story.md](../wiki/argomenti/storie-concluse.md#0026-ui-merge-conflict-resolution-c3303ab9b3)
 e [stories/0025-ui-readme-architecture-conflict-cleanup.story.md](../stories/0025-ui-readme-architecture-conflict-cleanup.story.md)):
 sezioni ripetute tre volte, frontmatter YAML finiti nel corpo del testo, recinti
 di codice ```` ``` ```` spariti da meta' del documento. Nell'unione le
@@ -91,7 +91,7 @@ non dovrebbe mai percepire un cambio di paradigma visivo. Il sistema e'
 progettato per l'**estensione controllata**: i moduli possono specializzare i
 componenti ma non possono rompere il contratto visivo.
 
-Vedi anche [philosophy.md](philosophy.md), che approfondisce purpose, zen e
+Vedi anche [philosophy.md](../wiki/reference/raccolta-storie-e-requisiti.md#philosophy-6a565ca156), che approfondisce purpose, zen e
 business logic del modulo.
 
 ## Politica
@@ -578,13 +578,13 @@ colonne responsive serve `TableLayoutEnum::GRID`.
 
 ### Kit BMAD owner (canonico)
 
-- [Indice BMAD del modulo](00-index.md)
-- [Audit](audit.md)
-- [Epic e story](epics.md)
-- [Brainstorming](brainstorming.md)
-- [Decision log](decision-log.md)
-- [Philosophy](philosophy.md)
-- [Inventario Livewire](livewire-inventory.md)
+- [Indice BMAD del modulo](../wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f)
+- [Audit](../wiki/argomenti/documentazione-e-agenti.md#audit-47e20ca7c9)
+- [Epic e story](../wiki/reference/raccolta-storie-e-requisiti.md#epics-b7fd8ae987)
+- [Brainstorming](../wiki/reference/raccolta-storie-e-requisiti.md#brainstorming-7630b6d385)
+- [Decision log](../wiki/reference/raccolta-storie-e-requisiti.md#decision-log-844831935a)
+- [Philosophy](../wiki/reference/raccolta-storie-e-requisiti.md#philosophy-6a565ca156)
+- [Inventario Livewire](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-inventory-2296922195)
 - [Story del modulo](../stories/)
 
 ### Workflow consigliati
@@ -645,7 +645,7 @@ bmad-code-review          # Review con focus su accessibilita'
 - **Props**: sempre tipizzate
 - **Accessibility**: ARIA label sempre
 - **Nomi dei file `.md`**: minuscoli, senza date; le date stanno nel frontmatter
-  ([convenzione-file-md-rule.md](../../../../../docs/rules/convenzione-file-md-rule.md))
+  ([convenzione-file-md-rule.md](../../../../../docs/agenti-e-operazioni/rules/convenzione-file-md-rule.md))
 
 ## Stato qualita'
 
@@ -719,17 +719,17 @@ a "Q1/Q2/Q3 2025", trimestri gia' passati alla data di questa unione:
 ### Documentazione del modulo (esiste)
 
 - [Indice docs UI](../index.md) · [00-index](../00-index.md)
-- [Architettura](../architecture.md) · [Pattern di architettura](../architecture-patterns.md)
+- [Architettura](../wiki/argomenti/architettura.md#architecture-b82bfe7e81) · [Pattern di architettura](../wiki/argomenti/architettura.md#architecture-patterns-dced09e0b9)
 - [ADR](../adr/index.md) · [Contratti delle Action](../contracts/index.md)
-- [Philosophy](philosophy.md) · [Philosophy e regole dev](../philosophy-dev-rules.md)
-- [On-Demand Pattern](../on-demand-pattern.md) · [Performance](../performance-optimization.md) · [Project Structure](../project-structure.md)
-- [Glossario](../glossary.md) · [Pattern](../patterns.md) · [Troubleshooting](../troubleshooting.md)
-- [Conflitti di maiuscole nel modulo](../case-conflicts.md)
-- [Bugfix: icone mancanti](../bugfix-icons-missing.md) · [Bugfix: action di table layout](../bugfix-table-layout-action.md)
-- [Analisi DRY/KISS](../dry-kiss-analysis.md) · [Audit di ridondanza](../redundancy-audit.md)
+- [Philosophy](../wiki/reference/raccolta-storie-e-requisiti.md#philosophy-6a565ca156) · [Philosophy e regole dev](../wiki/argomenti/documentazione-e-agenti.md#philosophy-dev-rules-f3f475bdc0)
+- [On-Demand Pattern](../wiki/argomenti/documentazione-e-agenti.md#on-demand-pattern-6348417de9) · [Performance](../wiki/argomenti/prestazioni.md#performance-optimization-ae8e4e0a53) · [Project Structure](../wiki/argomenti/architettura.md#project-structure-5e1a1756ac)
+- [Glossario](../wiki/argomenti/altri-argomenti.md#glossary-d3ab3df725) · [Pattern](../wiki/argomenti/architettura.md#patterns-25969847e2) · [Troubleshooting](../wiki/argomenti/errori-risolti.md#troubleshooting-9f50835d85)
+- [Conflitti di maiuscole nel modulo](../wiki/argomenti/git-e-conflitti.md#case-conflicts-6149a3cf37)
+- [Bugfix: icone mancanti](../wiki/reference/raccolta-diagnostica.md#bugfix-icons-missing-7dbb89311a) · [Bugfix: action di table layout](../wiki/reference/raccolta-interfaccia.md#bugfix-table-layout-action-2a6d6b3b57)
+- [Analisi DRY/KISS](../wiki/argomenti/qualita-del-codice.md#dry-kiss-analysis-447b2927da) · [Audit di ridondanza](../wiki/argomenti/qualita-del-codice.md#redundancy-audit-8fd421d303)
 - [Manuale d'uso per attori](../manuale-uso-attori.md) · [Manuali](../manuals/)
-- [ECC](../ecc/00-index.md) · [LLM wiki](../llm-wiki/) · [Standard](../standards/)
-- [Report upgrade Filament 4.x](../filament-4x-upgrade-report.md) · [Changelog](../changelog.md)
+- [ECC](../wiki/argomenti/documentazione-e-agenti.md#00-index-f2ea291f2e) · [LLM wiki](../wiki/llm-wiki/) · [Standard](../wiki/reference/raccolta-funzionalita.md)
+- [Report upgrade Filament 4.x](../wiki/argomenti/prodotto-e-roadmap.md#filament-4x-upgrade-report-f5956539cd) · [Changelog](../wiki/reference/raccolta-funzionalita.md#changelog-3bd14d0781)
 
 ### Moduli collegati
 
@@ -749,9 +749,9 @@ a "Q1/Q2/Q3 2025", trimestri gia' passati alla data di questa unione:
 
 ### Regole di progetto
 
-- [Regole operative](../../../../../docs/rules/)
-- [Convenzione dei file markdown](../../../../../docs/rules/convenzione-file-md-rule.md)
-- [Collisioni di maiuscole nei nomi dei file](../../../../../docs/audits/collisioni-maiuscole-nomi-file.md)
+- [Regole operative](../../../../../docs/agenti-e-operazioni/rules/)
+- [Convenzione dei file markdown](../../../../../docs/agenti-e-operazioni/rules/convenzione-file-md-rule.md)
+- [Collisioni di maiuscole nei nomi dei file](../../../../../docs/qualita/audits/collisioni-maiuscole-nomi-file.md)
 - [AGENTS.md](../../../../AGENTS.md) — stack con le versioni reali e quick start
 
 ### Documenti citati dai file originali che non esistono
@@ -784,7 +784,7 @@ documenti di metodologia fuori dal modulo, nessuno dei quali esiste:
 `docs/wiki/concepts/llm-wiki-governance.md` e
 `bashscripts/ai/wiki/concepts/context-token-optimization.md#context-engineering`.
 E' lo stesso buco che `CLAUDE.md` documenta per `docs/wiki/rules/`: le regole
-vere stanno in [docs/rules/](../../../../../docs/rules/), la wiki `concepts/` non
+vere stanno in [docs/rules/](../../../../../docs/agenti-e-operazioni/rules/), la wiki `concepts/` non
 e' mai stata scritta.
 
 I quattro bugfix `s3test*`/`awstest*` riguardano il modulo `CloudStorage`, non

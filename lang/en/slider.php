@@ -13,6 +13,7 @@ return [
             'description' => '',
         ],
         'view' => [
+            'label' => 'Template',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

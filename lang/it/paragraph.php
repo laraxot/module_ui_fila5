@@ -19,7 +19,7 @@ return [
         ],
         'view' => [
             'tooltip' => '',
-            'label' => 'view',
+            'label' => 'Modello',
         ],
     ],
     'label' => 'Paragraph',
@@ -37,13 +37,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Paragraph',
+            'label' => 'Crea paragraph',
         ],
         'edit' => [
-            'label' => 'Modifica Paragraph',
+            'label' => 'Modifica paragraph',
         ],
         'delete' => [
-            'label' => 'Elimina Paragraph',
+            'label' => 'Elimina paragraph',
         ],
     ],
 ];

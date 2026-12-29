@@ -34,8 +34,11 @@ final class ImageSpatie
                     // ->panelAspectRatio('2:1')
                     ->maxSize(102400)
                     ->disk('local')
-                    ->image()
-                    ->preserveFilenames()
+                    // Solo raster: ->image() accetta anche SVG, attivo su disco web.
+                    ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                    // Niente preserveFilenames(): nome scelto dal client su disco
+                    // servito dal web = .php/.svg attivo (audit backoffice 2026-12-25,
+                    // stessa regola DCP-181 gia' applicata in AttachmentForm/Hero).
                     ->openable()
                     ->downloadable()
                     // ->rules(Rule::dimensions()->maxWidth(600)->maxHeight(800))

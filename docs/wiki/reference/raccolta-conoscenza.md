@@ -3,7 +3,8 @@ title: "UI · Conoscenza"
 type: reference
 qmd: "UI Conoscenza indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # UI · Conoscenza
@@ -15,7 +16,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Decision Log: UI](#decision-log-bb8b5a454e) · `decision-log.md`
 - [infolist schema guidelines](#infolist-schema-guidelines-11229c5574) · `infolist-schema-guidelines.md`
 - [UI Module Wiki Index](#index-f8a87b09f0) · `llm-wiki/index.md`
-- [UI Module Philosophy](#philosophy-7b0270b522) · `philosophy.md`
+- [UI Module Philosophy](#philosophy-7b0270b522) · `philosophy.md` · stato living-document
 - [carousel slider](#carousel-slider-c0c9c00f49) · `wiki/_integration/carousel_slider.md`
 - [Changelog](#changelog-d4dd13f6e7) · `wiki/_integration/changelog.md`
 - [chunk](#chunk-7d1aafa695) · `wiki/_integration/chunk.md`
@@ -28,16 +29,16 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [qrcode](#qrcode-dfb81add7f) · `wiki/_integration/qrcode.md`
 - [ai methodologies](#ai-methodologies-12cad6adbb) · `wiki/ai-methodologies.md`
 - [Commands Index](#index-a9e785de64) · `wiki/commands/index.md`
-- [concepts index — UI](#index-8b9cfb3d76) · `wiki/concepts/index.md`
+- [concepts Index — UI](#index-8b9cfb3d76) · `wiki/concepts/index.md`
 - [UI wiki log](#log-4440800135) · `wiki/log.md`
-- [Memories Index](#index-ea9abe25cb) · `wiki/memories/index.md`
-- [UI: scopo del modulo e come raggiungerlo meglio](#purpose-cdcef9b403) · `wiki/purpose.md`
+- [Memories Index](#index-ea9abe25cb) · `wiki/memories/index.md` · stato draft
+- [UI — perche' esiste](#purpose-cdcef9b403) · `wiki/purpose.md` · stato active
 - [LLM Wiki (module)](#readme-33175a5247) · `wiki/readme.md`
-- [Rules Index](#index-fb08723a83) · `wiki/rules/index.md`
+- [Rules Index](#index-fb08723a83) · `wiki/rules/index.md` · stato superseded
 - [UI: Scopo modulo](#scope-032bcfdd5f) · `wiki/scope.md`
-- [Standard UI](#readme-36d59c1d1b) · `wiki/standards/readme.md`
+- [Standard UI](#readme-36d59c1d1b) · `wiki/standards/readme.md` · stato draft
 - [Standard UI](#ui-standards-884bf84567) · `wiki/standards/ui-standards.md`
-- [Topic 00-index](#00-index-8812cbd3f0) · `wiki/topics/00-index.md`
+- [Topic 00-index](#00-index-8812cbd3f0) · `wiki/topics/00-index.md` · stato active
 - [Topic custom-firm](#custom-firm-339705cb3c) · `wiki/topics/custom-firm.md`
 - [Topic enum-select](#enum-select-f9bf336df6) · `wiki/topics/enum-select.md`
 - [Topic flip-cards](#flip-cards-db95d3c3fc) · `wiki/topics/flip-cards.md`
@@ -50,22 +51,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 Fonte `best-practices/naming-conventions.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "naming conventions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "naming conventions"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 ## Collegamenti tra versioni di naming-conventions.md
 * [naming-conventions.md](../../../../../../docs/naming-conventions.md)
 * [naming-conventions.md](../../xot/docs/naming-conventions.md)
@@ -77,22 +62,6 @@ status: draft
 ## best practices
 
 Fonte `best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Best Practices UI
 
@@ -614,19 +583,6 @@ class AdvancedForm extends Component
 
 Fonte `decision-log.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Decision Log: UI"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, ui]
-qmd: "decision log   ui ui"
-~~~
-
-</details>
-
 # Decision Log: UI
 
 A threaded, append-only record of decisions made across BMAD planning workflows.
@@ -640,7 +596,7 @@ or delete past entries: supersede them with a new entry that references the old 
 - **Choose**: `00-INDEX.md` e' l'unico indice canonico del `docs/` di UI; `README.md` descrive identita', ownership, codice, quick start e limiti con dati verificati; gli indici di `wiki/` e `bmad/` restano come legacy, dichiarati tali.
 - **Over**: Creare un `index.md` alla radice (vietato dal contratto) o riscrivere gli indici di `wiki/` e `bmad/`.
 - **Because**: Il vecchio `00-INDEX.md` linkava `schema/`, che non esiste; i quattro indici di `wiki/` si contraddicevano (versione 2.3.0 mai dichiarata dal modulo).
-- **Verifica**: conteggi da `find`/`ls` su `laravel/Modules/UI`, PHPStan `Modules/UI` exit 0, Pest 218 passati e 16 falliti (cause non indagate). Story: [2026-10-14-docs-ui-studio-e-ingressi](raccolta-storie-e-requisiti-parte-d.md#docs-ui-studio-e-ingressi-story-9d1056730c).
+- **Verifica**: conteggi da `find`/`ls` su `laravel/Modules/UI`, PHPStan `Modules/UI` exit 0, Pest 218 passati e 16 falliti (cause non indagate). Story: [2026-10-14-docs-ui-studio-e-ingressi](raccolta-storie-e-requisiti-parte-a.md#docs-ui-studio-e-ingressi-story-9d1056730c).
 
 ### 2026-10-08: Ripristino GetUserDataAction regredita dal re-import del 07/10
 - **Choose**: Ripristinare `Actions/GetUserDataAction.php` dallo stato del monorepo al 06/10.
@@ -660,22 +616,6 @@ or delete past entries: supersede them with a new entry that references the old 
 ## infolist schema guidelines
 
 Fonte `infolist-schema-guidelines.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "infolist schema guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "infolist schema guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Linee Guida per l'Implementazione di getInfolistSchema
 
@@ -1089,93 +1029,72 @@ Seguendo queste linee guida, garantirai un'implementazione corretta e coerente d
 
 Fonte `llm-wiki/index.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "UI Module Wiki Index"
-qmd: "ui llm wiki index md"
-type: note
-tags: [documentation]
-~~~
-
-</details>
-
-# UI Module Wiki Index
-
 > **Module**: UI
 > **Purpose**: Module-specific knowledge catalog
 > **Created**: 2026-04-15
 
 ---
 
-## Concepts
+#### Concepts
 
 _No concept pages created yet_
 
-## Entities
+#### Entities
 
 _No entity pages created yet_
 
-## Sources
+#### Sources
 
 _No source summaries created yet_
 
-## Patterns
+#### Patterns
 
 _No pattern pages created yet_
 
-## Decisions
+#### Decisions
 
 _No architecture decision records yet_
 
-## Troubleshooting
+#### Troubleshooting
 
 _No troubleshooting pages created yet_
 
 ---
 
-## Statistics
+#### Statistics
 
 - **Total Pages**: 0
 - **Last Ingestion**: None yet
 - **Last Lint**: None yet
 
-## Project Wiki Cross-References
+#### Project Wiki Cross-References
 
-### Related Project Concepts
+##### Related Project Concepts
 
-- [Laraxot Architecture](../../docs/wiki/concepts/laraxot-architecture.md)
-- [Actions Over Services](../../docs/wiki/concepts/0017-actions-over-services.md)
-- [PHPStan Level 10](../../docs/wiki/concepts/phpstan-level10.md)
+- [Laraxot Architecture](../concepts/laraxot-architecture.md)
+- [Actions Over Services](../concepts/0017-actions-over-services.md)
+- [PHPStan Level 10](../concepts/phpstan-level10.md)
 
-## Module's Role in Project
+#### Module's Role in Project
 
 _UI provides specific functionality for the Laraxot ecosystem._
 
-See project wiki for cross-module integration.
+See [project wiki](../index.md) for cross-module integration.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# UI Module Wiki Index
+~~~~~~
+
+</details>
 
 
 <a id="philosophy-7b0270b522"></a>
 
 ## UI Module Philosophy
 
-Fonte `philosophy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "ui philosophy md"
-module: UI
-topic: PHILOSOPHY
-canonical: ../../Lang/docs/philosophy-3.md
-status: living-document
-updated: "2026-09-06"
-maintenance: Marco Sottana
-~~~
-
-</details>
-
-# UI Module Philosophy
+Fonte `philosophy.md` · stato living-document
 
 A design system is not a collection of components. It is a covenant about how an interface thinks.
 
@@ -1183,9 +1102,9 @@ This document captures the philosophical and technical foundations of the UI mod
 
 ---
 
-## Religione: The Non-Negotiable Dogmas
+#### Religione: The Non-Negotiable Dogmas
 
-### 1. UI is Vocabulary, Not Clothing
+##### 1. UI is Vocabulary, Not Clothing
 
 The UI module defines **what exists** in the interface. The theme defines **how it appears**.
 
@@ -1199,7 +1118,7 @@ Example: A `GroupColumn` Filament component is generic (UI). A button styled as 
 
 ---
 
-### 2. Unidirectional Dependency
+##### 2. Unidirectional Dependency
 
 The arrow points one direction:
 
@@ -1215,7 +1134,7 @@ If you write a component that performs a business operation (checks a user role,
 
 ---
 
-### 3. Extract Only After Measuring Duplication
+##### 3. Extract Only After Measuring Duplication
 
 **Never extract in anticipation. Never assume reusability.**
 
@@ -1231,7 +1150,7 @@ Count the matches. If fewer than 2, leave it inline. If 3+, extract. The measure
 
 ---
 
-### 4. Accessibility is the Highest Contribution
+##### 4. Accessibility is the Highest Contribution
 
 The UI module is published to a public administration portal in Italy. It has **legal obligations** under the Digital Accessibility Act (Legge 4/2004).
 
@@ -1248,7 +1167,7 @@ If accessibility lives in the components, it scales across every page and module
 
 ---
 
-### 5. Type Safety is Non-Negotiable
+##### 5. Type Safety is Non-Negotiable
 
 **No string magic values.** No `if ($layout === 'list')`.
 
@@ -1266,9 +1185,9 @@ Enums eliminate typos. They add IDE autocomplete. They document intent.
 
 ---
 
-## Filosofia: The Founding Ideas
+#### Filosofia: The Founding Ideas
 
-### Component Philosophy: Composition Over Inheritance
+##### Component Philosophy: Composition Over Inheritance
 
 UI follows the principle of **composition by default, inheritance as a last resort.**
 
@@ -1280,7 +1199,7 @@ Every component answers: "Can this component exist independently?" If the answer
 
 ---
 
-### Styling Philosophy: Tailwind First, Custom CSS Last
+##### Styling Philosophy: Tailwind First, Custom CSS Last
 
 **Tailwind CSS v4 is the law.** 90% of styling is Tailwind utilities. 10% is custom CSS for animations, complex effects, or theme-specific behavior.
 
@@ -1302,7 +1221,7 @@ Why? Inline styles are not compiled. They are not responsive. They cannot be tre
 
 ---
 
-### Localization Philosophy: Everything in Lang Files
+##### Localization Philosophy: Everything in Lang Files
 
 **Zero hardcoded strings.** Not in PHP classes, not in Blade templates.
 
@@ -1330,7 +1249,7 @@ Why? It enables true multilingua without recompilation. It creates a single sour
 
 ---
 
-### Filament Integration Philosophy: Composition, Not Reimplementation
+##### Filament Integration Philosophy: Composition, Not Reimplementation
 
 **Never reimplement Filament components.** Never create a `CustomTextInput` that duplicates what `Filament\Forms\Components\TextInput` already does.
 
@@ -1342,7 +1261,7 @@ Instead:
 
 ---
 
-### Testing Philosophy: Behavior, Not Implementation
+##### Testing Philosophy: Behavior, Not Implementation
 
 Tests verify the contract, not the internals.
 
@@ -1363,9 +1282,9 @@ test('icon column calls getIconName method', function () {
 
 ---
 
-## Politica: The Rules and Constraints
+#### Politica: The Rules and Constraints
 
-### File Organization
+##### File Organization
 
 ```
 Modules/UI/
@@ -1446,7 +1365,7 @@ The prefix prevents namespace collisions with Filament native components and thi
 
 ---
 
-### Filament Component Registration
+##### Filament Component Registration
 
 All Filament custom components extend native Filament classes:
 
@@ -1478,7 +1397,7 @@ class AddressField
 
 ---
 
-### Icon System
+##### Icon System
 
 All icons live in `resources/svg/` and use the `ui-` prefix:
 
@@ -1513,7 +1432,7 @@ SVG files should:
 
 ---
 
-### Translation File Structure
+##### Translation File Structure
 
 Every module that contributes UI strings maintains translation files:
 
@@ -1552,7 +1471,7 @@ return [
 
 ---
 
-### Enum Naming
+##### Enum Naming
 
 Enum keys use `TitleCase`:
 
@@ -1575,7 +1494,7 @@ enum FieldTypeEnum: string
 
 ---
 
-### PHPStan Compliance
+##### PHPStan Compliance
 
 All code must pass `PHPStan Level 10`:
 
@@ -1587,9 +1506,9 @@ Verified: 2026-09-02, `[OK] No errors`.
 
 ---
 
-## Scopo: Purpose and Scope
+#### Scopo: Purpose and Scope
 
-### Why UI Exists
+##### Why UI Exists
 
 UI is the shared vocabulary of the interface. It is the place where a block of markup or a set of fields stops being copied and becomes a word that all modules pronounce the same way.
 
@@ -1601,7 +1520,7 @@ UI is the shared vocabulary of the interface. It is the place where a block of m
 - Incoming dependencies: correct (unidirectional arrow)
 - Blade components: 243 components, 1 invoked from outside (correct isolation)
 
-### What Belongs in UI
+##### What Belongs in UI
 
 1. **Reusable form fields.** `AddressField`, `InlineDatePicker`, `OpeningHoursField`, `IconPicker`.
 2. **Custom table columns.** `IconColumn`, `IconStateColumn`, `GroupColumn`, `SelectStateColumn`.
@@ -1610,7 +1529,7 @@ UI is the shared vocabulary of the interface. It is the place where a block of m
 5. **Widgets.** Dashboard widgets, charts, stats.
 6. **Traits and actions.** Shared component logic, data transformation.
 
-### What Does NOT Belong in UI
+##### What Does NOT Belong in UI
 
 1. **Theme and styling specifics.** Move to `Themes/`. (FixCity is blue? That is a theme choice.)
 2. **Business logic.** `if ($user->isAdmin)` does not belong in a component.
@@ -1620,11 +1539,11 @@ UI is the shared vocabulary of the interface. It is the place where a block of m
 
 ---
 
-## Zen: The Essence
+#### Zen: The Essence
 
 The UI module is an exercise in **elegant constraint.**
 
-### What Makes a Component Reusable
+##### What Makes a Component Reusable
 
 1. **It has no assumption about domain.** A `Card` component has no idea what a patient is.
 2. **It has complete accessibility built in.** Not added later. Not optional. Wired from first line.
@@ -1632,7 +1551,7 @@ The UI module is an exercise in **elegant constraint.**
 4. **It is tested through its public API.** Tests verify behavior, not internals.
 5. **It is extracted only after proven duplication.** Not in anticipation. Not for convenience.
 
-### What Makes a Codebase Maintainable
+##### What Makes a Codebase Maintainable
 
 1. **Clear boundaries.** Every file, every class, every function has one reason to change.
 2. **Explicit dependencies.** Type hints, interfaces, and constructor injection make relationships clear.
@@ -1642,7 +1561,7 @@ The UI module is an exercise in **elegant constraint.**
 
 ---
 
-## Librerie da Installare
+#### Librerie da Installare
 
 These packages are required and already installed:
 
@@ -1661,37 +1580,37 @@ No additional packages are recommended without explicit justification.
 
 ---
 
-## Future Implementazioni
+#### Future Implementazioni
 
-### Dark Mode (In Progress)
+##### Dark Mode (In Progress)
 
 - [ ] Complete Tailwind dark mode configuration (`@media (prefers-color-scheme: dark)`)
 - [ ] Test all components in both light and dark modes
 - [ ] Update widget styles for dark mode
 - [ ] Document color semantic tokens (not hex values)
 
-### Animation System
+##### Animation System
 
 - [ ] CSS animation library for page transitions
 - [ ] Respect `prefers-reduced-motion` media query
 - [ ] Microinteractions: loading states, success confirmations, error feedback
 - [ ] Performance audit: use CSS animations, never JavaScript for UI transitions
 
-### Accessibility Enhancements
+##### Accessibility Enhancements
 
 - [ ] Complete WCAG 2.1 Level AAA audit
 - [ ] Screen reader testing with NVDA and JAWS
 - [ ] Keyboard navigation testing (Tab, Enter, Escape, Arrow keys)
 - [ ] Form error messaging with ARIA live regions
 
-### Chart Components
+##### Chart Components
 
 - [ ] Custom chart wrapper with data labels
 - [ ] Ensure legends are keyboard accessible
 - [ ] Tooltip accessibility
 - [ ] Alternative text for charts (data table fallback)
 
-### Documentation
+##### Documentation
 
 - [ ] Visual component storybook (Blade component browser)
 - [ ] Live examples with interactive toggles
@@ -1699,9 +1618,9 @@ No additional packages are recommended without explicit justification.
 
 ---
 
-## Competitors & Inspirations
+#### Competitors & Inspirations
 
-### shadcn/ui
+##### shadcn/ui
 
 **Approach:** Component composition. Copy-paste components, no npm package.
 
@@ -1709,7 +1628,7 @@ No additional packages are recommended without explicit justification.
 
 **What we learn:** Composition patterns, documentation clarity, component testing strategies.
 
-### Filament
+##### Filament
 
 **Approach:** Native Laravel admin UI. Extensions through inheritance and macros.
 
@@ -1717,7 +1636,7 @@ No additional packages are recommended without explicit justification.
 
 **What we learn:** Service provider patterns, form and table field architecture, widget structure.
 
-### DaisyUI
+##### DaisyUI
 
 **Approach:** Component classes built on Tailwind. Theme system via CSS variables.
 
@@ -1725,7 +1644,7 @@ No additional packages are recommended without explicit justification.
 
 **What we learn:** Component layer on top of utilities, naming conventions, dark mode patterns.
 
-### Mantine
+##### Mantine
 
 **Approach:** React component library with comprehensive documentation.
 
@@ -1733,7 +1652,7 @@ No additional packages are recommended without explicit justification.
 
 **What we learn:** API design principles (what methods are on a component?), testing strategies, documentation structure.
 
-### Material Design
+##### Material Design
 
 **Approach:** Design system with strict rules, comprehensive documentation.
 
@@ -1743,9 +1662,9 @@ No additional packages are recommended without explicit justification.
 
 ---
 
-## Best Practices
+#### Best Practices
 
-### Component Development
+##### Component Development
 
 1. **Start with the public API.** What will a developer call on this component? Design the method signatures before the internals.
 
@@ -1789,7 +1708,7 @@ beforeEach(function () {
 
 ---
 
-### Accessibility Guidelines
+##### Accessibility Guidelines
 
 1. **Semantic HTML first.** Use `<button>` for buttons, not `<div>` with role="button".
 
@@ -1818,7 +1737,7 @@ beforeEach(function () {
 
 ---
 
-### Testing Guidelines
+##### Testing Guidelines
 
 1. **Feature tests for component integration.** Does the form field work in a Filament resource?
 
@@ -1843,7 +1762,7 @@ test('get all icons returns correct prefix', function () {
 
 ---
 
-### Documentation Guidelines
+##### Documentation Guidelines
 
 Every component must have:
 
@@ -1897,7 +1816,7 @@ Why? Hardcoding prevents multilingua and centralizes text into a single source o
 
 ---
 
-### 2. Inline Styles in Templates
+##### 2. Inline Styles in Templates
 
 ```blade
 <!-- ❌ WRONG -->
@@ -1915,7 +1834,7 @@ Why? Inline styles are not compiled, not tree-shaken, not responsive.
 
 ---
 
-### 3. String Magic Values Instead of Enums
+##### 3. String Magic Values Instead of Enums
 
 ```php
 // ❌ WRONG
@@ -1931,7 +1850,7 @@ if ($layout === TableLayoutEnum::LIST) {
 
 ---
 
-### 4. Duplicating Filament Native Components
+##### 4. Duplicating Filament Native Components
 
 ```php
 // ❌ WRONG: Reimplements TextInput
@@ -1956,7 +1875,7 @@ class EmailInput extends \Filament\Forms\Components\TextInput
 
 ---
 
-### 5. Mixing Logic and Presentation
+##### 5. Mixing Logic and Presentation
 
 ```blade
 <!-- ❌ WRONG: Logic in template -->
@@ -1979,7 +1898,7 @@ class EmailInput extends \Filament\Forms\Components\TextInput
 
 ---
 
-### 6. ChartJS Without Data Labels
+##### 6. ChartJS Without Data Labels
 
 ```php
 // ❌ WRONG: Chart unreadable
@@ -2009,7 +1928,7 @@ ChartWidget::make([
 
 ---
 
-### 7. Extracting Before Measuring Duplication
+##### 7. Extracting Before Measuring Duplication
 
 ```php
 // ❌ WRONG: Extracted after one use
@@ -2023,9 +1942,9 @@ class UserCardComponent extends Component { ... }
 
 ---
 
-## False Friends: Gotchas and Traps
+#### False Friends: Gotchas and Traps
 
-### Tailwind v3 vs v4
+##### Tailwind v3 vs v4
 
 **Change:** Opacity syntax.
 
@@ -2056,7 +1975,7 @@ module.exports = {
 
 ---
 
-### Dark Mode Configuration
+##### Dark Mode Configuration
 
 **Trap:** Dark mode looks configured but doesn't work.
 
@@ -2076,7 +1995,7 @@ The app must support manual dark mode toggle (not just system preference).
 
 ---
 
-### Component Extraction Timing
+##### Component Extraction Timing
 
 **Trap:** Extract a component early to avoid repetition, then discover the use cases diverge.
 
@@ -2104,7 +2023,7 @@ class AddressField extends FormField { ... }
 
 ---
 
-### Form Validation: Client vs Server
+##### Form Validation: Client vs Server
 
 **Trap:** Assume client-side validation is enough.
 
@@ -2122,7 +2041,7 @@ All form data must be validated on the server, always. Client validation is UX e
 
 ---
 
-### Icon Prefix Collisions
+##### Icon Prefix Collisions
 
 **Trap:** Custom icons shadow Filament native icons.
 
@@ -2137,7 +2056,7 @@ All form data must be validated on the server, always. Client validation is UX e
 
 ---
 
-### Widget Test Bootstrap
+##### Widget Test Bootstrap
 
 **Trap:** Widgets require full Laravel container to render.
 
@@ -2157,7 +2076,7 @@ test('widget renders', function () {
 
 ---
 
-### Blade Component Slot Defaults
+##### Blade Component Slot Defaults
 
 **Trap:** Slot defaults in component view work in isolation but fail in production.
 
@@ -2187,9 +2106,9 @@ class Card extends Component
 
 ---
 
-## Come Usarlo: Using UI Components
+#### Come Usarlo: Using UI Components
 
-### In Blade Templates
+##### In Blade Templates
 
 ```blade
 <!-- Import UI namespace -->
@@ -2220,7 +2139,7 @@ class Card extends Component
 
 ---
 
-### In Filament Resources
+##### In Filament Resources
 
 ```php
 // Form fields
@@ -2252,7 +2171,7 @@ IconStateColumn::make('status')
 
 ---
 
-### In Livewire Components
+##### In Livewire Components
 
 ```php
 namespace App\Livewire;
@@ -2278,7 +2197,7 @@ class IconSelector extends Component
 
 ---
 
-### Icon Usage
+##### Icon Usage
 
 ```blade
 <!-- In Blade templates -->
@@ -2303,9 +2222,9 @@ Action::make('login')
 
 ---
 
-## Come Installarlo: Installation and Setup
+#### Come Installarlo: Installation and Setup
 
-### Already Installed
+##### Already Installed
 
 The UI module is already part of the Laravel project structure:
 
@@ -2317,7 +2236,7 @@ No separate composer package installation is needed.
 
 ---
 
-### Enable the Module
+##### Enable the Module
 
 ```bash
 php artisan module:enable UI
@@ -2325,7 +2244,7 @@ php artisan module:enable UI
 
 ---
 
-### Publish Assets (if needed)
+##### Publish Assets (if needed)
 
 ```bash
 php artisan vendor:publish --provider="Modules\UI\Providers\UIServiceProvider"
@@ -2333,7 +2252,7 @@ php artisan vendor:publish --provider="Modules\UI\Providers\UIServiceProvider"
 
 ---
 
-### Register Blade Components (auto)
+##### Register Blade Components (auto)
 
 Blade components are auto-discovered via the service provider:
 
@@ -2344,7 +2263,7 @@ Blade components are auto-discovered via the service provider:
 
 ---
 
-### Configure Tailwind (already done)
+##### Configure Tailwind (already done)
 
 Tailwind configuration already includes UI module paths:
 
@@ -2358,7 +2277,7 @@ content: [
 
 ---
 
-### Build CSS
+##### Build CSS
 
 ```bash
 npm run build
@@ -2372,7 +2291,7 @@ npm run dev
 
 ---
 
-### Test Installation
+##### Test Installation
 
 ```bash
 php artisan tinker
@@ -2385,16 +2304,16 @@ php artisan tinker
 
 ---
 
-## Coverage Analysis
+#### Coverage Analysis
 
-### Test Status (2026-09-02)
+##### Test Status (2026-09-02)
 
 ```
 Tests:    76 failed, 1 risky, 39 skipped, 42 passed (90 assertions)
 Duration: 33.74s
 ```
 
-### Failures Breakdown
+##### Failures Breakdown
 
 **Widget Bootstrap Issues (76 failing tests)**
 
@@ -2408,7 +2327,7 @@ Widgets require full Laravel container to render. Unit tests fail because view f
 
 ---
 
-### Passing Tests (42 tests)
+##### Passing Tests (42 tests)
 
 Core functionality tests pass:
 
@@ -2419,13 +2338,13 @@ Core functionality tests pass:
 
 ---
 
-### Static Analysis
+##### Static Analysis
 
 **PHPStan Level 10:** `[OK] No errors` (verified 2026-09-02)
 
 ---
 
-### Coverage Gaps
+##### Coverage Gaps
 
 - Widget integration tests: low coverage
 - Form field validation: incomplete
@@ -2434,7 +2353,7 @@ Core functionality tests pass:
 
 ---
 
-### Recommended Coverage Improvements
+##### Recommended Coverage Improvements
 
 1. **Convert widget unit tests to feature tests** using `Livewire::test()`.
 2. **Add form field validation tests** for each custom field type.
@@ -2443,39 +2362,39 @@ Core functionality tests pass:
 
 ---
 
-## References and Links
+#### References and Links
 
-### Core Documentation
+##### Core Documentation
 
 - [README.md](../../README.md) — Module overview
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — System architecture
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — System architecture
-- architecture.md — System architecture
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — System architecture
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — System architecture
-- architecture.md — System architecture
-- architecture.md — System architecture
-- architecture.md — System architecture
-- architecture.md — System architecture
-- architecture.md — System architecture
-- patterns.md — Design patterns and workflows
-- [icon-system.md](icons/icon-system.md) — Icon system details
+- [ARCHITECTURE.md](../../ARCHITECTURE.md) — System architecture
+- [ARCHITECTURE.md](../../ARCHITECTURE.md) — System architecture
+- [architecture.md](../argomenti/architettura.md#architecture-b82bfe7e81) — System architecture
+- [ARCHITECTURE.md](../../ARCHITECTURE.md) — System architecture
+- [ARCHITECTURE.md](../../ARCHITECTURE.md) — System architecture
+- [architecture.md](../argomenti/architettura.md#architecture-b82bfe7e81) — System architecture
+- [architecture.md](../argomenti/architettura.md#architecture-b82bfe7e81) — System architecture
+- [architecture.md](../argomenti/architettura.md#architecture-b82bfe7e81) — System architecture
+- [architecture.md](../argomenti/architettura.md#architecture-b82bfe7e81) — System architecture
+- [architecture.md](../argomenti/architettura.md#architecture-b82bfe7e81) — System architecture
+- [patterns.md](../argomenti/architettura.md#patterns-25969847e2) — Design patterns and workflows
+- [icon-system.md](../../icons/icon-system.md) — Icon system details
 
-### Best Practices
+##### Best Practices
 
-- [best-practices-1.md](./best-practices-1.md) — Development best practices
-- [naming-conventions-1.md](raccolta-funzionalita.md#documenti-condensati-a67bf47cb7) — Naming rules
-- [module-icons-design-system.md](raccolta-interfaccia-parte-e.md#module-icons-design-system-9c1c64f095) — Icon design system
+- [best-practices-1.md](../../best-practices-1.md) — Development best practices
+- [naming-conventions-1.md](../../naming-conventions-1.md) — Naming rules
+- [module-icons-design-system.md](raccolta-interfaccia.md#module-icons-design-system-9c1c64f095) — Icon design system
 
-### Related Modules
+##### Related Modules
 
-- [Xot](../Xot/docs/) — Base classes and utilities
-- [Themes/](../Themes/) — Styling and theming
-- [User](../User/docs/) — User authentication and profiles
+- [Xot](../../../Xot/docs/) — Base classes and utilities
+- [Themes/](../../../Themes/) — Styling and theming
+- [User](../../../User/docs/) — User authentication and profiles
 
 ---
 
-## Versioning and Maintenance
+#### Versioning and Maintenance
 
 | Version | Date | Notes |
 |---|---|---|
@@ -2487,7 +2406,7 @@ Core functionality tests pass:
 
 ---
 
-## Questions and Feedback
+#### Questions and Feedback
 
 This philosophy is a living document. It will evolve as the system matures.
 
@@ -2501,22 +2420,6 @@ Remember: **A design system is not a collection of components. It is a covenant 
 ## carousel slider
 
 Fonte `wiki/_integration/carousel_slider.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "carousel slider"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "carousel slider"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # carousel_slider
 
@@ -2550,31 +2453,6 @@ Tutte le variazioni importanti di UI saranno generate automaticamente da semanti
 
 Fonte `wiki/_integration/chunk.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "chunk"
-type: concept
-tags: [chunk]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "chunk chunk"
-issues: ["https://github.com/provtv/<nome repository>/issues/124"]
-discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
-related:
-  - "./api.md"
-  - "./blocks.md"
-  - "./carousel-slider-1.md"
-  - "./carousel-slider.md"
-  - "./ci.md"
-  - "./custom-firm-fields-1.md"
-  - "./custom-firm-fields.md"
-  - "./custom-theme-1.md"
-status: draft
-~~~
-
-</details>
-
 # chunk
 
 <!-- Contenuto migrato da _docs/chunk.txt -->
@@ -2587,22 +2465,6 @@ https://github.com/owainjones74/filament-chunked-file-uploads/tree/main
 ## custom firm fields
 
 Fonte `wiki/_integration/custom_firm_fields.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "custom firm fields"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "custom firm fields"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # custom_firm_fields
 
@@ -2623,31 +2485,6 @@ https://laracasts.com/discuss/channels/livewire/laravel-filament-custom-field-ca
 ## eav
 
 Fonte `wiki/_integration/eav.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "eav"
-type: concept
-tags: [eav]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "eav eav"
-issues: ["https://github.com/provtv/<nome repository>/issues/124"]
-discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
-related:
-  - "./api.md"
-  - "./blocks.md"
-  - "./carousel-slider-1.md"
-  - "./carousel-slider.md"
-  - "./chunk.md"
-  - "./ci.md"
-  - "./custom-firm-fields-1.md"
-  - "./custom-firm-fields.md"
-status: draft
-~~~
-
-</details>
 
 # eav
 
@@ -2671,31 +2508,6 @@ https://github.com/spatie/laravel-searchable
 
 Fonte `wiki/_integration/media.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "media"
-type: concept
-tags: [media]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "media media"
-issues: ["https://github.com/provtv/<nome repository>/issues/124"]
-discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
-related:
-  - "./api.md"
-  - "./blocks.md"
-  - "./carousel-slider-1.md"
-  - "./carousel-slider.md"
-  - "./chunk.md"
-  - "./ci.md"
-  - "./custom-firm-fields-1.md"
-  - "./custom-firm-fields.md"
-status: draft
-~~~
-
-</details>
-
 # media
 
 <!-- Contenuto migrato da _docs/media.txt -->
@@ -2711,31 +2523,6 @@ https://www.answeroverflow.com/m/1158821463168659496
 
 Fonte `wiki/_integration/page-builder.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "page_builder"
-type: concept
-tags: [page, builder]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "page-builder page_builder"
-issues: ["https://github.com/provtv/<nome repository>/issues/124"]
-discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
-related:
-  - "./api.md"
-  - "./blocks.md"
-  - "./carousel-slider.md"
-  - "./carousel-slider.md"
-  - "./chunk.md"
-  - "./ci.md"
-  - "./custom-firm-fields.md"
-  - "./custom-firm-fields.md"
-status: draft
-~~~
-
-</details>
-
 # page_builder
 <!-- Contenuto migrato da _docs/page_builder.txt -->
 https://medium.com/landing-page-tips/5-best-drag-drop-tailwind-css-page-builders-9c251758d891
@@ -2746,22 +2533,6 @@ https://medium.com/landing-page-tips/5-best-drag-drop-tailwind-css-page-builders
 ## page builder
 
 Fonte `wiki/_integration/page_builder.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "page builder"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "page builder"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # page_builder
 
@@ -2775,31 +2546,6 @@ https://medium.com/landing-page-tips/5-best-drag-drop-tailwind-css-page-builders
 ## qrcode
 
 Fonte `wiki/_integration/qrcode.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "qrcode"
-type: concept
-tags: [qrcode]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "qrcode qrcode"
-issues: ["https://github.com/provtv/<nome repository>/issues/124"]
-discussions: ["https://github.com/provtv/<nome repository>/discussions/1"]
-related:
-  - "./api.md"
-  - "./blocks.md"
-  - "./carousel-slider-1.md"
-  - "./carousel-slider.md"
-  - "./chunk.md"
-  - "./ci.md"
-  - "./custom-firm-fields-1.md"
-  - "./custom-firm-fields.md"
-status: draft
-~~~
-
-</details>
 
 # qrcode
 
@@ -2817,23 +2563,7 @@ https://github.com/giauphan/laravel-qr-code
 
 ## ai methodologies
 
-Fonte `wiki/ai-methodologies.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: ai-methodologies
-canonical: ../../../Themes/docs/shared-components/ai-methodologies.md
-title: "ai methodologies"
-type: note
-status: stub
-updated: 2026-10-08
-tags: [docs, ui, wiki]
-qmd: "ai methodologies ui"
-~~~
-
-</details>
+Fonte `wiki/ai-methodologies.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/ai-methodologies.md
 
@@ -2843,23 +2573,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/ai-methodolo
 ## Commands Index
 
 Fonte `wiki/commands/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Commands Index"
-type: index
-created: 2026-05-11
-updated: 2026-05-11
-tags: [commands, index, on-demand]
-related:
-  - ../rules/00-TRIGGER_MAP.md
-  - ../rules/on-demand-pattern.md
-status: draft
-qmd: "commands index ui"
-~~~
-
-</details>
 
 # Commands Index
 
@@ -2898,24 +2611,9 @@ Le Commands progettuali vivono qui, nel wiki del Module **UI**, e vengono carica
 
 <a id="index-8b9cfb3d76"></a>
 
-## concepts index — UI
+## concepts Index — UI
 
 Fonte `wiki/concepts/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "ui wiki concepts index md"
-title: "concepts index — UI"
-type: index
-tags: [concepts, UI]
-created: 2026-05-11
-updated: 2026-05-11
-~~~
-
-</details>
-
-# concepts Index — UI
 
 Concetti specifici del modulo UI. Carica on-demand via `qmd search` o consulta il [trigger map root](/docs/wiki/rules/00-TRIGGER_MAP.md).
 
@@ -2950,7 +2648,7 @@ senza il file. Le decisioni stanno in [decision-log](raccolta-conoscenza.md#deci
 
 ## 2026-10-14
 
-Studio del modulo contro i docs (story [2026-10-14-docs-ui-studio-e-ingressi](raccolta-storie-e-requisiti-parte-d.md#docs-ui-studio-e-ingressi-story-9d1056730c)).
+Studio del modulo contro i docs (story [2026-10-14-docs-ui-studio-e-ingressi](raccolta-storie-e-requisiti-parte-a.md#docs-ui-studio-e-ingressi-story-9d1056730c)).
 
 - `README.md` e `00-INDEX.md` riscritti con percorsi e conteggi verificati sul codice; il link a `schema/` (cartella inesistente alla
   radice di `docs/`) e' stato tolto.
@@ -2967,39 +2665,20 @@ Studio del modulo contro i docs (story [2026-10-14-docs-ui-studio-e-ingressi](ra
 
 ## Memories Index
 
-Fonte `wiki/memories/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Memories Index"
-type: index
-created: 2026-05-11
-updated: 2026-05-11
-tags: [memories, index, on-demand]
-related:
-  - ../rules/00-TRIGGER_MAP.md
-  - ../rules/on-demand-pattern.md
-status: draft
-qmd: "memories index ui"
-~~~
-
-</details>
-
-# Memories Index
+Fonte `wiki/memories/index.md` · stato draft
 
 Le Memories progettuali vivono qui, nel wiki del Module **UI**, e vengono caricate **on-demand**.
 
 > Vedi anche → [Trigger Map](../rules/00-TRIGGER_MAP.md)
 
-## Regola
+#### Regola
 
 1. individua il trigger del task
 2. consulta `../rules/00-TRIGGER_MAP.md`
 3. se serve, esegui `qmd search "<topic>"`
 4. leggi solo la Memories wiki pertinente
 
-## Pattern di caricamento
+#### Pattern di caricamento
 
 | Pattern | Comando |
 |---------|---------|
@@ -3007,13 +2686,15 @@ Le Memories progettuali vivono qui, nel wiki del Module **UI**, e vengono carica
 | Ricerca semantica | `qmd search "<topic>"` |
 | Via trigger map | Consulta `../rules/00-TRIGGER_MAP.md` |
 
-## Note
+#### Note
 
 - La sorgente di verita' per le Memories e' sempre il wiki locale
 - Non embeddare Memories nei prompt di avvio
+- Per Memories globali, consulta il [wiki root](../../docs/wiki/memories/INDEX.md)
+
 - Per Memories globali, consulta il [wiki root](../../docs/wiki/memories/index.md)
 
-## Aggiungere una Nuova MEMORIES
+#### Aggiungere una Nuova MEMORIES
 
 1. Crea `../memories/<nome>.md` con contenuto completo
 2. Aggiungi la voce in `../rules/00-TRIGGER_MAP.md`
@@ -3023,125 +2704,23 @@ Le Memories progettuali vivono qui, nel wiki del Module **UI**, e vengono carica
 
 <a id="purpose-cdcef9b403"></a>
 
-## UI: scopo del modulo e come raggiungerlo meglio
+## UI — perche' esiste
 
-Fonte `wiki/purpose.md`
+Fonte `wiki/purpose.md` · stato active
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [UI: scopo del modulo e come raggiungerlo meglio](raccolta-storie-e-requisiti.md#purpose-700e645eb4). Originale: `git cat-file -p af56345e3d8273b92c99dad8dacb0b1a9a462e9b`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/UI/docs/wiki/reference/raccolta-conoscenza.md`.
 
-~~~yaml
-title: "UI: scopo del modulo e come raggiungerlo meglio"
-type: concept
-status: active
-created: 2026-09-02
-tags: [ui, purpose, design-system, componenti, accessibilita, blade]
-qmd: "ui scopo modulo design system componenti blade widget accessibilita agid coerenza visiva"
-updated: 2026-09-02
-issues:
-  # DA CREARE: `gh` non autenticato: mai numeri inventati.
-  # gh issue create --repo provtv/module_ui_fila5 --title "<argomento del file>"
-  - "https://github.com/provtv/module_ui_fila5/issues/"
-discussions:
-  # DA CREARE: vedi sopra.
-  - "https://github.com/provtv/module_ui_fila5/discussions/"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# UI: perche' esiste
+**Collegamenti**
 
-## Lo scopo in una frase
+- `../architecture-2.md` — architettura tecnica del modulo (componenti, Filament, Blocks)
 
-**UI e' il vocabolario visivo condiviso: fa si' che la stessa cosa abbia lo stesso
-aspetto e lo stesso comportamento in tutti i moduli, senza che nessuno debba
-ricordarselo.**
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-## L'evidenza
-
-- **Zero Resource, 11 Widget, 107 file PHP.** Non ha dominio: e' composto di pezzi che
-  altri usano.
-- 779 documenti in `docs/`: e' il quarto modulo per volume documentale. Sproporzionato
-  rispetto al codice, e il segnale che qui si e' discusso molto.
-
-## Perche' un modulo separato, e non "componenti nel tema"
-
-Il tema decide **come appare** questo progetto. UI decide **cosa esiste** come mattone.
-La distinzione conta:
-
-- Un componente in UI e' riusabile in un altro progetto dell'ecosistema.
-- Un componente nel tema e' legato a questo progetto.
-
-Se un pezzo generico finisce nel tema, il progetto successivo lo riscrive. Se un pezzo
-specifico finisce in UI, lo importa chi non lo vuole. **Il confine e' la riusabilita',
-non la comodita' del momento.**
-
-## Il criterio per estrarre un componente
-
-Regola gia' fissata nel progetto e da tenere ferma: **si estrae solo dopo aver misurato
-la duplicazione** (`grep -rl`), mai in previsione. Un componente creato per un solo
-consumatore e' un'astrazione senza evidenza, e va mantenuta comunque.
-
-Corollario verificato: una `Section` estratta senza heading di default **perde il
-titolo** rispetto all'inline: regressione muta, nessun errore.
-
-## Come raggiungerlo **meglio**
-
-### 1. L'accessibilita' e' un requisito di legge, non una rifinitura
-
-Un portale di pubblica amministrazione italiana e' soggetto agli obblighi di
-accessibilita'. Se l'accessibilita' non e' nei componenti, va rifatta in ogni pagina -
-cioe' non si fa.
-
-**Azione:** ogni componente dichiara nel proprio doc il comportamento con tastiera, i
-ruoli ARIA e il contrasto. E un test automatico di contrasto sui token di colore. E'
-il contributo piu' alto che questo modulo puo' dare al progetto.
-
-### 2. Serve una vetrina, non solo la documentazione
-
-779 documenti e nessun posto dove **vedere** i componenti. Chi deve scegliere apre il
-codice, non trova, e ne scrive uno nuovo: e' cosi' che nasce la duplicazione che il
-modulo dovrebbe evitare.
-
-**Azione:** una pagina catalogo (anche una Folio protetta) che renda ogni componente
-nei suoi stati: normale, con errore, disabilitato, vuoto, in caricamento.
-
-### 3. Gli stati "brutti" vanno progettati una volta per tutte
-
-Vuoto, errore, caricamento, permesso negato: sono gli stati che ogni modulo reinventa
-peggio.
-
-**Azione:** un componente per ciascuno, e la regola che nessuna schermata li scriva a
-mano. La qualita' percepita di un gestionale si misura li', non sul caso felice.
-
-### 4. La parita' Forms ↔ Tables vale anche qui
-
-La regola nata in Ptv: a ogni componente di form corrisponde una colonna che mostra lo
-stesso concetto: e' una regola di **vocabolario**, e il vocabolario e' questo modulo.
-
-**Azione:** dove UI offre un componente di input per un concetto ricorrente, offrire
-anche la colonna corrispondente.
-
-### 5. La documentazione va ridotta per essere usata
-
-Come Xot, Notify e Activity: un `index.md` a una schermata, un canonico per argomento.
-
-## Confini: cosa **non** appartiene a UI
-
-- Il **tema** e le scelte cromatiche di questo progetto: `Themes/`.
-- Qualunque **regola di dominio**. Un componente che sa cos'e' una scheda non e' un
-  componente di UI: e' un componente di Ptv.
-- Le **classi base Filament**: Xot.
-
-## Collegamenti
-
-- `laravel/Modules/Ptv/docs/form-column-parity.md`: la parita' come regola
-- `docs/wiki/rules/filament-form-components-vocabulary.md`: quando estrarre
-- `./architecture.md`: architettura tecnica del modulo (componenti, Filament, Blocks)
-
-## Verifica del 2026-10-14
-
+~~~~~~text
 Il testo sopra non e' stato riscritto; i numeri e due collegamenti sono superati.
-
 - "Zero Resource" e' ancora vero (`app/Filament/Resources/` ha solo `Pages/BaseListRecords.php`). I widget sono 12 (non 11) e i file PHP
   in `app/` 123 (non 107).
 - I documenti in `docs/` sono 294 file `.md` (327 file in tutto), non 779: il riordino del 2026-10 ha ridotto il volume, ma 148 `.md`
@@ -3152,6 +2731,9 @@ Il testo sopra non e' stato riscritto; i numeri e due collegamenti sono superati
 - Dei punti "come raggiungerlo meglio" non risulta realizzato il catalogo dei componenti ne' un test automatico di contrasto sui token:
   nei test del modulo l'unico riferimento al contrasto e' un test in `DarkModeToggleTest`.
 - Una copia identica di questo file e' `bmad/purpose.md`; il canonico e' questo.
+~~~~~~
+
+</details>
 
 
 <a id="readme-33175a5247"></a>
@@ -3159,21 +2741,6 @@ Il testo sopra non e' stato riscritto; i numeri e due collegamenti sono superati
 ## LLM Wiki (module)
 
 Fonte `wiki/readme.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "LLM Wiki (module)"
-type: note
-status: draft
-created: 2026-04-21
-updated: 2026-10-15
-module: UI
-tags: [docs, ui, wiki]
-qmd: "llm wiki (module) ui"
-~~~
-
-</details>
 
 # LLM Wiki (module)
 
@@ -3221,7 +2788,7 @@ Core module for the FixCity Platform.
 | Lingua | Link |
 |--------|------|
 | 🇮🇹 Presentazione | Questo file (`README.md`) |
-| 🇬🇧 Business card | [docs/readme-en.md](raccolta-storie-e-requisiti-parte-a.md#readme-en-c8f47ad8ea) |
+| 🇬🇧 Business card | [docs/readme-en.md](raccolta-storie-e-requisiti.md#readme-en-c8f47ad8ea) |
 | 📚 Wiki tecnica | [./docs/wiki/](../..) |
 
 ---
@@ -3233,40 +2800,38 @@ Core module for the FixCity Platform.
 
 ## Rules Index
 
-Fonte `wiki/rules/index.md`
+Fonte `wiki/rules/index.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
+qmd: "ui wiki rules index md"
 title: "Rules Index"
 type: index
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-12-24
 tags: [rules, index, on-demand]
 related:
   - ../rules/00-TRIGGER_MAP.md
   - ../rules/on-demand-pattern.md
-qmd: "rules index ui"
 status: superseded
 superseded_by: INDEX.md
 ~~~
 
 </details>
 
-# Rules Index
-
 Le Rules progettuali vivono qui, nel wiki del Module **UI**, e vengono caricate **on-demand**.
 
 > Vedi anche → [Trigger Map](../rules/00-TRIGGER_MAP.md)
 
-## Regola
+#### Regola
 
 1. individua il trigger del task
 2. consulta `../rules/00-TRIGGER_MAP.md`
 3. se serve, esegui `qmd search "<topic>"`
 4. leggi solo la Rules wiki pertinente
 
-## Pattern di caricamento
+#### Pattern di caricamento
 
 | Pattern | Comando |
 |---------|---------|
@@ -3274,13 +2839,15 @@ Le Rules progettuali vivono qui, nel wiki del Module **UI**, e vengono caricate 
 | Ricerca semantica | `qmd search "<topic>"` |
 | Via trigger map | Consulta `../rules/00-TRIGGER_MAP.md` |
 
-## Note
+#### Note
 
 - La sorgente di verita' per le Rules e' sempre il wiki locale
 - Non embeddare Rules nei prompt di avvio
 - Per Rules globali, consulta il [wiki root](../../docs/wiki/rules/INDEX.md)
 
-## Aggiungere una Nuova RULES
+- Per Rules globali, consulta il [wiki root](../../docs/wiki/rules/index.md)
+
+#### Aggiungere una Nuova RULES
 
 1. Crea `../rules/<nome>.md` con contenuto completo
 2. Aggiungi la voce in `../rules/00-TRIGGER_MAP.md`
@@ -3314,38 +2881,21 @@ SCOPO: componenti visuali, rendering block e primitive riusabili per temi/moduli
 
 ## Standard UI
 
-Fonte `wiki/standards/readme.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Standard UI"
-type: note
-status: draft
-created: 2026-01-20
-updated: 2026-10-15
-module: UI
-tags: [docs, ui, wiki]
-qmd: "standard ui ui"
-~~~
-
-</details>
-
-# Standard UI
+Fonte `wiki/standards/readme.md` · stato draft
 
 Questo documento contiene gli standard specifici per il modulo UI.
 
-## Componenti
+#### Componenti
 
-### Nomenclatura
+##### Nomenclatura
 - Nome in PascalCase
 - Prefisso `XotBase` per le classi base
 - Suffisso `Component` per i componenti Blade
 - Suffisso `Widget` per i widget Filament
 
-### Struttura
+##### Struttura
 ```php
-namespace Modules\UI\View\Components;
+namespace Modules\UI\app\View\Components;
 
 use Illuminate\View\Component;
 use Illuminate\View\View;
@@ -3366,26 +2916,26 @@ class XotBaseButton extends Component
 }
 ```
 
-### Blade
+##### Blade
 - Utilizzare componenti Blade per tutto
 - Evitare direttive personalizzate
 - Mantenere la logica nel componente PHP
 - Utilizzare slots per contenuto dinamico
 
-### Stili
+##### Stili
 - Utilizzare Tailwind CSS
 - Evitare CSS personalizzato
 - Utilizzare variabili CSS per colori e dimensioni
 - Mantenere la coerenza visiva
 
-## Widgets Filament
+#### Widgets Filament
 
-### Nomenclatura
+##### Nomenclatura
 - Nome in PascalCase
 - Suffisso `Widget`
 - Prefisso `XotBase` per le classi base
 
-### Struttura
+##### Struttura
 ```php
 namespace Modules\UI\app\Filament\Widgets;
 
@@ -3404,55 +2954,248 @@ class XotBaseStatsOverview extends Widget
 }
 ```
 
-### Performance
+##### Performance
 - Ottimizzare le query
 - Utilizzare cache quando appropriato
 - Evitare N+1 query
 - Lazy loading per dati pesanti
 
-## Temi
+#### Temi
 
-### Struttura
+##### Struttura
 - Un tema per tenant
 - Estensione del tema base
 - Override solo delle variabili necessarie
 - Documentazione delle variabili disponibili
 
-### Personalizzazione
+##### Personalizzazione
 - Utilizzare variabili CSS
 - Mantenere la coerenza
 - Documentare le personalizzazioni
 - Testare su tutti i dispositivi
 
-## Accessibilità
+#### Accessibilità
 
-### Requisiti
+##### Requisiti
 - WCAG 2.1 AA compliance
 - Supporto screen reader
 - Navigazione da tastiera
 - Contrasto sufficiente
 
-### Testing
+##### Testing
 - Test automatici
 - Test manuali
 - Test con screen reader
 - Test su diversi dispositivi
 
-## Performance Frontend
+#### Performance Frontend
 
-### Ottimizzazioni
+##### Ottimizzazioni
 - Lazy loading immagini
 - Code splitting
 - Minificazione assets
 - Cache browser
 
-### Monitoring
+##### Monitoring
 - Core Web Vitals
 - Performance budget
 - Errori JavaScript
 - Tempi di caricamento
+#### Collegamenti tra versioni di README.md
+* [README.md](../standards/bashscripts/docs/readme.md)
+* [README.md](../standards/bashscripts/docs/it/readme.md)
+* [README.md](../standards/docs/laravel-app/phpstan/readme.md)
+* [README.md](../standards/docs/laravel-app/readme.md)
+* [README.md](../standards/docs/moduli/struttura/readme.md)
+* [README.md](../standards/docs/moduli/readme.md)
+* [README.md](../standards/docs/moduli/manutenzione/readme.md)
+* [README.md](../standards/docs/moduli/core/readme.md)
+* [README.md](../standards/docs/moduli/installati/readme.md)
+* [README.md](../standards/docs/moduli/comandi/readme.md)
+* [README.md](../standards/docs/phpstan/readme.md)
+* [README.md](../standards/docs/readme.md)
+* [README.md](../standards/docs/module-links/readme.md)
+* [README.md](../standards/docs/troubleshooting/git-conflicts/readme.md)
+* [README.md](../standards/docs/tecnico/laraxot/readme.md)
+* [README.md](../standards/docs/modules/readme.md)
+* [README.md](../standards/docs/conventions/readme.md)
+* [README.md](../standards/docs/amministrazione/backup/readme.md)
+* [README.md](../standards/docs/amministrazione/monitoraggio/readme.md)
+* [README.md](../standards/docs/amministrazione/deployment/readme.md)
+* [README.md](../standards/docs/translations/readme.md)
+* [README.md](../standards/docs/roadmap/readme.md)
+* [README.md](../standards/docs/ide/cursor/readme.md)
+* [README.md](../standards/docs/implementazione/api/readme.md)
+* [README.md](../standards/docs/implementazione/testing/readme.md)
+* [README.md](../standards/docs/implementazione/pazienti/readme.md)
+* [README.md](../standards/docs/implementazione/ui/readme.md)
+* [README.md](../standards/docs/implementazione/dental/readme.md)
+* [README.md](../standards/docs/implementazione/core/readme.md)
+* [README.md](../standards/docs/implementazione/reporting/readme.md)
+* [README.md](../standards/docs/implementazione/isee/readme.md)
+* [README.md](../standards/docs/it/readme.md)
+* [README.md](../standards/laravel/vendor/mockery/mockery/docs/readme.md)
+* [README.md](../../../chart/docs/readme.md)
+* [README.md](../../../reporting/docs/readme.md)
+* [README.md](../../../gdpr/docs/phpstan/readme.md)
+* [README.md](../../../gdpr/docs/readme.md)
+* [README.md](../../../notify/docs/phpstan/readme.md)
+* [README.md](../../../notify/docs/readme.md)
+* [README.md](../../../xot/docs/filament/readme.md)
+* [README.md](../../../xot/docs/phpstan/readme.md)
+* [README.md](../../../xot/docs/exceptions/readme.md)
+* [README.md](../../../xot/docs/readme.md)
+* [README.md](../../../xot/docs/standards/readme.md)
+* [README.md](../../../xot/docs/conventions/readme.md)
+* [README.md](../../../xot/docs/development/readme.md)
+* [README.md](../../../dental/docs/readme.md)
+* [README.md](../../../user/docs/phpstan/readme.md)
+* [README.md](../../../user/docs/readme.md)
+* [README.md](../../../user/docs/readme.md)
+* [README.md](../../../ui/docs/phpstan/readme.md)
+* [README.md](../../../ui/docs/readme.md)
+* [README.md](../../../ui/docs/standards/readme.md)
+* [README.md](../../../ui/docs/themes/readme.md)
+* [README.md](../../../ui/docs/components/readme.md)
+* [README.md](../../../lang/docs/phpstan/readme.md)
+* [README.md](../../../lang/docs/readme.md)
+* [README.md](../../../job/docs/phpstan/readme.md)
+* [README.md](../../../job/docs/readme.md)
+* [README.md](../../../media/docs/phpstan/readme.md)
+* [README.md](../../../media/docs/readme.md)
+* [README.md](../../../tenant/docs/phpstan/readme.md)
+* [README.md](../../../tenant/docs/readme.md)
+* [README.md](../../../activity/docs/phpstan/readme.md)
+* [README.md](../../../activity/docs/readme.md)
+* [README.md](../../../patient/docs/readme.md)
+* [README.md](../../../patient/docs/standards/readme.md)
+* [README.md](../../../patient/docs/value-objects/readme.md)
+* [README.md](../../../cms/docs/blocks/readme.md)
+* [README.md](../../../cms/docs/readme.md)
+* [README.md](../../../cms/docs/standards/readme.md)
+* [README.md](../../../cms/docs/content/readme.md)
+* [README.md](../../../cms/docs/frontoffice/readme.md)
+* [README.md](../../../cms/docs/components/readme.md)
+* [README.md](../../../../themes/two/docs/readme.md)
+* [README.md](../../../../themes/one/docs/readme.md)
 
+* [README.md](../standards/bashscripts/docs/README.md)
+* [README.md](../standards/bashscripts/docs/it/README.md)
+* [README.md](../standards/docs/laravel-app/phpstan/README.md)
+* [README.md](../standards/docs/laravel-app/README.md)
+* [README.md](../standards/docs/moduli/struttura/README.md)
+* [README.md](../standards/docs/moduli/README.md)
+* [README.md](../standards/docs/moduli/manutenzione/README.md)
+* [README.md](../standards/docs/moduli/core/README.md)
+* [README.md](../standards/docs/moduli/installati/README.md)
+* [README.md](../standards/docs/moduli/comandi/README.md)
+* [README.md](../standards/docs/phpstan/README.md)
+* [README.md](../standards/docs/README.md)
+* [README.md](../standards/docs/module-links/README.md)
+* [README.md](../standards/docs/troubleshooting/git-conflicts/README.md)
+* [README.md](../standards/docs/tecnico/laraxot/README.md)
+* [README.md](../standards/docs/modules/README.md)
+* [README.md](../standards/docs/conventions/README.md)
+* [README.md](../standards/docs/amministrazione/backup/README.md)
+* [README.md](../standards/docs/amministrazione/monitoraggio/README.md)
+* [README.md](../standards/docs/amministrazione/deployment/README.md)
+* [README.md](../standards/docs/translations/README.md)
+* [README.md](../standards/docs/roadmap/README.md)
+* [README.md](../standards/docs/ide/cursor/README.md)
+* [README.md](../standards/docs/implementazione/api/README.md)
+* [README.md](../standards/docs/implementazione/testing/README.md)
+* [README.md](../standards/docs/implementazione/pazienti/README.md)
+* [README.md](../standards/docs/implementazione/ui/README.md)
+* [README.md](../standards/docs/implementazione/dental/README.md)
+* [README.md](../standards/docs/implementazione/core/README.md)
+* [README.md](../standards/docs/implementazione/reporting/README.md)
+* [README.md](../standards/docs/implementazione/isee/README.md)
+* [README.md](../standards/docs/it/README.md)
+* [README.md](../standards/laravel/vendor/mockery/mockery/docs/README.md)
+* [README.md](../../../chart/docs/README.md)
+* [README.md](../../../reporting/docs/README.md)
+* [README.md](../../../gdpr/docs/phpstan/README.md)
+* [README.md](../../../gdpr/docs/README.md)
+* [README.md](../../../notify/docs/phpstan/README.md)
+* [README.md](../../../notify/docs/README.md)
+* [README.md](../../../xot/docs/filament/README.md)
+* [README.md](../../../xot/docs/phpstan/README.md)
+* [README.md](../../../xot/docs/exceptions/README.md)
+* [README.md](../../../xot/docs/README.md)
+* [README.md](../../../xot/docs/standards/README.md)
+* [README.md](../../../xot/docs/conventions/README.md)
+* [README.md](../../../xot/docs/development/README.md)
+* [README.md](../../../dental/docs/README.md)
+* [README.md](../../../user/docs/phpstan/README.md)
+* [README.md](../../../user/docs/README.md)
+* [README.md](../../../user/docs/README.md)
+* [README.md](../../../ui/docs/phpstan/README.md)
+* [README.md](../../../ui/docs/README.md)
+* [README.md](../../../ui/docs/standards/README.md)
+* [README.md](../../../ui/docs/themes/README.md)
+* [README.md](../../../ui/docs/components/README.md)
+* [README.md](../../../lang/docs/phpstan/README.md)
+* [README.md](../../../lang/docs/README.md)
+* [README.md](../../../job/docs/phpstan/README.md)
+* [README.md](../../../job/docs/README.md)
+* [README.md](../../../media/docs/phpstan/README.md)
+* [README.md](../../../media/docs/README.md)
+* [README.md](../../../tenant/docs/phpstan/README.md)
+* [README.md](../../../tenant/docs/README.md)
+* [README.md](../../../activity/docs/phpstan/README.md)
+* [README.md](../../../activity/docs/README.md)
+* [README.md](../../../patient/docs/README.md)
+* [README.md](../../../patient/docs/standards/README.md)
+* [README.md](../../../patient/docs/value-objects/README.md)
+* [README.md](../../../cms/docs/blocks/README.md)
+* [README.md](../../../cms/docs/README.md)
+* [README.md](../../../cms/docs/standards/README.md)
+* [README.md](../../../cms/docs/content/README.md)
+* [README.md](../../../cms/docs/frontoffice/README.md)
+* [README.md](../../../cms/docs/components/README.md)
+* [README.md](../../../../themes/two/docs/README.md)
+* [README.md](../../../../themes/one/docs/README.md)
+[![Module](https://img.shields.io/badge/Module-Standard UI-8B0000.svg)]()
+[![Laravel](https://img.shields.io/badge/Laravel-13-red?style=for-the-badge)](https://laravel.com/)](https://laravel.com/)
+[![Filament](https://img.shields.io/badge/Filament-5-ffab00?style=for-the-badge)](https://filamentphp.com/)](https://filamentphp.com/)
+[![PHP](https://img.shields.io/badge/PHP-8.4+-777BB4?style=for-the-badge)](https://php.net/)](https://php.net/)
+[![PHP](https://img.shields.io/badge/PHP-8.4+-777BB4?style=for-the-badge)](https://php.net/)](https://phpstan.org/)
+[![PSR-12](https://img.shields.io/badge/Code-PSR--12-blue?style=for-the-badge)](https://www.php-fig.org/psr/psr-12/)](https://www.php-fig.org/psr/psr-12/)
+[![Architecture](https://img.shields.io/badge/Architecture-Modular-purple?style=for-the-badge)](https://martinfowler.com/articles/paradigm-shifts.html)]()
+]()
+
+> **Core module for the FixCity Platform.**
+
+#### Perché esiste
+
+Core module for the FixCity Platform.
+
+#### Superpoteri
+
+- Modular component with XotBase patterns
+- Professional-grade implementation
+- Integrated with FixCity Platform
+
+#### Documentazione
+
+| Lingua | Link |
+|--------|------|
+| 🇮🇹 Presentazione | Questo file (`README.md`) |
+| 🇬🇧 Business card | [docs/readme-en.md](../standards/docs/readme-en.md) |
+| 📚 Wiki tecnica | [./docs/wiki/](../standards/docs) |
+
+---
+
+**Modulo** `UI` · **Laraxot** · **FixCity Platform** · PHPStan 10 · Filament 5
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+namespace Modules\UI\View\Components;
 [Indice UI](../../00-index.md)
+~~~~~~
+
+</details>
 
 
 <a id="ui-standards-884bf84567"></a>
@@ -3484,295 +3227,119 @@ status: draft
 
 </details>
 
-# Standard UI
+Testo uguale o quasi a [base components](raccolta-interfaccia.md#base-components-6ff8ef03ee), [Standard Form nei Temi](raccolta-interfaccia-parte-a.md#form-standards-666d1ba0e7). Originale: `git show f6c6bfbc93:laravel/Modules/UI/docs/wiki/reference/raccolta-conoscenza.md`.
 
-## 🎨 Design System
+Righe presenti solo qui:
 
-### Colori
-```scss
-// Palette principale
-$primary: #007bff;
-$secondary: #6c757d;
-$success: #28a745;
-$danger: #dc3545;
-$warning: #ffc107;
-$info: #17a2b8;
 
-// Gradienti
-$gradient-primary: linear-gradient(135deg, $primary, darken($primary, 10%));
-$gradient-success: linear-gradient(135deg, $success, darken($success, 10%));
-```
+**Standard UI**
 
-### Tipografia
-```scss
-// Font stack
-$font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-$font-family-heading: 'Montserrat', $font-family-base;
 
-// Scale
-$font-size-base: 1rem;
-$font-size-sm: 0.875rem;
-$font-size-lg: 1.125rem;
+**Hover**
 
-// Pesanti
-$font-weight-normal: 400;
-$font-weight-medium: 500;
-$font-weight-bold: 700;
-```
-
-### Spaziatura
-```scss
-// Scale
-$spacer: 1rem;
-$spacers: (
-  0: 0,
-  1: $spacer * 0.25,
-  2: $spacer * 0.5,
-  3: $spacer,
-  4: $spacer * 1.5,
-  5: $spacer * 3
-);
-```
-
-## 📱 Componenti
-
-### Bottoni
-```html
-<!-- Primario -->
-<button class="btn btn-primary">
-  <i class="fas fa-plus"></i>
-  Aggiungi
-</button>
-
-<!-- Secondario -->
-<button class="btn btn-secondary">
-  <i class="fas fa-edit"></i>
-  Modifica
-</button>
-
-<!-- Pericolo -->
-<button class="btn btn-danger">
-  <i class="fas fa-trash"></i>
-  Elimina
-</button>
-```
-
-### Form
-```html
-<!-- Input -->
-<div class="form-group">
-  <label for="email">Email</label>
-  <input type="email" id="email" class="form-control" placeholder="Inserisci email">
-  <small class="form-text text-muted">Non condivideremo mai la tua email</small>
-</div>
-
-<!-- Select -->
-<div class="form-group">
-  <label for="role">Ruolo</label>
-  <select id="role" class="form-control">
-    <option value="">Seleziona un ruolo</option>
-    <option value="admin">Amministratore</option>
-    <option value="user">Utente</option>
-  </select>
-</div>
-```
-
-### Card
-```html
-<div class="card">
-  <div class="card-header">
-    <h5 class="card-title">Titolo Card</h5>
-  </div>
-  <div class="card-body">
-    <p class="card-text">Contenuto della card</p>
-  </div>
-  <div class="card-footer">
-    <button class="btn btn-primary">Azione</button>
-  </div>
-</div>
-```
-
-## 🎨 Stati
-
-### Hover
 - Bottoni: `hover:bg-opacity-90`
 - Links: `hover:text-primary-600`
 - Cards: `hover:shadow-lg`
 
-### Focus
+**Focus**
+
 - Input: `focus:ring-2 focus:ring-primary-500`
 - Bottoni: `focus:outline-none focus:ring-2 focus:ring-primary-500`
 
-### Disabled
+**Disabled**
+
 - `opacity-50 cursor-not-allowed`
 
-## 📱 Responsive Design
+**Mobile First**
 
-### Mobile First
-```css
-/* Base styles (mobile) */
+```text
 .component {
-  padding: 1rem;
-}
-
 /* Tablet */
 @media (min-width: 768px) {
   .component {
     padding: 1.5rem;
-  }
-}
-
 /* Desktop */
 @media (min-width: 1024px) {
   .component {
-    padding: 2rem;
-  }
-}
 ```
 
-### Grid System
-```html
+**Grid System**
+
+```text
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
   <div class="col-span-1">Item 1</div>
   <div class="col-span-1">Item 2</div>
   <div class="col-span-1">Item 3</div>
-</div>
 ```
-
-## 🔗 Collegamenti
-- [Performance](./performance.md)
-- [Accessibilità](./accessibility.md)
-- [Componenti Base](raccolta-interfaccia.md#base-components-6ff8ef03ee)
 
 
 <a id="00-index-8812cbd3f0"></a>
 
 ## Topic 00-index
 
-Fonte `wiki/topics/00-index.md`
+Fonte `wiki/topics/00-index.md` · stato active
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [📚 **Indice Documentazione Modulo UI**](../argomenti/documentazione-e-agenti.md#00-index-f489bcc7b9), [UI Module - Roadmap](../argomenti/prodotto-e-roadmap.md#index-b9770007b1). Originale: `git cat-file -p 4a26edcc71ad912e85870ab3306a8e5ef14b4df5`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/UI/docs/wiki/reference/raccolta-conoscenza.md`.
 
-~~~yaml
-title: "Topic 00-index"
-type: digest
-status: active
-qmd: "digest ceiling 100 00-index"
-~~~
-
-</details>
-
-# Topic 00-index
+Righe presenti solo qui:
 
 Sintesi automatica di 4 documenti (chiave `00-index`).
 
-## 📚 **Indice Documentazione Modulo UI**
+**📚 Indice Documentazione Modulo UI**
 
 _Fonte: `00-index.md`_
 
-# 📚 **Indice Documentazione Modulo UI**
+**📚 Indice Documentazione Modulo UI**
 
-**Status**: ✅ PHPStan Level 10 Compliant
-**Module Version**: 2.3.0
 
-## 🪮 Ponytail audit
+**🪮 Ponytail audit**
 
-- [ponytail-audit-over-engineering.md](./ponytail-audit-over-engineering.md)
-- [wiki/concepts/ponytail-audit.md](./wiki/concepts/ponytail-audit.md)
+- [ponytail-audit-over-engineering.md](../argomenti/documentazione-e-agenti.md#ponytail-audit-over-engineering-cb9eb677f6)
 
-## 🎯 **Lettura Essenziale**
-1. [README.md](./README.md) - Design System e overview componenti.
-2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Tailwind v4 e Flux UI integration.
-3. [philosophy.md](./philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
+**🎯 Lettura Essenziale**
 
-## 🏗️ **Core Design System**
-- 🎨 **[Layouts & Themes](./layouts-and-themes.md)** - Gestione dei temi per tenant e dark mode.
-- 📐 **[Architecture Rules](./architecture.md)** - Regole per la creazione di nuovi componenti UI.
-- 🖋️ **[Icon System](icons/icon-system.md)** - Integrazione di Blade Icons e set personalizzati.
+3. [philosophy.md](../topics/philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
 
-## 🧱 **Componenti & Widget**
-- 🧩 **[Blade Components](./blade-components.md)** - Libreria di componenti atomici riutilizzabili.
-- ⚡ **[Filament Components](archive/filament-components-usage.md)** - Custom columns, fields e widgets per l'Admin Panel.
-- 📍 **[Location Selector](./filament-components-location-studio.md)** - Componente avanzato per la selezione geografica.
-- 🏛️ **[Design Comuni FAQ Components](./design-comuni-faq-components.md)** - Componenti UI per pagina FAQ (Accordion, Hero, Breadcrumb, Search) ✅ 90%
+**🧱 Componenti & Widget**
 
-## 🏛️ **Design Comuni Italia - Replication**
+- 🏛️ **[Design Comuni FAQ Components](../topics/design-comuni-faq-components.md)** - Componenti UI per pagina FAQ (Accordion, Hero, Breadcrumb, Search) ✅ 90%
 
-### Documentazione UI
+**🏛️ Design Comuni Italia - Replication**
 
-## Indice BMAD — UI
+
+**Indice BMAD — UI**
 
 _Fonte: `bmad/00-index.md`_
 
-# Indice BMAD — UI
+**Indice BMAD — UI**
 
-- [Purpose](raccolta-funzionalita.md#documenti-condensati-a67bf47cb7)
-- [Audit](./audit.md)
-- [Audit dettagliato](./audits/ui-audit.md)
-- [Piano di miglioramento](./piano-miglioramento.md)
-- [Epic e story](./epics.md)
-- [Decision log](./decision-log.md)
-- [Brainstorming](./brainstorming.md)
-- [Story audit modulo](stories/0015-module-bmad-audit-3.story.md)
-- [ECC](../ecc/00-index.md)
-- Purpose root
+- [Audit dettagliato](../argomenti/documentazione-e-agenti.md#ui-audit-8866591d48)
+- [Story audit modulo](../../stories/0015-module-bmad-audit-3.story.md)
+- [Purpose root](../../../../Lang/docs/wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#purpose-cdcef9b403)
 - Qualità PHPStan (SSoT root docs): [phpstan-corrections.md](../phpstan-corrections.md), [phpstan-fixes.md](../phpstan-fixes.md) — snapshot month = stub/`*-historical`
 
-## UI Module - Roadmap
+**UI Module - Roadmap**
 
 _Fonte: `roadmap/00-index.md`_
 
-# UI Module - Roadmap
-
-> Ecosistema UI Headless-first: Tailwind v4, Flux, Design Tokens.
-
-## Indice
-
-- [Visione](vision.md)
-- [Fasi di sviluppo](phases.md)
-- [Checklist qualità](quality.md)
-
-## Metriche rapide
-
-| Metrica | Valore |
-|---------|--------|
-| PHPStan Level 10 | ✅ |
-| Accessibilità | Target WCAG 2.1 AA |
-| Lighthouse | Target > 90 |
-
-## Collegamenti
-
-- 00-index modulo
-
-## 📚 **Indice Documentazione Modulo UI**
+**📚 Indice Documentazione Modulo UI**
 
 _Fonte: `wiki/00-index.md`_
 
-# 📚 **Indice Documentazione Modulo UI**
+**📚 Indice Documentazione Modulo UI**
 
-**Last Update**: 31 Gennaio 2026
-**Status**: ✅ PHPStan Level 10 Compliant
-**Module Version**: 2.3.0
 
-## 🎯 **Lettura Essenziale**
-1. [README.md](./README.md) - Design System e overview componenti.
-2. [roadmap.md](../roadmap.md) - Evoluzione 2026: Tailwind v4 e Flux UI integration.
-3. [philosophy.md](./philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
+**🎯 Lettura Essenziale**
 
-## 🏗️ **Core Design System**
-- 🎨 **[Layouts & Themes](./layouts-and-themes.md)** - Gestione dei temi per tenant e dark mode.
-- 📐 **[Architecture Rules](./architecture.md)** - Regole per la creazione di nuovi componenti UI.
-- 🖋️ **[Icon System](../icons/icon-system.md)** - Integrazione di Blade Icons e set personalizzati.
+3. [philosophy.md](../topics/philosophy.md) - "La Bellezza è Funzionale": filosofia del design in Laraxot.
 
-## 🧱 **Componenti & Widget**
-- 🧩 **[Blade Components](./blade-components.md)** - Libreria di componenti atomici riutilizzabili.
-- ⚡ **[Filament Components](../archive/filament-components-usage.md)** - Custom columns, fields e widgets per l'Admin Panel.
-- 📍 **[Location Selector](./filament-components-location-studio.md)** - Componente avanzato per la selezione geografica.
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-## 🛠️ **Integrazioni Tecniche**
-- 🏗️ **[Tailwind v4 Upgrade](./filament-v4-theme-upgrade.md)** - Guida alla migrazione verso l'ultima versione di Tailwind.
-- 🛣️ **[Folio & Volt Themes](../archive/struttura-themes-folio.md)** - Gestione dei temi nelle pagine Folio.
-- 🧪 **[Table Layout Enum](./table-layout-enum-complete-guide.md)** - Standardizzazione dei layout tabelle.
+~~~~~~text
+# Topic 00-index
+~~~~~~
+
+</details>
 
 
 <a id="custom-firm-339705cb3c"></a>
@@ -4028,93 +3595,45 @@ EnumSelect::make('status')
 
 ## Topic flip-cards
 
-Fonte `wiki/topics/flip-cards.md`
+Fonte `wiki/topics/flip-cards.md` · stato active
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [UI flip cards](../argomenti/componenti-ui.md#ui-flip-cards-cce78a79c7). Originale: `git cat-file -p 959ddb1eb0c358c6bd2cfb4485ddc1c4d5802a74`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/UI/docs/wiki/reference/raccolta-conoscenza.md`.
 
-~~~yaml
-title: "Topic flip-cards"
-type: digest
-status: active
-qmd: "digest ceiling 100 flip-cards"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Topic flip-cards
+**Topic flip-cards**
 
 Sintesi automatica di 3 documenti (chiave `flip-cards`).
 
-## flip_cards
+**flip_cards**
 
 _Fonte: `_integration/flip-cards.md`_
 
-# flip_cards
+**flip_cards**
 
 <!-- Contenuto migrato da _docs/flip_cards.txt -->
 
-https://github.com/Mridul2820/css-js/tree/master/CSS-Projects/3d-responsive-flip-card-effect
-
-https://codepen.io/desandro/pen/LmWozd
-
-https://codepen.io/riizkyyrmdnn/pen/dyaKgxJ
-
-https://dev.to/adetutu/how-to-design-a-css-card-flip-animation-creating-flipping-cards-on-hover-5ha6
-
-https://www.smashingmagazine.com/2020/02/magic-flip-cards-common-sizing-problem/
-
-https://helpcenter.flourish.studio/hc/en-us/articles/8761537838095-How-to-create-flip-cards-with-custom-HTML
-# flip_cards
+**flip_cards**
 
 <!-- Contenuto migrato da _docs/flip_cards.txt -->
 
-https://github.com/Mridul2820/css-js/tree/master/CSS-Projects/3d-responsive-flip-card-effect
-
-https://codepen.io/desandro/pen/LmWozd
-
-https://codepen.io/riizkyyrmdnn/pen/dyaKgxJ
-
-https://dev.to/adetutu/how-to-design-a-css-card-flip-animation-creating-flipping-cards-on-hover-5ha6
-
-https://www.smashingmagazine.com/2020/02/magic-flip-cards-common-sizing-problem/
-
-## Flip cards — risorse esterne
+**Flip cards — risorse esterne**
 
 _Fonte: `flip-cards.md`_
 
-# Flip cards — risorse esterne
+**Flip cards — risorse esterne**
 
 > Fonti raccolte durante lo studio dell'argomento. Una fonte vale quando la si
 > collega a un punto del codice: leggila, poi trova dove è già applicata.
 
-## Riferimenti
-
-- <https://github.com/Mridul2820/css-js/tree/master/CSS-Projects/3d-responsive-flip-card-effect>
-- <https://codepen.io/desandro/pen/LmWozd>
-- <https://codepen.io/riizkyyrmdnn/pen/dyaKgxJ>
-- <https://dev.to/adetutu/how-to-design-a-css-card-flip-animation-creating-flipping-cards-on-hover-5ha6>
-- <https://www.smashingmagazine.com/2020/02/magic-flip-cards-common-sizing-problem/>
-- <https://helpcenter.flourish.studio/hc/en-us/articles/8761537838095-How-to-create-flip-cards-with-custom-HTML>
-
-## flip_cards
+**flip_cards**
 
 _Fonte: `wiki/_integration/flip-cards.md`_
 
-# flip_cards
+**flip_cards**
 
 <!-- Contenuto migrato da _docs/flip_cards.txt -->
-
-https://github.com/Mridul2820/css-js/tree/master/CSS-Projects/3d-responsive-flip-card-effect
-
-https://codepen.io/desandro/pen/LmWozd
-
-https://codepen.io/riizkyyrmdnn/pen/dyaKgxJ
-
-https://dev.to/adetutu/how-to-design-a-css-card-flip-animation-creating-flipping-cards-on-hover-5ha6
-
-https://www.smashingmagazine.com/2020/02/magic-flip-cards-common-sizing-problem/
-
-https://helpcenter.flourish.studio/hc/en-us/articles/8761537838095-How-to-create-flip-cards-with-custom-HTML
 
 
 <a id="page-builder-2d2ad31850"></a>

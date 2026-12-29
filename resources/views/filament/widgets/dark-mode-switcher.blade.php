@@ -23,7 +23,7 @@ declare(strict_types=1);
     </button>
 </div>
 
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 document.addEventListener('DOMContentLoaded', function() {
     // Gestione dell'evento darkModeUpdated
     Livewire.on('darkModeUpdated', (data) => {

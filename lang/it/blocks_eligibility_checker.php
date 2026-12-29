@@ -8,7 +8,7 @@ return [
             'label' => 'ISEE (€)',
         ],
         'stato_gravidanza' => [
-            'label' => 'Stato Gravidanza',
+            'label' => 'Stato gravidanza',
         ],
         'sono_in_gravidanza' => [
             'label' => 'Sono in gravidanza',
@@ -23,7 +23,7 @@ return [
             'label' => 'Seleziona comune',
         ],
         'informazioni_importanti' => [
-            'title' => 'Informazioni Importanti',
+            'title' => 'Informazioni importanti',
         ],
         'text_1' => [
             'label' => '• Il programma è rivolto a donne in gravidanza',

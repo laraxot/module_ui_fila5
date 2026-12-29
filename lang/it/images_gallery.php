@@ -6,23 +6,23 @@ return [
     'fields' => [
         'version' => [
             'tooltip' => '',
-            'label' => 'version',
+            'label' => 'Versione',
         ],
         'subtitle' => [
             'tooltip' => '',
-            'label' => 'subtitle',
+            'label' => 'Sottotitolo',
         ],
         'title' => [
             'tooltip' => '',
-            'label' => 'title',
+            'label' => 'Titolo',
         ],
         'image' => [
             'tooltip' => '',
-            'label' => 'image',
+            'label' => 'Immagine',
         ],
         'gallery' => [
             'tooltip' => '',
-            'label' => 'gallery',
+            'label' => 'Galleria',
         ],
     ],
     'label' => 'Images Gallery',
@@ -40,13 +40,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Images Gallery',
+            'label' => 'Crea images gallery',
         ],
         'edit' => [
-            'label' => 'Modifica Images Gallery',
+            'label' => 'Modifica images gallery',
         ],
         'delete' => [
-            'label' => 'Elimina Images Gallery',
+            'label' => 'Elimina images gallery',
         ],
     ],
 ];

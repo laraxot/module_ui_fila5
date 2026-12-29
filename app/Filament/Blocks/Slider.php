@@ -23,7 +23,7 @@ final class Slider
         // dddx($options);
         return Block::make($name)
             ->schema([
-                TextInput::make('method')->hint('Enter the name of the method to call in the theme')->required(),
+                TextInput::make('method')->hint(__('ui::hardcoded_ui.slider_method_hint'))->required(),
                 // Select::make('_tpl')
                 //     ->label('layout')
                 //     ->options($options),

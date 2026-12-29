@@ -30,13 +30,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Table Layout Enum Test',
+            'label' => 'Crea table layout enum test',
         ],
         'edit' => [
-            'label' => 'Modifica Table Layout Enum Test',
+            'label' => 'Modifica table layout enum test',
         ],
         'delete' => [
-            'label' => 'Elimina Table Layout Enum Test',
+            'label' => 'Elimina table layout enum test',
         ],
     ],
 ];

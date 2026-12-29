@@ -5,13 +5,13 @@ declare(strict_types=1);
 return [
     'fields' => [
         'text' => [
-            'label' => 'text',
+            'label' => 'Testo',
             'placeholder' => 'text',
             'helper_text' => 'text',
             'description' => 'text',
         ],
         'email' => [
-            'label' => 'email',
+            'label' => 'Email',
             'placeholder' => 'email',
             'helper_text' => 'email',
             'description' => 'email',
@@ -41,19 +41,19 @@ return [
             'description' => 'checkbox',
         ],
         'date' => [
-            'label' => 'date',
+            'label' => 'Data',
             'placeholder' => 'date',
             'helper_text' => 'date',
             'description' => 'date',
         ],
         'time' => [
-            'label' => 'time',
+            'label' => 'Ora',
             'placeholder' => 'time',
             'helper_text' => 'time',
             'description' => 'time',
         ],
         'datetime' => [
-            'label' => 'datetime',
+            'label' => 'Data e ora',
             'placeholder' => 'datetime',
             'helper_text' => 'datetime',
             'description' => 'datetime',

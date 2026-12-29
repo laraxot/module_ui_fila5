@@ -1,4 +1,5 @@
 ---
+created: 2026-10-23
 title: "Story: componenti riutilizzabili schema.org"
 type: story
 status: active

@@ -21,7 +21,7 @@ declare(strict_types=1);
         @endif
     </button>
 
-    <script>
+    <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
         document.addEventListener('livewire:initialized', () => {
             @this.on('darkModeUpdated', (event) => {
                 const darkMode = event.darkMode;
