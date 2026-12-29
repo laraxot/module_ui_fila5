@@ -46,7 +46,7 @@ declare(strict_types=1);
         @filamentStyles($filamentPackages)
         {{-- Una sola @vite css+js (round7 #1296): due chiamate separate riemettevano
              app.css (preload+stylesheet) per il js, che lo importa. --}}
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
+        @vite(['resources/css/app.css'])
 
         {{-- SEO: description, robots, canonical, hreflang e Open Graph come il tema Zero (#1315, story 6215) --}}
         @php
